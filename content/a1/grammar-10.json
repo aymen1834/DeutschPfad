@@ -1,0 +1,148 @@
+{
+ "explanation": [
+  [
+   "The accusative is the case of the direct object: the person or thing that receives the action. Ich kaufe einen Apfel.",
+   "الحالة Akkusativ هي حالة المفعول به: الشخص أو الشيء الذي يقع عليه الفعل. Ich kaufe einen Apfel."
+  ],
+  [
+   "Only the masculine changes: der → den, ein → einen. Feminine, neuter and plural stay the same: die Lampe, das Buch, die Bücher.",
+   "المذكر وحده يتغير: der ← den، ein ← einen. أما المؤنث والمحايد والجمع فلا تتغير: die Lampe، das Buch، die Bücher."
+  ],
+  [
+   "Verbs often used with the accusative: haben, kaufen, brauchen, lesen, sehen, essen, trinken.",
+   "أفعال تُستعمل كثيرًا مع Akkusativ: haben وkaufen وbrauchen وlesen وsehen وessen وtrinken.",
+   "note"
+  ]
+ ],
+ "examples": [
+  [
+   "der Tisch → den Tisch",
+   "masculine changes",
+   "المذكر يتغير",
+   "Ich kaufe den Tisch."
+  ],
+  [
+   "ein Apfel → einen Apfel",
+   "indefinite masculine",
+   "المذكر النكرة",
+   "Ich esse einen Apfel."
+  ],
+  [
+   "die Lampe → die Lampe",
+   "feminine stays the same",
+   "المؤنث لا يتغير",
+   "Ich brauche die Lampe."
+  ],
+  [
+   "das Buch → das Buch",
+   "neuter stays the same",
+   "المحايد لا يتغير",
+   "Ich lese das Buch."
+  ],
+  [
+   "die Bücher → die Bücher",
+   "plural stays the same",
+   "الجمع لا يتغير",
+   "Ich lese die Bücher."
+  ]
+ ],
+ "multipleChoice": [
+  [
+   [
+    "Choose the correct word: Ich kaufe ___ Tisch. (der Tisch)",
+    "اختر الكلمة الصحيحة: Ich kaufe ___ Tisch. (der Tisch)"
+   ],
+   [
+    "der",
+    "dem",
+    "den",
+    "das"
+   ],
+   2
+  ],
+  [
+   [
+    "Choose the correct word: Ich esse ___ Apfel. (ein Apfel)",
+    "اختر الكلمة الصحيحة: Ich esse ___ Apfel. (ein Apfel)"
+   ],
+   [
+    "ein",
+    "einen",
+    "eine",
+    "einem"
+   ],
+   1
+  ],
+  [
+   [
+    "Choose the correct word: Ich brauche ___ Lampe. (die Lampe)",
+    "اختر الكلمة الصحيحة: Ich brauche ___ Lampe. (die Lampe)"
+   ],
+   [
+    "die",
+    "der",
+    "den",
+    "das"
+   ],
+   0
+  ],
+  [
+   [
+    "Choose the correct word: Er liest ___ Buch. (das Buch)",
+    "اختر الكلمة الصحيحة: Er liest ___ Buch. (das Buch)"
+   ],
+   [
+    "den",
+    "dem",
+    "der",
+    "das"
+   ],
+   3
+  ],
+  [
+   [
+    "Choose the correct word: Sie sieht ___ Mann. (der Mann)",
+    "اختر الكلمة الصحيحة: Sie sieht ___ Mann. (der Mann)"
+   ],
+   [
+    "der",
+    "dem",
+    "den",
+    "das"
+   ],
+   2
+  ]
+ ],
+ "reorder": [
+  [
+   [
+    "Ich",
+    "kaufe",
+    "den",
+    "Tisch"
+   ],
+   "I am buying the table.",
+   "أنا أشتري الطاولة."
+  ],
+  [
+   [
+    "Er",
+    "isst",
+    "einen",
+    "Apfel"
+   ],
+   "He is eating an apple.",
+   "هو يأكل تفاحة."
+  ],
+  [
+   [
+    "Wir",
+    "lesen",
+    "das",
+    "Buch"
+   ],
+   "We are reading the book.",
+   "نحن نقرأ الكتاب."
+  ]
+ ]
+}

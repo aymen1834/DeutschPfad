@@ -1,0 +1,172 @@
+{
+ "voices": {
+  "Anrufer": "m",
+  "Frau Keller": "f"
+ },
+ "phrases": [
+  [
+   "Hallo, hier ist …",
+   "Hello, this is …",
+   "مرحبًا، هنا …"
+  ],
+  [
+   "Kann ich bitte … sprechen?",
+   "Can I speak to … please?",
+   "هل يمكنني التحدث إلى … من فضلك؟"
+  ],
+  [
+   "Einen Moment, bitte.",
+   "One moment, please.",
+   "لحظة من فضلك."
+  ],
+  [
+   "Er / Sie ist nicht da.",
+   "He / She is not here.",
+   "هو / هي غير موجود."
+  ],
+  [
+   "Kann ich eine Nachricht hinterlassen?",
+   "Can I leave a message?",
+   "هل يمكنني ترك رسالة؟"
+  ],
+  [
+   "Ich rufe später noch einmal an.",
+   "I will call again later.",
+   "سأتصل مرة أخرى لاحقًا."
+  ],
+  [
+   "Auf Wiederhören!",
+   "Goodbye! (on the phone)",
+   "إلى اللقاء! (في الهاتف)"
+  ]
+ ],
+ "dialogue": [
+  [
+   "Frau Keller",
+   "Keller, guten Tag.",
+   "Keller speaking, good day.",
+   "Keller، مرحبًا."
+  ],
+  [
+   "Anrufer",
+   "Guten Tag, hier ist Karim Benali. Kann ich bitte Herrn Weber sprechen?",
+   "Good day, this is Karim Benali. Can I speak to Mr Weber, please?",
+   "مرحبًا، هنا Karim Benali. هل يمكنني التحدث إلى السيد Weber من فضلك؟"
+  ],
+  [
+   "Frau Keller",
+   "Einen Moment, bitte. Es tut mir leid, er ist nicht da.",
+   "One moment, please. I am sorry, he is not here.",
+   "لحظة من فضلك. أنا آسفة، هو غير موجود."
+  ],
+  [
+   "Anrufer",
+   "Kann ich eine Nachricht hinterlassen?",
+   "Can I leave a message?",
+   "هل يمكنني ترك رسالة؟"
+  ],
+  [
+   "Frau Keller",
+   "Ja, gern.",
+   "Yes, gladly.",
+   "نعم، بكل سرور."
+  ],
+  [
+   "Anrufer",
+   "Ich rufe später noch einmal an. Auf Wiederhören!",
+   "I will call again later. Goodbye!",
+   "سأتصل مرة أخرى لاحقًا. إلى اللقاء!"
+  ]
+ ],
+ "multipleChoice": [
+  [
+   [
+    "How do you ask to speak to someone on the phone?",
+    "كيف تطلب التحدث إلى شخص في الهاتف؟"
+   ],
+   [
+    "Wie geht’s Herrn Weber?",
+    "Wo wohnt Herr Weber?",
+    "Kann ich bitte Herrn Weber sprechen?",
+    "Ist Herr Weber alt?"
+   ],
+   2
+  ],
+  [
+   [
+    "Why can Karim not speak to Mr Weber?",
+    "لماذا لا يستطيع Karim التحدث إلى السيد Weber؟"
+   ],
+   [
+    "Er ist krank.",
+    "Er ist nicht da.",
+    "Er hat keine Zeit.",
+    "Er spricht gerade."
+   ],
+   1
+  ],
+  [
+   [
+    "What does Karim say at the end of the call?",
+    "ماذا يقول Karim في نهاية المكالمة؟"
+   ],
+   [
+    "Auf Wiederhören!",
+    "Guten Morgen!",
+    "Gute Nacht!",
+    "Bis morgen!"
+   ],
+   0
+  ]
+ ],
+ "reorder": [
+  [
+   [
+    "Kann",
+    "ich",
+    "bitte",
+    "Herrn",
+    "Weber",
+    "sprechen"
+   ],
+   "Can I speak to Mr Weber, please?",
+   "هل يمكنني التحدث إلى السيد Weber من فضلك؟"
+  ],
+  [
+   [
+    "Er",
+    "ist",
+    "nicht",
+    "da"
+   ],
+   "He is not here.",
+   "هو غير موجود."
+  ],
+  [
+   [
+    "Ich",
+    "rufe",
+    "später",
+    "noch",
+    "einmal",
+    "an"
+   ],
+   "I will call again later.",
+   "سأتصل مرة أخرى لاحقًا."
+  ]
+ ],
+ "say": [
+  [
+   "Einen Moment, bitte.",
+   "Einen Moment bitte"
+  ],
+  [
+   "Er ist nicht da.",
+   "Er ist nicht da"
+  ],
+  [
+   "Auf Wiederhören!",
+   "Auf Wiederhören"
+  ]
+ ]
+}

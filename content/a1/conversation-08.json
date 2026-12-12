@@ -1,0 +1,168 @@
+{
+ "voices": {
+  "Nina": "f",
+  "Sami": "m"
+ },
+ "phrases": [
+  [
+   "Was sind deine Hobbys?",
+   "What are your hobbies?",
+   "ما هواياتك؟"
+  ],
+  [
+   "Ich spiele gern Fußball.",
+   "I like playing football.",
+   "أحب لعب كرة القدم."
+  ],
+  [
+   "Ich lese gern.",
+   "I like reading.",
+   "أحب القراءة."
+  ],
+  [
+   "Ich höre gern Musik.",
+   "I like listening to music.",
+   "أحب الاستماع إلى الموسيقى."
+  ],
+  [
+   "Ich gehe gern spazieren.",
+   "I like going for walks.",
+   "أحب المشي."
+  ],
+  [
+   "Ich schwimme nicht gern.",
+   "I do not like swimming.",
+   "لا أحب السباحة."
+  ],
+  [
+   "Und du? Was machst du gern?",
+   "And you? What do you like doing?",
+   "وأنت؟ ماذا تحب أن تفعل؟"
+  ]
+ ],
+ "dialogue": [
+  [
+   "Nina",
+   "Was sind deine Hobbys, Sami?",
+   "What are your hobbies, Sami?",
+   "ما هواياتك يا Sami؟"
+  ],
+  [
+   "Sami",
+   "Ich spiele gern Fußball und höre gern Musik.",
+   "I like playing football and listening to music.",
+   "أحب لعب كرة القدم والاستماع إلى الموسيقى."
+  ],
+  [
+   "Nina",
+   "Ich lese gern und gehe gern spazieren.",
+   "I like reading and going for walks.",
+   "أحب القراءة والمشي."
+  ],
+  [
+   "Sami",
+   "Schwimmst du auch gern?",
+   "Do you like swimming too?",
+   "هل تحبين السباحة أيضًا؟"
+  ],
+  [
+   "Nina",
+   "Nein, ich schwimme nicht gern.",
+   "No, I do not like swimming.",
+   "لا، لا أحب السباحة."
+  ],
+  [
+   "Sami",
+   "Dann gehen wir am Sonntag spazieren!",
+   "Then let us go for a walk on Sunday!",
+   "إذن لنذهب في نزهة يوم الأحد!"
+  ]
+ ],
+ "multipleChoice": [
+  [
+   [
+    "What does Sami like?",
+    "ماذا يحب Sami؟"
+   ],
+   [
+    "Fußball und Musik",
+    "Lesen und Schwimmen",
+    "Spazieren und Lesen",
+    "nur Schwimmen"
+   ],
+   0
+  ],
+  [
+   [
+    "Does Nina like swimming?",
+    "هل تحب Nina السباحة؟"
+   ],
+   [
+    "Ja, sehr gern.",
+    "Ja, am Sonntag.",
+    "Das weiß ich nicht.",
+    "Nein, sie schwimmt nicht gern."
+   ],
+   3
+  ],
+  [
+   [
+    "What do they do on Sunday?",
+    "ماذا يفعلان يوم الأحد؟"
+   ],
+   [
+    "Sie spielen Fußball.",
+    "Sie lesen Bücher.",
+    "Sie gehen spazieren.",
+    "Sie schwimmen."
+   ],
+   2
+  ]
+ ],
+ "reorder": [
+  [
+   [
+    "Ich",
+    "spiele",
+    "gern",
+    "Fußball"
+   ],
+   "I like playing football.",
+   "أحب لعب كرة القدم."
+  ],
+  [
+   [
+    "Ich",
+    "höre",
+    "gern",
+    "Musik"
+   ],
+   "I like listening to music.",
+   "أحب الاستماع إلى الموسيقى."
+  ],
+  [
+   [
+    "Was",
+    "sind",
+    "deine",
+    "Hobbys"
+   ],
+   "What are your hobbies?",
+   "ما هواياتك؟"
+  ]
+ ],
+ "say": [
+  [
+   "Ich spiele gern Fußball.",
+   "Ich spiele gern Fußball"
+  ],
+  [
+   "Ich höre gern Musik.",
+   "Ich höre gern Musik"
+  ],
+  [
+   "Was sind deine Hobbys?",
+   "Was sind deine Hobbys"
+  ]
+ ]
+}

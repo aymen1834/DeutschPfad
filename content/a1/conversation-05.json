@@ -1,0 +1,169 @@
+{
+ "voices": {
+  "Tourist": "m",
+  "Passantin": "f"
+ },
+ "phrases": [
+  [
+   "Entschuldigung, wo ist …?",
+   "Excuse me, where is …?",
+   "عفوًا، أين …؟"
+  ],
+  [
+   "Wie komme ich zum Bahnhof?",
+   "How do I get to the station?",
+   "كيف أصل إلى المحطة؟"
+  ],
+  [
+   "geradeaus",
+   "straight ahead",
+   "إلى الأمام"
+  ],
+  [
+   "links / rechts",
+   "left / right",
+   "يسارًا / يمينًا"
+  ],
+  [
+   "die Straße",
+   "the street",
+   "الشارع"
+  ],
+  [
+   "an der Ampel",
+   "at the traffic light",
+   "عند إشارة المرور"
+  ],
+  [
+   "Das ist nicht weit.",
+   "It is not far.",
+   "ليس بعيدًا."
+  ]
+ ],
+ "dialogue": [
+  [
+   "Tourist",
+   "Entschuldigung, wie komme ich zum Bahnhof?",
+   "Excuse me, how do I get to the station?",
+   "عفوًا، كيف أصل إلى المحطة؟"
+  ],
+  [
+   "Passantin",
+   "Gehen Sie geradeaus bis zur Ampel.",
+   "Go straight ahead to the traffic light.",
+   "اذهب إلى الأمام حتى إشارة المرور."
+  ],
+  [
+   "Tourist",
+   "Und dann?",
+   "And then?",
+   "وبعد ذلك؟"
+  ],
+  [
+   "Passantin",
+   "Dann gehen Sie links. Der Bahnhof ist neben dem Park.",
+   "Then turn left. The station is next to the park.",
+   "ثم انعطف يسارًا. المحطة بجانب الحديقة."
+  ],
+  [
+   "Tourist",
+   "Ist das weit?",
+   "Is it far?",
+   "هل هو بعيد؟"
+  ],
+  [
+   "Passantin",
+   "Nein, das ist nicht weit. Nur fünf Minuten.",
+   "No, it is not far. Only five minutes.",
+   "لا، ليس بعيدًا. خمس دقائق فقط."
+  ]
+ ],
+ "multipleChoice": [
+  [
+   [
+    "Reply to “Wo ist der Bahnhof?”",
+    "ما الرد المناسب على “Wo ist der Bahnhof?”"
+   ],
+   [
+    "Ich heiße Anna.",
+    "Geradeaus und dann links.",
+    "Danke, gut.",
+    "Um acht Uhr."
+   ],
+   1
+  ],
+  [
+   [
+    "How do you say “left” in German?",
+    "كيف تقول “يسارًا” بالألمانية؟"
+   ],
+   [
+    "links",
+    "rechts",
+    "geradeaus",
+    "weit"
+   ],
+   0
+  ],
+  [
+   [
+    "Reply to “Ist das weit?”",
+    "ما الرد المناسب على “Ist das weit?”"
+   ],
+   [
+    "Ja, ich bin müde.",
+    "Ich komme aus Algerien.",
+    "Es ist halb neun.",
+    "Nein, das ist nicht weit."
+   ],
+   3
+  ]
+ ],
+ "reorder": [
+  [
+   [
+    "Wie",
+    "komme",
+    "ich",
+    "zum",
+    "Bahnhof"
+   ],
+   "How do I get to the station?",
+   "كيف أصل إلى المحطة؟"
+  ],
+  [
+   [
+    "Gehen",
+    "Sie",
+    "geradeaus"
+   ],
+   "Go straight ahead.",
+   "اذهب إلى الأمام."
+  ],
+  [
+   [
+    "Der",
+    "Bahnhof",
+    "ist",
+    "nicht",
+    "weit"
+   ],
+   "The station is not far.",
+   "المحطة ليست بعيدة."
+  ]
+ ],
+ "say": [
+  [
+   "Wie komme ich zum Bahnhof?",
+   "Wie komme ich zum Bahnhof"
+  ],
+  [
+   "Gehen Sie geradeaus.",
+   "Gehen Sie geradeaus"
+  ],
+  [
+   "Das ist nicht weit.",
+   "Das ist nicht weit"
+  ]
+ ]
+}

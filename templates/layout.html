@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{TITLE}} – DeutschPfad</title>
+  <link rel="stylesheet" href="../style.css">
+  <script>window.LESSON = {{LESSON_JSON}};</script>
+  <script src="common.js"></script>
+  {{SCRIPTS}}
+</head>
+<body>
+
+  <header class="topbar">
+    <div class="wrap bar">
+      <a class="brand" href="../index.html">DeutschPfad</a>
+      <nav aria-label="Main">
+        <a href="../index.html#home" data-i18n="nav_home">Home</a>
+        <a href="../index.html#levels" data-i18n="nav_levels">Levels</a>
+        <a href="../index.html#placement" data-i18n="nav_test">Placement Test</a>
+        <a href="../index.html#about" data-i18n="nav_about">About</a>
+      </nav>
+      <button class="lang" id="langBtn" type="button" aria-label="Switch language">العربية</button>
+    </div>
+  </header>
+
+  <section class="levelhead">
+    <div class="wrap">
+      <a class="back" href="{{BACK_HREF}}" data-i18n="back">← {{LEVEL}}</a>
+      <h1 data-i18n="lesson_title">{{TITLE}}</h1>
+      <p class="lead" data-i18n="kicker">{{KICKER}}</p>
+      <div class="progress" aria-hidden="true"><span style="width:{{PROGRESS}}%"></span></div>
+    </div>
+  </section>
+
+  {{MAIN}}
+
+  <footer>
+    <div class="wrap">
+      <span>© 2026 DeutschPfad</span>
+      <span data-i18n="foot">Learn German step by step.</span>
+    </div>
+  </footer>
+
+</body>
+</html>

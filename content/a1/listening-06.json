@@ -1,0 +1,160 @@
+{
+ "voices": {
+  "Paul": "m",
+  "Salma": "f"
+ },
+ "vocab": [
+  [
+   "Montag",
+   "Monday",
+   "الاثنين"
+  ],
+  [
+   "Dienstag",
+   "Tuesday",
+   "الثلاثاء"
+  ],
+  [
+   "Mittwoch",
+   "Wednesday",
+   "الأربعاء"
+  ],
+  [
+   "Donnerstag",
+   "Thursday",
+   "الخميس"
+  ],
+  [
+   "Freitag",
+   "Friday",
+   "الجمعة"
+  ],
+  [
+   "Samstag",
+   "Saturday",
+   "السبت"
+  ],
+  [
+   "Sonntag",
+   "Sunday",
+   "الأحد"
+  ],
+  [
+   "der Januar",
+   "January",
+   "يناير"
+  ],
+  [
+   "der Mai",
+   "May",
+   "مايو"
+  ],
+  [
+   "der Dezember",
+   "December",
+   "ديسمبر"
+  ],
+  [
+   "Wann hast du Geburtstag?",
+   "When is your birthday?",
+   "متى عيد ميلادك؟"
+  ]
+ ],
+ "dialogue": [
+  [
+   "Paul",
+   "Wann hast du Geburtstag, Salma?",
+   "When is your birthday, Salma?",
+   "متى عيد ميلادك يا Salma؟"
+  ],
+  [
+   "Salma",
+   "Am fünften Mai. Und du?",
+   "On the fifth of May. And you?",
+   "في الخامس من مايو. وأنت؟"
+  ],
+  [
+   "Paul",
+   "Ich habe am zwölften Dezember Geburtstag.",
+   "My birthday is on the twelfth of December.",
+   "عيد ميلادي في الثاني عشر من ديسمبر."
+  ],
+  [
+   "Salma",
+   "Wann ist die Party?",
+   "When is the party?",
+   "متى الحفلة؟"
+  ],
+  [
+   "Paul",
+   "Am Samstag.",
+   "On Saturday.",
+   "يوم السبت."
+  ],
+  [
+   "Salma",
+   "Super! Ich komme gern.",
+   "Great! I would love to come.",
+   "رائع! سآتي بكل سرور."
+  ]
+ ],
+ "dictation": [
+  [
+   "Heute ist Montag.",
+   "Heute ist Montag"
+  ],
+  [
+   "Ich habe im Mai Geburtstag.",
+   "Ich habe im Mai Geburtstag"
+  ],
+  [
+   "Die Party ist am Samstag.",
+   "Die Party ist am Samstag"
+  ],
+  [
+   "Wann hast du Geburtstag?",
+   "Wann hast du Geburtstag"
+  ]
+ ],
+ "multipleChoice": [
+  [
+   [
+    "When is Salma’s birthday?",
+    "متى عيد ميلاد Salma؟"
+   ],
+   [
+    "am zwölften Dezember",
+    "am Samstag",
+    "am fünften Mai",
+    "im Januar"
+   ],
+   2
+  ],
+  [
+   [
+    "When is Paul’s birthday?",
+    "متى عيد ميلاد Paul؟"
+   ],
+   [
+    "am fünften Mai",
+    "am zwölften Dezember",
+    "am Montag",
+    "im Juli"
+   ],
+   1
+  ],
+  [
+   [
+    "On which day is the party?",
+    "في أي يوم الحفلة؟"
+   ],
+   [
+    "am Samstag",
+    "am Sonntag",
+    "am Freitag",
+    "am Montag"
+   ],
+   0
+  ]
+ ]
+}

@@ -1,0 +1,165 @@
+{
+ "explanation": [
+  [
+   "Reflexive verbs need a reflexive pronoun that refers back to the subject: sich waschen, sich freuen, sich treffen, sich interessieren (für).",
+   "الأفعال الانعكاسية تحتاج ضميرًا انعكاسيًا يعود على الفاعل: sich waschen وsich freuen وsich treffen وsich interessieren (für)."
+  ],
+  [
+   "Pronouns (accusative): ich → mich, du → dich, er/sie/es → sich, wir → uns, ihr → euch, sie/Sie → sich. Ich freue mich. Du wäschst dich.",
+   "الضمائر (Akkusativ): ich ← mich، du ← dich، er/sie/es ← sich، wir ← uns، ihr ← euch، sie/Sie ← sich. Ich freue mich. Du wäschst dich."
+  ],
+  [
+   "In the perfect: Ich habe mich gefreut. With separable verbs: Ich ziehe mich an. Common ones: sich treffen (mit), sich erinnern (an), sich beeilen, sich setzen, sich ausruhen.",
+   "في الماضي التام: Ich habe mich gefreut. ومع الأفعال المنفصلة: Ich ziehe mich an. شائعة: sich treffen (mit) وsich erinnern (an) وsich beeilen وsich setzen وsich ausruhen.",
+   "note"
+  ]
+ ],
+ "examples": [
+  [
+   "ich freue mich",
+   "I am glad / I look forward",
+   "أنا سعيد / أتطلع",
+   "Ich freue mich auf das Wochenende."
+  ],
+  [
+   "du wäschst dich",
+   "you wash (yourself)",
+   "تغسل نفسك",
+   "Du wäschst dich vor dem Essen."
+  ],
+  [
+   "er / sie freut sich",
+   "he / she is glad",
+   "هو / هي سعيد(ة)",
+   "Er freut sich über das Geschenk."
+  ],
+  [
+   "wir treffen uns",
+   "we meet",
+   "نلتقي",
+   "Wir treffen uns um acht Uhr."
+  ],
+  [
+   "ihr beeilt euch",
+   "you hurry",
+   "تسرعون",
+   "Ihr müsst euch beeilen."
+  ],
+  [
+   "sie interessieren sich",
+   "they are interested",
+   "هم مهتمون",
+   "Sie interessieren sich für Musik."
+  ],
+  [
+   "ich ziehe mich an",
+   "I get dressed",
+   "أرتدي ملابسي",
+   "Ich ziehe mich schnell an."
+  ]
+ ],
+ "multipleChoice": [
+  [
+   [
+    "Choose the correct word: Ich freue ___ auf das Wochenende.",
+    "اختر الكلمة الصحيحة: Ich freue ___ auf das Wochenende."
+   ],
+   [
+    "dich",
+    "sich",
+    "mir",
+    "mich"
+   ],
+   3
+  ],
+  [
+   [
+    "Choose the correct word: Du wäschst ___ vor dem Essen.",
+    "اختر الكلمة الصحيحة: Du wäschst ___ vor dem Essen."
+   ],
+   [
+    "mich",
+    "sich",
+    "dich",
+    "euch"
+   ],
+   2
+  ],
+  [
+   [
+    "Choose the correct word: Wir treffen ___ um acht Uhr.",
+    "اختر الكلمة الصحيحة: Wir treffen ___ um acht Uhr."
+   ],
+   [
+    "mich",
+    "uns",
+    "euch",
+    "sich"
+   ],
+   1
+  ],
+  [
+   [
+    "Choose the correct word: Er interessiert ___ für Musik.",
+    "اختر الكلمة الصحيحة: Er interessiert ___ für Musik."
+   ],
+   [
+    "sich",
+    "mich",
+    "ihn",
+    "dich"
+   ],
+   0
+  ],
+  [
+   [
+    "Choose the correct word: Ihr müsst ___ beeilen.",
+    "اختر الكلمة الصحيحة: Ihr müsst ___ beeilen."
+   ],
+   [
+    "uns",
+    "sich",
+    "dich",
+    "euch"
+   ],
+   3
+  ]
+ ],
+ "reorder": [
+  [
+   [
+    "Ich",
+    "freue",
+    "mich",
+    "auf",
+    "das",
+    "Wochenende"
+   ],
+   "I am looking forward to the weekend.",
+   "أتطلع بشوق إلى عطلة نهاية الأسبوع."
+  ],
+  [
+   [
+    "Wir",
+    "treffen",
+    "uns",
+    "um",
+    "acht",
+    "Uhr"
+   ],
+   "We meet at eight o’clock.",
+   "نلتقي في الثامنة."
+  ],
+  [
+   [
+    "Er",
+    "interessiert",
+    "sich",
+    "für",
+    "Musik"
+   ],
+   "He is interested in music.",
+   "هو مهتم بالموسيقى."
+  ]
+ ]
+}

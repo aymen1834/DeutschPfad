@@ -1,0 +1,160 @@
+{
+ "voices": {
+  "Eva": "f",
+  "Rayan": "m"
+ },
+ "vocab": [
+  [
+   "aufstehen",
+   "to get up",
+   "يستيقظ"
+  ],
+  [
+   "frühstücken",
+   "to have breakfast",
+   "يتناول الفطور"
+  ],
+  [
+   "zur Uni gehen",
+   "to go to university",
+   "يذهب إلى الجامعة"
+  ],
+  [
+   "lernen",
+   "to study / to learn",
+   "يدرس / يتعلم"
+  ],
+  [
+   "zu Mittag essen",
+   "to have lunch",
+   "يتناول الغداء"
+  ],
+  [
+   "nach Hause kommen",
+   "to come home",
+   "يعود إلى البيت"
+  ],
+  [
+   "zu Abend essen",
+   "to have dinner",
+   "يتناول العشاء"
+  ],
+  [
+   "schlafen",
+   "to sleep",
+   "ينام"
+  ],
+  [
+   "morgens",
+   "in the morning",
+   "صباحًا"
+  ],
+  [
+   "abends",
+   "in the evening",
+   "مساءً"
+  ],
+  [
+   "jeden Tag",
+   "every day",
+   "كل يوم"
+  ]
+ ],
+ "dialogue": [
+  [
+   "Eva",
+   "Wann stehst du morgens auf, Rayan?",
+   "When do you get up in the morning, Rayan?",
+   "متى تستيقظ صباحًا يا Rayan؟"
+  ],
+  [
+   "Rayan",
+   "Ich stehe um sieben Uhr auf und frühstücke.",
+   "I get up at seven and have breakfast.",
+   "أستيقظ في السابعة وأتناول الفطور."
+  ],
+  [
+   "Eva",
+   "Und dann?",
+   "And then?",
+   "وبعد ذلك؟"
+  ],
+  [
+   "Rayan",
+   "Dann gehe ich zur Uni und lerne bis vier Uhr.",
+   "Then I go to university and study until four.",
+   "ثم أذهب إلى الجامعة وأدرس حتى الرابعة."
+  ],
+  [
+   "Eva",
+   "Und abends?",
+   "And in the evening?",
+   "وفي المساء؟"
+  ],
+  [
+   "Rayan",
+   "Abends esse ich zu Abend und schlafe um elf.",
+   "In the evening I have dinner and go to sleep at eleven.",
+   "في المساء أتناول العشاء وأنام في الحادية عشرة."
+  ]
+ ],
+ "dictation": [
+  [
+   "Ich stehe um sieben Uhr auf.",
+   "Ich stehe um sieben Uhr auf"
+  ],
+  [
+   "Ich gehe zur Uni.",
+   "Ich gehe zur Uni"
+  ],
+  [
+   "Abends lerne ich Deutsch.",
+   "Abends lerne ich Deutsch"
+  ],
+  [
+   "Er schläft um elf Uhr.",
+   "Er schläft um elf Uhr"
+  ]
+ ],
+ "multipleChoice": [
+  [
+   [
+    "When does Rayan get up?",
+    "متى يستيقظ Rayan؟"
+   ],
+   [
+    "um acht Uhr",
+    "um sechs Uhr",
+    "um sieben Uhr",
+    "um neun Uhr"
+   ],
+   2
+  ],
+  [
+   [
+    "Until when does he study?",
+    "حتى متى يدرس؟"
+   ],
+   [
+    "bis drei Uhr",
+    "bis vier Uhr",
+    "bis fünf Uhr",
+    "bis sechs Uhr"
+   ],
+   1
+  ],
+  [
+   [
+    "When does Rayan go to sleep?",
+    "متى ينام Rayan؟"
+   ],
+   [
+    "um elf",
+    "um zehn",
+    "um zwölf",
+    "um neun"
+   ],
+   0
+  ]
+ ]
+}

@@ -1,0 +1,163 @@
+{
+ "explanation": [
+  [
+   "A W-question starts with a question word and has the verb in second position: Wie heißt du? Woher kommst du?",
+   "السؤال بأداة استفهام يبدأ بها، ويكون الفعل في الموضع الثاني: Wie heißt du? Woher kommst du?"
+  ],
+  [
+   "The main question words: wer (who), was (what), wo (where), woher (where from), wohin (where to), wann (when), wie (how), warum (why).",
+   "أدوات الاستفهام الأساسية: wer (من)، was (ماذا)، wo (أين)، woher (من أين)، wohin (إلى أين)، wann (متى)، wie (كيف)، warum (لماذا)."
+  ],
+  [
+   "Wie viele asks for a number: Wie viele Kinder hast du? And wie alt asks for age: Wie alt bist du?",
+   "تسأل wie viele عن العدد: Wie viele Kinder hast du? وتسأل wie alt عن العمر: Wie alt bist du?",
+   "note"
+  ]
+ ],
+ "examples": [
+  [
+   "wer",
+   "who",
+   "من",
+   "Wer ist das?"
+  ],
+  [
+   "was",
+   "what",
+   "ماذا",
+   "Was machst du?"
+  ],
+  [
+   "wo",
+   "where",
+   "أين",
+   "Wo wohnst du?"
+  ],
+  [
+   "woher",
+   "where from",
+   "من أين",
+   "Woher kommst du?"
+  ],
+  [
+   "wohin",
+   "where to",
+   "إلى أين",
+   "Wohin gehst du?"
+  ],
+  [
+   "wann",
+   "when",
+   "متى",
+   "Wann kommst du?"
+  ],
+  [
+   "wie",
+   "how",
+   "كيف",
+   "Wie heißt du?"
+  ],
+  [
+   "warum",
+   "why",
+   "لماذا",
+   "Warum lernst du Deutsch?"
+  ]
+ ],
+ "multipleChoice": [
+  [
+   [
+    "Choose the correct word: ___ wohnst du? – In Oran.",
+    "اختر الكلمة الصحيحة: ___ wohnst du? – In Oran."
+   ],
+   [
+    "Wer",
+    "Wo",
+    "Wann",
+    "Warum"
+   ],
+   1
+  ],
+  [
+   [
+    "Choose the correct word: ___ kommst du? – Aus Algerien.",
+    "اختر الكلمة الصحيحة: ___ kommst du? – Aus Algerien."
+   ],
+   [
+    "Woher",
+    "Wohin",
+    "Wann",
+    "Was"
+   ],
+   0
+  ],
+  [
+   [
+    "Choose the correct word: ___ heißt du? – Karim.",
+    "اختر الكلمة الصحيحة: ___ heißt du? – Karim."
+   ],
+   [
+    "Wo",
+    "Wann",
+    "Warum",
+    "Wie"
+   ],
+   3
+  ],
+  [
+   [
+    "Choose the correct word: ___ lernst du Deutsch? – Weil ich es mag.",
+    "اختر الكلمة الصحيحة: ___ lernst du Deutsch? – Weil ich es mag."
+   ],
+   [
+    "Wann",
+    "Wo",
+    "Warum",
+    "Wer"
+   ],
+   2
+  ],
+  [
+   [
+    "Choose the correct word: ___ kommst du? – Morgen.",
+    "اختر الكلمة الصحيحة: ___ kommst du? – Morgen."
+   ],
+   [
+    "Wo",
+    "Wann",
+    "Woher",
+    "Wer"
+   ],
+   1
+  ]
+ ],
+ "reorder": [
+  [
+   [
+    "Wo",
+    "wohnst",
+    "du"
+   ],
+   "Where do you live?",
+   "أين تسكن؟"
+  ],
+  [
+   [
+    "Woher",
+    "kommst",
+    "du"
+   ],
+   "Where are you from?",
+   "من أين أنت؟"
+  ],
+  [
+   [
+    "Wie",
+    "heißt",
+    "du"
+   ],
+   "What is your name?",
+   "ما اسمك؟"
+  ]
+ ]
+}

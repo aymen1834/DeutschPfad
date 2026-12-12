@@ -1,0 +1,160 @@
+{
+ "voices": {
+  "Felix": "m",
+  "Amira": "f"
+ },
+ "vocab": [
+  [
+   "die Uhr",
+   "the clock / o’clock",
+   "الساعة"
+  ],
+  [
+   "Wie spät ist es?",
+   "What time is it?",
+   "كم الساعة؟"
+  ],
+  [
+   "Es ist ein Uhr.",
+   "It is one o’clock.",
+   "الساعة الواحدة."
+  ],
+  [
+   "halb",
+   "half",
+   "نصف"
+  ],
+  [
+   "Viertel nach",
+   "quarter past",
+   "والربع"
+  ],
+  [
+   "Viertel vor",
+   "quarter to",
+   "إلا ربعًا"
+  ],
+  [
+   "die Minute",
+   "the minute",
+   "الدقيقة"
+  ],
+  [
+   "die Stunde",
+   "the hour",
+   "الساعة (مدة)"
+  ],
+  [
+   "um … Uhr",
+   "at … o’clock",
+   "في الساعة …"
+  ],
+  [
+   "früh",
+   "early",
+   "مبكرًا"
+  ],
+  [
+   "spät",
+   "late",
+   "متأخرًا"
+  ]
+ ],
+ "dialogue": [
+  [
+   "Felix",
+   "Entschuldigung, wie spät ist es?",
+   "Excuse me, what time is it?",
+   "عفوًا، كم الساعة؟"
+  ],
+  [
+   "Amira",
+   "Es ist Viertel nach acht.",
+   "It is a quarter past eight.",
+   "الساعة الثامنة والربع."
+  ],
+  [
+   "Felix",
+   "Danke! Der Unterricht beginnt um halb neun.",
+   "Thanks! The class starts at half past eight.",
+   "شكرًا! يبدأ الدرس في الثامنة والنصف."
+  ],
+  [
+   "Amira",
+   "Dann haben wir noch fünfzehn Minuten.",
+   "Then we still have fifteen minutes.",
+   "إذن بقيت لنا خمس عشرة دقيقة."
+  ],
+  [
+   "Felix",
+   "Kommst du mit?",
+   "Are you coming along?",
+   "هل تأتين معي؟"
+  ],
+  [
+   "Amira",
+   "Ja, gern.",
+   "Yes, gladly.",
+   "نعم، بكل سرور."
+  ]
+ ],
+ "dictation": [
+  [
+   "Es ist drei Uhr.",
+   "Es ist drei Uhr"
+  ],
+  [
+   "Wie spät ist es?",
+   "Wie spät ist es"
+  ],
+  [
+   "Der Unterricht beginnt um halb neun.",
+   "Der Unterricht beginnt um halb neun"
+  ],
+  [
+   "Es ist Viertel vor zehn.",
+   "Es ist Viertel vor zehn"
+  ]
+ ],
+ "multipleChoice": [
+  [
+   [
+    "What time is it in the dialogue?",
+    "كم الساعة في الحوار؟"
+   ],
+   [
+    "halb neun",
+    "Viertel vor acht",
+    "neun Uhr",
+    "Viertel nach acht"
+   ],
+   3
+  ],
+  [
+   [
+    "When does the class start?",
+    "متى يبدأ الدرس؟"
+   ],
+   [
+    "um acht Uhr",
+    "um Viertel nach acht",
+    "um halb neun",
+    "um neun Uhr"
+   ],
+   2
+  ],
+  [
+   [
+    "How many minutes are left?",
+    "كم دقيقة بقيت؟"
+   ],
+   [
+    "zehn",
+    "fünfzehn",
+    "dreißig",
+    "fünf"
+   ],
+   1
+  ]
+ ]
+}

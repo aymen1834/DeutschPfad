@@ -1,0 +1,174 @@
+{
+  "explanation": [
+    [
+      "Personal pronouns replace a noun. Instead of “Anna lives in Berlin” we say “She lives in Berlin”. German has nine of them.",
+      "الضمائر الشخصية تحلّ محل الاسم. بدل أن نقول “Anna تسكن في برلين” نقول “هي تسكن في برلين”. في الألمانية تسعة ضمائر شخصية."
+    ],
+    [
+      "Er, sie and es follow the grammatical gender of the noun, not its meaning: the table (der Tisch) becomes er, the lamp (die Lampe) becomes sie, and the book (das Buch) becomes es.",
+      "تتبع er وsie وes الجنس النحوي للاسم وليس معناه: الطاولة (der Tisch) يُعوَّض عنها بـ er، والمصباح (die Lampe) بـ sie، والكتاب (das Buch) بـ es."
+    ],
+    [
+      "Use du with friends, family and children. Use Sie, always with a capital letter, to address one or more people politely.",
+      "استعمل du مع الأصدقاء والعائلة والأطفال. واستعمل Sie، بحرف كبير دائمًا، لمخاطبة شخص أو أكثر باحترام."
+    ],
+    [
+      "Careful: sie (she), sie (they) and Sie (formal you) look alike. The verb ending and the context tell them apart.",
+      "انتبه: sie (هي) وsie (هم) وSie (المخاطب الرسمي) متشابهة في الشكل. تفرّق بينها نهاية الفعل والسياق.",
+      "note"
+    ]
+  ],
+  "examples": [
+    [
+      "ich",
+      "I",
+      "أنا",
+      "Ich lerne Deutsch."
+    ],
+    [
+      "du",
+      "you (informal, one person)",
+      "أنت (للمقرّب)",
+      "Du wohnst in Berlin."
+    ],
+    [
+      "er",
+      "he",
+      "هو",
+      "Er kommt aus Algerien."
+    ],
+    [
+      "sie",
+      "she",
+      "هي",
+      "Sie ist Studentin."
+    ],
+    [
+      "es",
+      "it",
+      "هو / هي (لغير العاقل)",
+      "Es ist kalt."
+    ],
+    [
+      "wir",
+      "we",
+      "نحن",
+      "Wir sind Freunde."
+    ],
+    [
+      "ihr",
+      "you (informal, several people)",
+      "أنتم (للمقرّبين)",
+      "Ihr habt Zeit."
+    ],
+    [
+      "sie",
+      "they",
+      "هم",
+      "Sie spielen Fußball."
+    ],
+    [
+      "Sie",
+      "you (formal)",
+      "حضرتك (رسمي)",
+      "Wie heißen Sie?"
+    ]
+  ],
+  "multipleChoice": [
+    [
+      [
+        "Which pronoun replaces “Anna”?",
+        "أي ضمير يحلّ محل “Anna”؟"
+      ],
+      [
+        "er",
+        "sie",
+        "es",
+        "wir"
+      ],
+      1
+    ],
+    [
+      [
+        "Which pronoun replaces “das Buch” (the book)?",
+        "أي ضمير يحلّ محل “das Buch” (الكتاب)؟"
+      ],
+      [
+        "er",
+        "sie",
+        "es",
+        "ihr"
+      ],
+      2
+    ],
+    [
+      [
+        "You are talking to a close friend. Which pronoun do you use?",
+        "تتحدث إلى صديق مقرّب. أي ضمير تستعمل؟"
+      ],
+      [
+        "Sie",
+        "du",
+        "er",
+        "wir"
+      ],
+      1
+    ],
+    [
+      [
+        "Which pronoun means “we”?",
+        "أي ضمير يعني “نحن”؟"
+      ],
+      [
+        "ihr",
+        "sie",
+        "wir",
+        "ich"
+      ],
+      2
+    ],
+    [
+      [
+        "How do you politely address your teacher?",
+        "كيف تخاطب أستاذك باحترام؟"
+      ],
+      [
+        "du",
+        "ihr",
+        "es",
+        "Sie"
+      ],
+      3
+    ]
+  ],
+  "reorder": [
+    [
+      [
+        "Wir",
+        "sind",
+        "Freunde"
+      ],
+      "We are friends.",
+      "نحن أصدقاء."
+    ],
+    [
+      [
+        "Er",
+        "kommt",
+        "aus",
+        "Algerien"
+      ],
+      "He comes from Algeria.",
+      "هو قادم من الجزائر."
+    ],
+    [
+      [
+        "Sie",
+        "ist",
+        "Studentin"
+      ],
+      "She is a student.",
+      "هي طالبة."
+    ]
+  ]
+}

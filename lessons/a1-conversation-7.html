@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Making an appointment – DeutschPfad</title>
+  <link rel="stylesheet" href="../style.css">
+  <script>window.LESSON = {"meta":{"level":"a1","section":"conversation","n":7,"total":10,"titleEn":"Making an appointment","titleAr":"تحديد موعد"},"voices":{"Sekretärin":"f","Patient":"m"},"phrases":[["Ich möchte einen Termin machen.","I would like to make an appointment.","أريد حجز موعد."],["Wann haben Sie Zeit?","When are you free?","متى لديكم وقت؟"],["Passt Ihnen Montag?","Does Monday suit you?","هل يناسبكم يوم الاثنين؟"],["Das passt mir gut.","That suits me fine.","هذا يناسبني."],["Das geht leider nicht.","Unfortunately that is not possible.","للأسف هذا غير ممكن."],["um zehn Uhr","at ten o’clock","في الساعة العاشرة"],["Bis dann!","See you then!","إلى اللقاء حينها!"]],"dialogue":[["Sekretärin","Praxis Dr. Becker, guten Tag.","Dr Becker’s practice, good day.","عيادة الدكتور Becker، مرحبًا."],["Patient","Guten Tag. Ich möchte einen Termin machen.","Good day. I would like to make an appointment.","مرحبًا. أريد حجز موعد."],["Sekretärin","Passt Ihnen Montag um zehn Uhr?","Does Monday at ten o’clock suit you?","هل يناسبكم يوم الاثنين في العاشرة؟"],["Patient","Das geht leider nicht. Ich habe Montag keine Zeit.","Unfortunately that is not possible. I have no time on Monday.","للأسف هذا غير ممكن. ليس لدي وقت يوم الاثنين."],["Sekretärin","Und Dienstag um elf Uhr?","And Tuesday at eleven o’clock?","وماذا عن الثلاثاء في الحادية عشرة؟"],["Patient","Ja, das passt mir gut. Bis dann!","Yes, that suits me fine. See you then!","نعم، هذا يناسبني. إلى اللقاء حينها!"]],"multipleChoice":[[["How do you ask for an appointment?","كيف تطلب موعدًا؟"],["Ich habe Hunger.","Wo ist der Bahnhof?","Wie alt bist du?","Ich möchte einen Termin machen."],3],[["What do you say when the time does not suit you?","ماذا تقول إذا كان الوقت لا يناسبك؟"],["Das passt mir gut.","Bis dann!","Das geht leider nicht.","Ich bin Student."],2],[["What do you say when the time suits you?","ماذا تقول إذا كان الوقت يناسبك؟"],["Das geht leider nicht.","Das passt mir gut.","Ich habe keine Zeit.","Tschüss, ich gehe."],1]],"reorder":[[["Ich","möchte","einen","Termin","machen"],"I would like to make an appointment.","أريد حجز موعد."],[["Passt","Ihnen","Montag"],"Does Monday suit you?","هل يناسبكم يوم الاثنين؟"],[["Das","passt","mir","gut"],"That suits me fine.","هذا يناسبني."]],"say":[["Ich möchte einen Termin machen.","Ich möchte einen Termin machen"],["Das passt mir gut.","Das passt mir gut"],["Bis dann!","Bis dann"]]};</script>
+  <script src="common.js"></script>
+  <script src="conversation.js" defer></script>
+  <script type="module" src="progress.js"></script>
+  <script src="../main.js" defer></script>
+</head>
+<body>
+
+  <header class="topbar">
+    <div class="wrap bar">
+      <a class="brand" href="../index.html">DeutschPfad</a>
+      <nav aria-label="Main">
+        <a href="../index.html#home" data-i18n="nav_home">Home</a>
+        <a href="../index.html#levels" data-i18n="nav_levels">Levels</a>
+        <a href="../index.html#placement" data-i18n="nav_test">Placement Test</a>
+        <a href="../index.html#about" data-i18n="nav_about">About</a>
+      </nav>
+      <button class="lang" id="langBtn" type="button" aria-label="Switch language">العربية</button>
+    </div>
+  </header>
+
+  <section class="levelhead">
+    <div class="wrap">
+      <a class="back" href="../levels/a1.html#conversation" data-i18n="back">← A1</a>
+      <h1 data-i18n="lesson_title">Making an appointment</h1>
+      <p class="lead" data-i18n="kicker">A1 · Conversation · Lesson 7 of 10</p>
+      <div class="progress" aria-hidden="true"><span style="width:70%"></span></div>
+    </div>
+  </section>
+
+  <main class="wrap lesson">
+    <section>
+      <h2 data-i18n="h_phr">Key phrases</h2>
+      <div class="tablewrap">
+        <table class="pron">
+          <thead><tr><th data-i18n="th_de">German</th><th data-i18n="th_mean">Meaning</th></tr></thead>
+          <tbody id="rows"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section>
+      <h2 data-i18n="h_model">Model dialogue</h2>
+      <p data-i18n="model_hint">Listen to the dialogue, then show the text and its translation.</p>
+      <div id="dialogue"></div>
+    </section>
+
+    <section>
+      <h2 data-i18n="h_mc">Choose the reply</h2>
+      <div id="mc"></div>
+    </section>
+
+    <section>
+      <h2 data-i18n="h_ro">Put the words in order</h2>
+      <div id="ro"></div>
+    </section>
+
+    <section id="saysec">
+      <h2 data-i18n="h_say">Say it</h2>
+      <p data-i18n="say_hint">Listen, then press the microphone and say the phrase aloud.</p>
+      <div id="say"></div>
+    </section>
+
+    <section>
+      <div class="score" id="score"></div>
+      <p class="fb" id="saveStatus"></p>
+      <div class="lessonnav">
+        <a href="../levels/a1.html#conversation" data-i18n="to_level">Back</a>
+        <a class="btn dark" href="a1-conversation-8.html" data-i18n="next">Next lesson</a>
+      </div>
+    </section>
+  </main>
+
+
+  <footer>
+    <div class="wrap">
+      <span>© 2026 DeutschPfad</span>
+      <span data-i18n="foot">Learn German step by step.</span>
+    </div>
+  </footer>
+
+</body>
+</html>

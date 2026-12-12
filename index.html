@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>DeutschPfad – Learn German from A1 to C1</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="main.js" defer></script>
+</head>
+<body>
+
+  <header class="topbar" id="home">
+    <div class="wrap bar">
+      <a class="brand" href="#home">DeutschPfad</a>
+      <nav aria-label="Main">
+        <a href="#home" data-i18n="nav_home">Home</a>
+        <a href="#levels" data-i18n="nav_levels">Levels</a>
+        <a href="#placement" data-i18n="nav_test">Placement Test</a>
+        <a href="#about" data-i18n="nav_about">About</a>
+      </nav>
+<div class="auth-buttons">
+  <a href="auth/login.html" class="login-btn">Login</a>
+  <a href="auth/signup.html" class="signup-btn">Sign Up</a>
+</div>
+
+<button class="lang" id="langBtn" type="button" aria-label="Switch language">العربية</button>    </div>
+  </header>
+
+  <section class="hero">
+    <div class="wrap">
+      <h1 data-i18n="hero_title">Every Great Journey Starts with a Path</h1>
+      <p class="lead" data-i18n="hero_text">Build your German from beginner to advanced.</p>
+      <a class="btn" href="#levels" data-i18n="hero_btn">Begin Your Journey</a>
+
+      <svg class="route" viewBox="0 0 600 230" role="img" aria-label="A1 to C1 path">
+        <path d="M30 190 C90 190,105 150,165 150 S240 110,300 110 S375 70,435 70 S510 30,570 30" pathLength="1"/>
+        <g>
+          <circle cx="30" cy="190" r="7"/><text x="30" y="216">A1</text>
+          <circle cx="165" cy="150" r="7"/><text x="165" y="176">A2</text>
+          <circle cx="300" cy="110" r="7"/><text x="300" y="136">B1</text>
+          <circle cx="435" cy="70" r="7"/><text x="435" y="96">B2</text>
+          <circle cx="570" cy="30" r="7"/><text x="570" y="56">C1</text>
+        </g>
+      </svg>
+    </div>
+  </section>
+
+  <main>
+    <section class="levels" id="levels">
+      <div class="wrap">
+        <h2 data-i18n="levels_title">Choose your level</h2>
+        <div class="grid">
+          <article class="level l1">
+            <h3>A1</h3>
+            <p data-i18n="a1_desc">Beginner</p>
+            <p class="count" data-i18n="lessons">30 lessons</p>
+            <a class="start" href="levels/a1.html" data-i18n="start">Start</a>
+          </article>
+          <article class="level l2">
+            <h3>A2</h3>
+            <p data-i18n="a2_desc">Elementary</p>
+            <p class="count" data-i18n="lessons">30 lessons</p>
+            <a class="start" href="levels/a2.html" data-i18n="start">Start</a>
+          </article>
+          <article class="level l3">
+            <h3>B1</h3>
+            <p data-i18n="b1_desc">Intermediate</p>
+            <p class="count" data-i18n="lessons">30 lessons</p>
+            <a class="start" href="levels/b1.html" data-i18n="start">Start</a>
+          </article>
+          <article class="level l4">
+            <h3>B2</h3>
+            <p data-i18n="b2_desc">Upper intermediate</p>
+            <p class="count" data-i18n="lessons">30 lessons</p>
+            <a class="start" href="levels/b2.html" data-i18n="start">Start</a>
+          </article>
+          <article class="level l5">
+            <h3>C1</h3>
+            <p data-i18n="c1_desc">Advanced</p>
+            <p class="count" data-i18n="lessons">30 lessons</p>
+            <a class="start" href="levels/c1.html" data-i18n="start">Start</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="placement" id="placement">
+      <div class="wrap">
+        <div>
+          <h2 data-i18n="test_title">Not sure where to begin?</h2>
+          <p data-i18n="test_text">Take a short placement test and we will point you to the right level.</p>
+        </div>
+        <a class="btn dark" href="placement.html" data-i18n="test_btn">Take the placement test</a>
+      </div>
+    </section>
+
+    <section class="about" id="about">
+      <div class="wrap narrow">
+        <h2 data-i18n="about_title">About DeutschPfad</h2>
+        <p data-i18n="about_1">DeutschPfad teaches German from zero to advanced, one level at a time, from A1 to C1.</p>
+        <p data-i18n="about_2">Choose a level, then work through four sections: vocabulary, grammar, listening and speaking. Interactive exercises check your progress as you go.</p>
+        <p class="fact" data-i18n="about_3">150 lessons across five levels.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <span>© 2026 DeutschPfad</span>
+      <span data-i18n="foot">Learn German step by step.</span>
+    </div>
+  </footer>
+
+</body>
+</html>

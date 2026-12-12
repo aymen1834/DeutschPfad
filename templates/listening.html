@@ -1,0 +1,33 @@
+<main class="wrap lesson">
+    <section>
+      <h2 data-i18n="h_vocab">Vocabulary</h2>
+      <div class="tablewrap">
+        <table class="pron">
+          <thead><tr><th data-i18n="th_de">German</th><th data-i18n="th_mean">Meaning</th></tr></thead>
+          <tbody id="rows"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section>
+      <h2 data-i18n="h_listen">Listen to the dialogue</h2>
+      <p data-i18n="listen_hint">Listen first without reading. Then show the text to check what you understood.</p>
+      <div id="dialogue"></div>
+    </section>
+
+    <section>
+      <h2 data-i18n="h_dict">Dictation</h2>
+      <p data-i18n="dict_hint">Listen and type what you hear.</p>
+      <div id="dict"></div>
+    </section>
+
+    <section>
+      <h2 data-i18n="h_mc">Comprehension</h2>
+      <div id="mc"></div>
+      <div class="score" id="score"></div>
+      <p class="fb" id="saveStatus"></p>
+      <div class="lessonnav">
+        <a href="{{BACK_HREF}}" data-i18n="to_level">Back</a>{{NEXT_LINK}}
+      </div>
+    </section>
+  </main>

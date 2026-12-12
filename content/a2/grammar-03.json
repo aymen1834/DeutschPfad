@@ -1,0 +1,160 @@
+{
+ "explanation": [
+  [
+   "Modal verbs express ability, obligation, permission or wish: können (can), müssen (must), wollen (want), dürfen (may), sollen (should), möchten (would like). They take a second verb in the infinitive at the end of the sentence.",
+   "الأفعال المساعدة تعبّر عن القدرة أو الواجب أو الإذن أو الرغبة: können (يستطيع)، müssen (يجب)، wollen (يريد)، dürfen (يُسمح)، sollen (ينبغي)، möchten (يودّ). وتأخذ فعلًا ثانيًا بصيغة المصدر في آخر الجملة."
+  ],
+  [
+   "Conjugation: ich kann, du kannst, er kann – ich muss, du musst, er muss – ich will, du willst, er will. Ich and er/sie/es have the same form.",
+   "التصريف: ich kann، du kannst، er kann – ich muss، du musst، er muss – ich will، du willst، er will. وللمتكلم والغائب الصيغة نفسها."
+  ],
+  [
+   "Möchte is the polite form for wishes: Ich möchte einen Kaffee. The modal verb is in position 2 and the infinitive at the end: Ich kann gut schwimmen.",
+   "möchte هي الصيغة المهذبة للرغبة: Ich möchte einen Kaffee. الفعل المساعد في الموضع الثاني والمصدر في النهاية: Ich kann gut schwimmen.",
+   "note"
+  ]
+ ],
+ "examples": [
+  [
+   "können",
+   "can, to be able to",
+   "يستطيع",
+   "Ich kann gut schwimmen."
+  ],
+  [
+   "müssen",
+   "must, to have to",
+   "يجب عليه",
+   "Wir müssen heute lernen."
+  ],
+  [
+   "wollen",
+   "to want to",
+   "يريد",
+   "Er will nach Deutschland reisen."
+  ],
+  [
+   "dürfen",
+   "may, to be allowed to",
+   "يُسمح له",
+   "Hier darf man nicht rauchen."
+  ],
+  [
+   "sollen",
+   "should, to be supposed to",
+   "ينبغي",
+   "Du sollst mehr schlafen."
+  ],
+  [
+   "möchten",
+   "would like to",
+   "يودّ",
+   "Ich möchte einen Tee trinken."
+  ],
+  [
+   "du kannst",
+   "you can",
+   "تستطيع",
+   "Kannst du mir helfen?"
+  ]
+ ],
+ "multipleChoice": [
+  [
+   [
+    "Choose the correct word: Ich ___ gut schwimmen.",
+    "اختر الكلمة الصحيحة: Ich ___ gut schwimmen."
+   ],
+   [
+    "kann",
+    "kannst",
+    "können",
+    "könnt"
+   ],
+   0
+  ],
+  [
+   [
+    "Choose the correct word: Wir ___ heute lernen.",
+    "اختر الكلمة الصحيحة: Wir ___ heute lernen."
+   ],
+   [
+    "muss",
+    "musst",
+    "müsst",
+    "müssen"
+   ],
+   3
+  ],
+  [
+   [
+    "Choose the correct word: Er ___ nach Deutschland reisen.",
+    "اختر الكلمة الصحيحة: Er ___ nach Deutschland reisen."
+   ],
+   [
+    "willst",
+    "wollen",
+    "will",
+    "wollt"
+   ],
+   2
+  ],
+  [
+   [
+    "Choose the correct word: Du ___ mehr schlafen.",
+    "اختر الكلمة الصحيحة: Du ___ mehr schlafen."
+   ],
+   [
+    "soll",
+    "sollst",
+    "sollen",
+    "sollt"
+   ],
+   1
+  ],
+  [
+   [
+    "Where does the second verb go in a sentence with a modal verb?",
+    "أين يوضع الفعل الثاني في جملة فيها فعل مساعد؟"
+   ],
+   [
+    "at the end, in the infinitive",
+    "in position 3, conjugated",
+    "at the beginning",
+    "right after the subject, in the past"
+   ],
+   0
+  ]
+ ],
+ "reorder": [
+  [
+   [
+    "Ich",
+    "kann",
+    "gut",
+    "schwimmen"
+   ],
+   "I can swim well.",
+   "أستطيع السباحة جيدًا."
+  ],
+  [
+   [
+    "Wir",
+    "müssen",
+    "heute",
+    "lernen"
+   ],
+   "We have to study today.",
+   "يجب أن نتعلم اليوم."
+  ],
+  [
+   [
+    "Kannst",
+    "du",
+    "mir",
+    "helfen"
+   ],
+   "Can you help me?",
+   "هل تستطيع مساعدتي؟"
+  ]
+ ]
+}

@@ -1,0 +1,160 @@
+{
+  "voices": {
+    "Anna": "f",
+    "Tom": "m"
+  },
+  "vocab": [
+    [
+      "Hallo",
+      "Hello",
+      "مرحبًا"
+    ],
+    [
+      "Guten Morgen",
+      "Good morning",
+      "صباح الخير"
+    ],
+    [
+      "Guten Tag",
+      "Good day (hello)",
+      "نهارك سعيد (تحية نهارية)"
+    ],
+    [
+      "Guten Abend",
+      "Good evening",
+      "مساء الخير"
+    ],
+    [
+      "Gute Nacht",
+      "Good night",
+      "تصبح على خير"
+    ],
+    [
+      "Wie geht’s?",
+      "How are you? (informal)",
+      "كيف حالك؟ (غير رسمي)"
+    ],
+    [
+      "Danke, gut.",
+      "Thanks, I’m fine.",
+      "شكرًا، بخير."
+    ],
+    [
+      "Und dir?",
+      "And you?",
+      "وأنت؟"
+    ],
+    [
+      "Auf Wiedersehen",
+      "Goodbye",
+      "إلى اللقاء"
+    ],
+    [
+      "Tschüss",
+      "Bye (informal)",
+      "مع السلامة (غير رسمي)"
+    ],
+    [
+      "Bis bald",
+      "See you soon",
+      "أراك قريبًا"
+    ]
+  ],
+  "dialogue": [
+    [
+      "Anna",
+      "Guten Morgen, Tom!",
+      "Good morning, Tom!",
+      "صباح الخير يا Tom!"
+    ],
+    [
+      "Tom",
+      "Guten Morgen, Anna! Wie geht’s?",
+      "Good morning, Anna! How are you?",
+      "صباح الخير يا Anna! كيف حالك؟"
+    ],
+    [
+      "Anna",
+      "Danke, gut. Und dir?",
+      "Thanks, I’m fine. And you?",
+      "شكرًا، بخير. وأنت؟"
+    ],
+    [
+      "Tom",
+      "Auch gut, danke.",
+      "Also fine, thanks.",
+      "بخير أيضًا، شكرًا."
+    ],
+    [
+      "Anna",
+      "Tschüss, bis bald!",
+      "Bye, see you soon!",
+      "مع السلامة، أراك قريبًا!"
+    ],
+    [
+      "Tom",
+      "Tschüss!",
+      "Bye!",
+      "مع السلامة!"
+    ]
+  ],
+  "dictation": [
+    [
+      "Guten Morgen!",
+      "Guten Morgen"
+    ],
+    [
+      "Wie geht’s?",
+      "Wie geht’s"
+    ],
+    [
+      "Danke, gut.",
+      "Danke, gut"
+    ],
+    [
+      "Bis bald!",
+      "Bis bald"
+    ]
+  ],
+  "multipleChoice": [
+    [
+      [
+        "Which greeting do Anna and Tom use?",
+        "ما التحية التي يستعملها Anna وTom؟"
+      ],
+      [
+        "Guten Morgen",
+        "Guten Abend",
+        "Gute Nacht",
+        "Guten Tag"
+      ],
+      0
+    ],
+    [
+      [
+        "How does Anna answer “Wie geht’s?”",
+        "بماذا تجيب Anna عن “Wie geht’s?”"
+      ],
+      [
+        "Tschüss.",
+        "Danke, gut.",
+        "Guten Abend.",
+        "Bis bald."
+      ],
+      1
+    ],
+    [
+      [
+        "Which word do they use to say goodbye?",
+        "ما الكلمة التي يستعملانها للوداع؟"
+      ],
+      [
+        "Hallo",
+        "Gute Nacht",
+        "Tschüss",
+        "Auf Wiedersehen"
+      ],
+      2
+    ]
+  ]
+}

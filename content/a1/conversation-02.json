@@ -1,0 +1,162 @@
+{
+ "voices": {
+  "Empfangsdame": "f",
+  "Besucher": "m"
+ },
+ "phrases": [
+  [
+   "Wie ist dein Nachname?",
+   "What is your last name?",
+   "ما اسم عائلتك؟"
+  ],
+  [
+   "Mein Vorname ist …",
+   "My first name is …",
+   "اسمي الأول …"
+  ],
+  [
+   "Mein Nachname ist …",
+   "My last name is …",
+   "اسم عائلتي …"
+  ],
+  [
+   "Wie schreibt man das?",
+   "How do you spell that?",
+   "كيف يُكتب هذا؟"
+  ],
+  [
+   "Können Sie das buchstabieren?",
+   "Can you spell that?",
+   "هل يمكنك تهجئة ذلك؟"
+  ],
+  [
+   "Kannst du das bitte wiederholen?",
+   "Can you repeat that, please?",
+   "هل يمكنك تكرار ذلك من فضلك؟"
+  ],
+  [
+   "Vielen Dank!",
+   "Thank you very much!",
+   "شكرًا جزيلًا!"
+  ]
+ ],
+ "dialogue": [
+  [
+   "Empfangsdame",
+   "Guten Tag! Wie ist Ihr Name, bitte?",
+   "Good day! What is your name, please?",
+   "مرحبًا! ما اسمك من فضلك؟"
+  ],
+  [
+   "Besucher",
+   "Mein Vorname ist Karim und mein Nachname ist Benali.",
+   "My first name is Karim and my last name is Benali.",
+   "اسمي الأول Karim واسم عائلتي Benali."
+  ],
+  [
+   "Empfangsdame",
+   "Wie schreibt man das? Können Sie das buchstabieren?",
+   "How do you spell that? Can you spell it?",
+   "كيف يُكتب ذلك؟ هل يمكنك تهجئته؟"
+  ],
+  [
+   "Besucher",
+   "Ja: B – E – N – A – L – I.",
+   "Yes: B – E – N – A – L – I.",
+   "نعم: B – E – N – A – L – I."
+  ],
+  [
+   "Empfangsdame",
+   "Vielen Dank, Herr Benali.",
+   "Thank you very much, Mr Benali.",
+   "شكرًا جزيلًا يا سيد Benali."
+  ]
+ ],
+ "multipleChoice": [
+  [
+   [
+    "Reply to “Wie ist dein Nachname?”",
+    "ما الرد المناسب على “Wie ist dein Nachname?”"
+   ],
+   [
+    "Ich komme aus Algerien.",
+    "Ich bin zwanzig.",
+    "Mein Nachname ist Benali.",
+    "Freut mich!"
+   ],
+   2
+  ],
+  [
+   [
+    "Reply to “Wie schreibt man das?”",
+    "ما الرد المناسب على “Wie schreibt man das?”"
+   ],
+   [
+    "Danke, gut.",
+    "B – E – N – A – L – I.",
+    "Ich heiße Karim.",
+    "Tschüss!"
+   ],
+   1
+  ],
+  [
+   [
+    "Reply to “Kannst du das bitte wiederholen?”",
+    "ما الرد المناسب على “Kannst du das bitte wiederholen?”"
+   ],
+   [
+    "Ja, gern. B – E – N – A – L – I.",
+    "Nein, danke.",
+    "Ich bin Student.",
+    "Guten Abend."
+   ],
+   0
+  ]
+ ],
+ "reorder": [
+  [
+   [
+    "Wie",
+    "ist",
+    "Ihr",
+    "Name"
+   ],
+   "What is your name? (formal)",
+   "ما اسمك؟ (رسمي)"
+  ],
+  [
+   [
+    "Mein",
+    "Nachname",
+    "ist",
+    "Benali"
+   ],
+   "My last name is Benali.",
+   "اسم عائلتي Benali."
+  ],
+  [
+   [
+    "Wie",
+    "schreibt",
+    "man",
+    "das"
+   ],
+   "How do you spell that?",
+   "كيف يُكتب هذا؟"
+  ]
+ ],
+ "say": [
+  [
+   "Wie schreibt man das?",
+   "Wie schreibt man das"
+  ],
+  [
+   "Mein Nachname ist Benali.",
+   "Mein Nachname ist Benali"
+  ],
+  [
+   "Können Sie das wiederholen?",
+   "Können Sie das wiederholen"
+  ]
+ ]
+}

@@ -1,0 +1,160 @@
+{
+ "voices": {
+  "Kunde": "m",
+  "Verkäuferin": "f"
+ },
+ "vocab": [
+  [
+   "der Preis",
+   "the price",
+   "السعر"
+  ],
+  [
+   "Wie viel kostet das?",
+   "How much is this?",
+   "بكم هذا؟"
+  ],
+  [
+   "Das kostet …",
+   "It costs …",
+   "سعره …"
+  ],
+  [
+   "der Euro",
+   "the euro",
+   "اليورو"
+  ],
+  [
+   "billig",
+   "cheap",
+   "رخيص"
+  ],
+  [
+   "teuer",
+   "expensive",
+   "غالٍ"
+  ],
+  [
+   "die Tasche",
+   "the bag",
+   "الحقيبة"
+  ],
+  [
+   "das T-Shirt",
+   "the T-shirt",
+   "القميص القطني"
+  ],
+  [
+   "die Hose",
+   "the trousers",
+   "البنطال"
+  ],
+  [
+   "bezahlen",
+   "to pay",
+   "يدفع"
+  ],
+  [
+   "bar / mit Karte",
+   "cash / by card",
+   "نقدًا / بالبطاقة"
+  ]
+ ],
+ "dialogue": [
+  [
+   "Kunde",
+   "Entschuldigung, wie viel kostet die Tasche?",
+   "Excuse me, how much is the bag?",
+   "عفوًا، بكم هذه الحقيبة؟"
+  ],
+  [
+   "Verkäuferin",
+   "Die Tasche kostet zwanzig Euro.",
+   "The bag costs twenty euros.",
+   "الحقيبة بعشرين يورو."
+  ],
+  [
+   "Kunde",
+   "Das ist ein bisschen teuer. Und das T-Shirt?",
+   "That is a bit expensive. And the T-shirt?",
+   "هذا غالٍ قليلًا. وماذا عن القميص؟"
+  ],
+  [
+   "Verkäuferin",
+   "Das T-Shirt kostet nur zehn Euro.",
+   "The T-shirt costs only ten euros.",
+   "القميص بعشرة يورو فقط."
+  ],
+  [
+   "Kunde",
+   "Gut, ich nehme das T-Shirt. Kann ich mit Karte bezahlen?",
+   "Good, I will take the T-shirt. Can I pay by card?",
+   "حسنًا، سآخذ القميص. هل يمكنني الدفع بالبطاقة؟"
+  ],
+  [
+   "Verkäuferin",
+   "Ja, natürlich.",
+   "Yes, of course.",
+   "نعم، بالطبع."
+  ]
+ ],
+ "dictation": [
+  [
+   "Wie viel kostet das?",
+   "Wie viel kostet das"
+  ],
+  [
+   "Das kostet zehn Euro.",
+   "Das kostet zehn Euro"
+  ],
+  [
+   "Das ist zu teuer.",
+   "Das ist zu teuer"
+  ],
+  [
+   "Ich bezahle mit Karte.",
+   "Ich bezahle mit Karte"
+  ]
+ ],
+ "multipleChoice": [
+  [
+   [
+    "How much does the bag cost?",
+    "كم سعر الحقيبة؟"
+   ],
+   [
+    "zehn Euro",
+    "zwanzig Euro",
+    "zwölf Euro",
+    "fünfzehn Euro"
+   ],
+   1
+  ],
+  [
+   [
+    "What does the customer buy?",
+    "ماذا يشتري الزبون؟"
+   ],
+   [
+    "das T-Shirt",
+    "die Tasche",
+    "die Hose",
+    "nichts"
+   ],
+   0
+  ],
+  [
+   [
+    "How does the customer want to pay?",
+    "كيف يريد الزبون أن يدفع؟"
+   ],
+   [
+    "bar",
+    "mit dem Handy",
+    "gar nicht",
+    "mit Karte"
+   ],
+   3
+  ]
+ ]
+}

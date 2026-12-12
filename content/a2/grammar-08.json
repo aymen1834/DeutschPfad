@@ -1,0 +1,162 @@
+{
+ "explanation": [
+  [
+   "To compare, add -er to the adjective: klein → kleiner, schnell → schneller. Use als for “than”: Mein Bruder ist größer als ich.",
+   "للمقارنة نضيف ‑er إلى الصفة: klein ← kleiner، schnell ← schneller. ونستعمل als بمعنى «من»: Mein Bruder ist größer als ich."
+  ],
+  [
+   "The superlative is am + adjective + -sten: am kleinsten, am schnellsten. Before a noun: der/die/das + -ste: der schnellste Zug.",
+   "صيغة التفضيل: am + الصفة + ‑sten: am kleinsten وam schnellsten. وقبل الاسم: der/die/das + ‑ste: der schnellste Zug."
+  ],
+  [
+   "Irregular forms: gut → besser → am besten; viel → mehr → am meisten; gern → lieber → am liebsten. Many short adjectives take an umlaut: groß → größer → am größten, alt → älter → am ältesten.",
+   "صيغ شاذة: gut ← besser ← am besten؛ viel ← mehr ← am meisten؛ gern ← lieber ← am liebsten. وكثير من الصفات القصيرة يتغير فيها حرف العلة: groß ← größer ← am größten، alt ← älter ← am ältesten.",
+   "note"
+  ]
+ ],
+ "examples": [
+  [
+   "klein – kleiner – am kleinsten",
+   "small – smaller – smallest",
+   "صغير – أصغر – الأصغر",
+   "Mein Zimmer ist kleiner als dein Zimmer."
+  ],
+  [
+   "schnell – schneller – am schnellsten",
+   "fast – faster – fastest",
+   "سريع – أسرع – الأسرع",
+   "Der Zug ist schneller als der Bus."
+  ],
+  [
+   "groß – größer – am größten",
+   "big – bigger – biggest",
+   "كبير – أكبر – الأكبر",
+   "Berlin ist größer als Köln."
+  ],
+  [
+   "alt – älter – am ältesten",
+   "old – older – oldest",
+   "كبير سنًا – أكبر – الأكبر",
+   "Mein Bruder ist älter als ich."
+  ],
+  [
+   "gut – besser – am besten",
+   "good – better – best",
+   "جيد – أفضل – الأفضل",
+   "Dieses Buch ist am besten."
+  ],
+  [
+   "gern – lieber – am liebsten",
+   "gladly – rather – most of all",
+   "بسرور – أفضّل – الأكثر تفضيلًا",
+   "Ich trinke lieber Tee als Kaffee."
+  ]
+ ],
+ "multipleChoice": [
+  [
+   [
+    "Choose the correct word: Der Zug ist ___ als der Bus. (schnell)",
+    "اختر الكلمة الصحيحة: Der Zug ist ___ als der Bus. (schnell)"
+   ],
+   [
+    "schnellste",
+    "schneller",
+    "am schnellsten",
+    "schnell"
+   ],
+   1
+  ],
+  [
+   [
+    "Choose the correct word: Mein Bruder ist ___ als ich. (alt)",
+    "اختر الكلمة الصحيحة: Mein Bruder ist ___ als ich. (alt)"
+   ],
+   [
+    "älter",
+    "alter",
+    "ältest",
+    "am ältesten"
+   ],
+   0
+  ],
+  [
+   [
+    "Choose the correct word: Dieses Buch ist ___. (gut, superlative)",
+    "اختر الكلمة الصحيحة: Dieses Buch ist ___. (gut, superlative)"
+   ],
+   [
+    "am gutesten",
+    "besser",
+    "am besser",
+    "am besten"
+   ],
+   3
+  ],
+  [
+   [
+    "Choose the correct word: Ich trinke ___ Tee als Kaffee. (gern)",
+    "اختر الكلمة الصحيحة: Ich trinke ___ Tee als Kaffee. (gern)"
+   ],
+   [
+    "gerner",
+    "besser",
+    "lieber",
+    "mehr"
+   ],
+   2
+  ],
+  [
+   [
+    "Choose the correct word: Berlin ist ___ als Köln. (groß)",
+    "اختر الكلمة الصحيحة: Berlin ist ___ als Köln. (groß)"
+   ],
+   [
+    "großer",
+    "größer",
+    "größte",
+    "am größten"
+   ],
+   1
+  ]
+ ],
+ "reorder": [
+  [
+   [
+    "Mein",
+    "Zimmer",
+    "ist",
+    "kleiner",
+    "als",
+    "dein",
+    "Zimmer"
+   ],
+   "My room is smaller than your room.",
+   "غرفتي أصغر من غرفتك."
+  ],
+  [
+   [
+    "Der",
+    "Zug",
+    "ist",
+    "schneller",
+    "als",
+    "der",
+    "Bus"
+   ],
+   "The train is faster than the bus.",
+   "القطار أسرع من الحافلة."
+  ],
+  [
+   [
+    "Ich",
+    "trinke",
+    "lieber",
+    "Tee",
+    "als",
+    "Kaffee"
+   ],
+   "I prefer tea to coffee.",
+   "أفضّل الشاي على القهوة."
+  ]
+ ]
+}

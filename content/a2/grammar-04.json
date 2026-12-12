@@ -1,0 +1,162 @@
+{
+ "explanation": [
+  [
+   "Separable verbs have a prefix that separates in a main clause and goes to the end of the sentence: aufstehen → Ich stehe um sieben Uhr auf.",
+   "الأفعال المنفصلة لها بادئة تنفصل في الجملة الرئيسية وتذهب إلى آخر الجملة: aufstehen ← Ich stehe um sieben Uhr auf."
+  ],
+  [
+   "Common prefixes: an-, auf-, aus-, ein-, mit-, vor-, zu-, zurück-. Examples: anrufen, einkaufen, mitkommen, ankommen, aufmachen, zumachen.",
+   "بادئات شائعة: an‑ وauf‑ وaus‑ وein‑ وmit‑ وvor‑ وzu‑ وzurück‑. أمثلة: anrufen وeinkaufen وmitkommen وankommen وaufmachen وzumachen."
+  ],
+  [
+   "With a modal verb the verb stays together: Ich muss früh aufstehen. In the perfect, -ge- goes between the prefix and the stem: Ich bin früh aufgestanden.",
+   "مع فعل مساعد يبقى الفعل متصلًا: Ich muss früh aufstehen. وفي الماضي التام تدخل ‑ge‑ بين البادئة والجذر: Ich bin früh aufgestanden.",
+   "note"
+  ]
+ ],
+ "examples": [
+  [
+   "aufstehen",
+   "to get up",
+   "يستيقظ",
+   "Ich stehe um sieben Uhr auf."
+  ],
+  [
+   "einkaufen",
+   "to shop",
+   "يتسوّق",
+   "Wir kaufen im Supermarkt ein."
+  ],
+  [
+   "anrufen",
+   "to call",
+   "يتصل",
+   "Ich rufe dich heute an."
+  ],
+  [
+   "mitkommen",
+   "to come along",
+   "يرافق",
+   "Kommst du mit?"
+  ],
+  [
+   "ankommen",
+   "to arrive",
+   "يصل",
+   "Der Zug kommt um acht Uhr an."
+  ],
+  [
+   "aufmachen",
+   "to open",
+   "يفتح",
+   "Mach bitte das Fenster auf!"
+  ],
+  [
+   "zumachen",
+   "to close",
+   "يغلق",
+   "Er macht die Tür zu."
+  ]
+ ],
+ "multipleChoice": [
+  [
+   [
+    "Choose the correct sentence.",
+    "اختر الجملة الصحيحة."
+   ],
+   [
+    "Ich aufstehe um sieben Uhr.",
+    "Ich stehe um sieben Uhr auf.",
+    "Auf ich stehe um sieben Uhr.",
+    "Ich stehe aufum sieben Uhr."
+   ],
+   1
+  ],
+  [
+   [
+    "Choose the correct sentence.",
+    "اختر الجملة الصحيحة."
+   ],
+   [
+    "Der Zug kommt um acht Uhr an.",
+    "Der Zug ankommt um acht Uhr.",
+    "Der Zug um acht kommt Uhr an.",
+    "Der Zug kommt um acht Uhr."
+   ],
+   0
+  ],
+  [
+   [
+    "Choose the correct word: Ich muss früh ___.",
+    "اختر الكلمة الصحيحة: Ich muss früh ___."
+   ],
+   [
+    "stehen auf",
+    "auf stehen",
+    "aufgestanden",
+    "aufstehen"
+   ],
+   3
+  ],
+  [
+   [
+    "Choose the correct word: Wir haben im Supermarkt ___.",
+    "اختر الكلمة الصحيحة: Wir haben im Supermarkt ___."
+   ],
+   [
+    "geeinkauft",
+    "einkaufen",
+    "eingekauft",
+    "einkauft"
+   ],
+   2
+  ],
+  [
+   [
+    "Where does the prefix of a separable verb go in a main clause?",
+    "أين تذهب بادئة الفعل المنفصل في الجملة الرئيسية؟"
+   ],
+   [
+    "before the verb",
+    "to the end of the sentence",
+    "right after the subject",
+    "it never moves"
+   ],
+   1
+  ]
+ ],
+ "reorder": [
+  [
+   [
+    "Ich",
+    "stehe",
+    "um",
+    "sieben",
+    "Uhr",
+    "auf"
+   ],
+   "I get up at seven o’clock.",
+   "أستيقظ في السابعة."
+  ],
+  [
+   [
+    "Kommst",
+    "du",
+    "mit"
+   ],
+   "Are you coming along?",
+   "هل ستأتي معنا؟"
+  ],
+  [
+   [
+    "Er",
+    "macht",
+    "die",
+    "Tür",
+    "zu"
+   ],
+   "He closes the door.",
+   "هو يغلق الباب."
+  ]
+ ]
+}

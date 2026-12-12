@@ -1,0 +1,169 @@
+{
+ "voices": {
+  "Mara": "f",
+  "Ali": "m"
+ },
+ "phrases": [
+  [
+   "Hast du Geschwister?",
+   "Do you have siblings?",
+   "هل لديك إخوة؟"
+  ],
+  [
+   "Ich habe einen Bruder.",
+   "I have a brother.",
+   "لدي أخ."
+  ],
+  [
+   "Ich habe eine Schwester.",
+   "I have a sister.",
+   "لدي أخت."
+  ],
+  [
+   "Ich bin Einzelkind.",
+   "I am an only child.",
+   "أنا الابن الوحيد."
+  ],
+  [
+   "Meine Eltern wohnen in …",
+   "My parents live in …",
+   "والداي يسكنان في …"
+  ],
+  [
+   "Wie heißt dein Bruder?",
+   "What is your brother’s name?",
+   "ما اسم أخيك؟"
+  ],
+  [
+   "Er / Sie ist … Jahre alt.",
+   "He / She is … years old.",
+   "عمره / عمرها … سنة."
+  ]
+ ],
+ "dialogue": [
+  [
+   "Mara",
+   "Hast du Geschwister, Ali?",
+   "Do you have siblings, Ali?",
+   "هل لديك إخوة يا Ali؟"
+  ],
+  [
+   "Ali",
+   "Ja, ich habe einen Bruder und eine Schwester.",
+   "Yes, I have a brother and a sister.",
+   "نعم، لدي أخ وأخت."
+  ],
+  [
+   "Mara",
+   "Wie heißen sie?",
+   "What are their names?",
+   "ما اسماهما؟"
+  ],
+  [
+   "Ali",
+   "Mein Bruder heißt Younes. Er ist zwölf. Meine Schwester heißt Dalia. Sie ist siebzehn.",
+   "My brother is called Younes. He is twelve. My sister is called Dalia. She is seventeen.",
+   "اسم أخي Younes وعمره اثنتا عشرة سنة. واسم أختي Dalia وعمرها سبع عشرة سنة."
+  ],
+  [
+   "Mara",
+   "Und deine Eltern?",
+   "And your parents?",
+   "وماذا عن والديك؟"
+  ],
+  [
+   "Ali",
+   "Meine Eltern wohnen in Tlemcen.",
+   "My parents live in Tlemcen.",
+   "والداي يسكنان في تلمسان."
+  ]
+ ],
+ "multipleChoice": [
+  [
+   [
+    "Reply to “Hast du Geschwister?”",
+    "ما الرد المناسب على “Hast du Geschwister?”"
+   ],
+   [
+    "Ich wohne in Oran.",
+    "Ich heiße Ali.",
+    "Danke, gut.",
+    "Ja, ich habe einen Bruder."
+   ],
+   3
+  ],
+  [
+   [
+    "Reply to “Wie heißt dein Bruder?”",
+    "ما الرد المناسب على “Wie heißt dein Bruder?”"
+   ],
+   [
+    "Sie ist siebzehn.",
+    "Ich bin Einzelkind.",
+    "Er heißt Younes.",
+    "Meine Eltern wohnen hier."
+   ],
+   2
+  ],
+  [
+   [
+    "Reply to “Wie alt ist deine Schwester?”",
+    "ما الرد المناسب على “Wie alt ist deine Schwester?”"
+   ],
+   [
+    "Er ist zwölf.",
+    "Sie ist siebzehn.",
+    "Ich bin zwölf.",
+    "Sie heißt Dalia."
+   ],
+   1
+  ]
+ ],
+ "reorder": [
+  [
+   [
+    "Meine",
+    "Eltern",
+    "wohnen",
+    "in",
+    "Tlemcen"
+   ],
+   "My parents live in Tlemcen.",
+   "والداي يسكنان في تلمسان."
+  ],
+  [
+   [
+    "Er",
+    "ist",
+    "zwölf",
+    "Jahre",
+    "alt"
+   ],
+   "He is twelve years old.",
+   "عمره اثنتا عشرة سنة."
+  ],
+  [
+   [
+    "Hast",
+    "du",
+    "Geschwister"
+   ],
+   "Do you have siblings?",
+   "هل لديك إخوة؟"
+  ]
+ ],
+ "say": [
+  [
+   "Hast du Geschwister?",
+   "Hast du Geschwister"
+  ],
+  [
+   "Ich habe eine Schwester.",
+   "Ich habe eine Schwester"
+  ],
+  [
+   "Meine Eltern wohnen in Tlemcen.",
+   "Meine Eltern wohnen in Tlemcen"
+  ]
+ ]
+}

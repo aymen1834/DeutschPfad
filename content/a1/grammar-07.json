@@ -1,0 +1,147 @@
+{
+ "explanation": [
+  [
+   "Use nicht to negate verbs, adjectives and whole sentences: Ich komme nicht. Das Auto ist nicht neu.",
+   "نستعمل nicht لنفي الأفعال والصفات والجمل كاملة: Ich komme nicht. Das Auto ist nicht neu."
+  ],
+  [
+   "Use kein to negate a noun that has ein or no article: Ich habe ein Auto → Ich habe kein Auto. Ich habe Zeit → Ich habe keine Zeit.",
+   "نستعمل kein لنفي اسم يسبقه ein أو لا أداة له: Ich habe ein Auto ← Ich habe kein Auto. Ich habe Zeit ← Ich habe keine Zeit."
+  ],
+  [
+   "Kein takes the endings of ein: kein Auto, keine Zeit, keine Kinder. For a masculine noun after haben it becomes keinen: Ich habe keinen Bruder.",
+   "تأخذ kein نهايات ein: kein Auto، keine Zeit، keine Kinder. ومع اسم مذكر بعد haben تصبح keinen: Ich habe keinen Bruder.",
+   "note"
+  ]
+ ],
+ "examples": [
+  [
+   "nicht",
+   "not (verbs and sentences)",
+   "لا / ليس (للأفعال والجمل)",
+   "Ich komme nicht."
+  ],
+  [
+   "nicht",
+   "not + adjective",
+   "ليس + صفة",
+   "Das Auto ist nicht neu."
+  ],
+  [
+   "kein",
+   "no (neuter)",
+   "لا (محايد)",
+   "Ich habe kein Auto."
+  ],
+  [
+   "keine",
+   "no (feminine / plural)",
+   "لا (مؤنث / جمع)",
+   "Ich habe keine Zeit."
+  ],
+  [
+   "keinen",
+   "no (masculine, after haben)",
+   "لا (مذكر بعد haben)",
+   "Ich habe keinen Bruder."
+  ]
+ ],
+ "multipleChoice": [
+  [
+   [
+    "Choose the correct word: Ich habe ___ Auto.",
+    "اختر الكلمة الصحيحة: Ich habe ___ Auto."
+   ],
+   [
+    "nicht",
+    "keine",
+    "keinen",
+    "kein"
+   ],
+   3
+  ],
+  [
+   [
+    "Choose the correct word: Ich habe ___ Zeit.",
+    "اختر الكلمة الصحيحة: Ich habe ___ Zeit."
+   ],
+   [
+    "nicht",
+    "kein",
+    "keine",
+    "keinen"
+   ],
+   2
+  ],
+  [
+   [
+    "Choose the correct word: Das Wetter ist ___ gut.",
+    "اختر الكلمة الصحيحة: Das Wetter ist ___ gut."
+   ],
+   [
+    "kein",
+    "nicht",
+    "keine",
+    "keinen"
+   ],
+   1
+  ],
+  [
+   [
+    "Choose the correct word: Er hat ___ Bruder.",
+    "اختر الكلمة الصحيحة: Er hat ___ Bruder."
+   ],
+   [
+    "keinen",
+    "kein",
+    "keine",
+    "nicht"
+   ],
+   0
+  ],
+  [
+   [
+    "Choose the correct word: Wir haben ___ Kinder.",
+    "اختر الكلمة الصحيحة: Wir haben ___ Kinder."
+   ],
+   [
+    "kein",
+    "nicht",
+    "keinen",
+    "keine"
+   ],
+   3
+  ]
+ ],
+ "reorder": [
+  [
+   [
+    "Ich",
+    "komme",
+    "nicht"
+   ],
+   "I am not coming.",
+   "أنا لا آتي."
+  ],
+  [
+   [
+    "Ich",
+    "habe",
+    "kein",
+    "Auto"
+   ],
+   "I do not have a car.",
+   "ليس لدي سيارة."
+  ],
+  [
+   [
+    "Sie",
+    "hat",
+    "keine",
+    "Zeit"
+   ],
+   "She has no time.",
+   "ليس لديها وقت."
+  ]
+ ]
+}

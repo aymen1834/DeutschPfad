@@ -1,0 +1,166 @@
+{
+  "voices": {
+    "Lea": "f",
+    "Karim": "m"
+  },
+  "phrases": [
+    [
+      "Wie heißt du?",
+      "What’s your name?",
+      "ما اسمك؟"
+    ],
+    [
+      "Ich heiße …",
+      "My name is …",
+      "اسمي …"
+    ],
+    [
+      "Und du?",
+      "And you?",
+      "وأنت؟"
+    ],
+    [
+      "Woher kommst du?",
+      "Where are you from?",
+      "من أين أنت؟"
+    ],
+    [
+      "Ich komme aus …",
+      "I come from …",
+      "أنا من …"
+    ],
+    [
+      "Freut mich!",
+      "Nice to meet you!",
+      "تشرفت بمعرفتك!"
+    ],
+    [
+      "Freut mich auch!",
+      "Nice to meet you too!",
+      "وأنا أيضًا سعيد بمعرفتك!"
+    ]
+  ],
+  "dialogue": [
+    [
+      "Lea",
+      "Hallo! Ich heiße Lea. Und du?",
+      "Hello! My name is Lea. And you?",
+      "مرحبًا! اسمي Lea. وأنت؟"
+    ],
+    [
+      "Karim",
+      "Hallo, Lea! Ich heiße Karim.",
+      "Hello, Lea! My name is Karim.",
+      "مرحبًا يا Lea! اسمي Karim."
+    ],
+    [
+      "Lea",
+      "Woher kommst du?",
+      "Where are you from?",
+      "من أين أنت؟"
+    ],
+    [
+      "Karim",
+      "Ich komme aus Algerien. Und du?",
+      "I come from Algeria. And you?",
+      "أنا من الجزائر. وأنت؟"
+    ],
+    [
+      "Lea",
+      "Ich komme aus Deutschland. Freut mich!",
+      "I come from Germany. Nice to meet you!",
+      "أنا من ألمانيا. تشرفت بمعرفتك!"
+    ],
+    [
+      "Karim",
+      "Freut mich auch!",
+      "Nice to meet you too!",
+      "وأنا أيضًا سعيد بمعرفتك!"
+    ]
+  ],
+  "multipleChoice": [
+    [
+      [
+        "Which reply fits “Wie heißt du?”",
+        "أي رد يناسب “Wie heißt du?”"
+      ],
+      [
+        "Ich heiße Karim.",
+        "Ich komme aus Algerien.",
+        "Freut mich!",
+        "Tschüss!"
+      ],
+      0
+    ],
+    [
+      [
+        "Which reply fits “Woher kommst du?”",
+        "أي رد يناسب “Woher kommst du?”"
+      ],
+      [
+        "Ich heiße Lea.",
+        "Danke, gut.",
+        "Ich komme aus Algerien.",
+        "Guten Abend."
+      ],
+      2
+    ],
+    [
+      [
+        "Which reply fits “Freut mich!”",
+        "أي رد يناسب “Freut mich!”"
+      ],
+      [
+        "Woher kommst du?",
+        "Freut mich auch!",
+        "Gute Nacht.",
+        "Ich heiße Lea."
+      ],
+      1
+    ]
+  ],
+  "reorder": [
+    [
+      [
+        "Ich",
+        "heiße",
+        "Karim"
+      ],
+      "My name is Karim.",
+      "اسمي Karim."
+    ],
+    [
+      [
+        "Woher",
+        "kommst",
+        "du"
+      ],
+      "Where are you from?",
+      "من أين أنت؟"
+    ],
+    [
+      [
+        "Ich",
+        "komme",
+        "aus",
+        "Algerien"
+      ],
+      "I come from Algeria.",
+      "أنا من الجزائر."
+    ]
+  ],
+  "say": [
+    [
+      "Ich heiße Karim.",
+      "Ich heiße Karim"
+    ],
+    [
+      "Woher kommst du?",
+      "Woher kommst du"
+    ],
+    [
+      "Freut mich!",
+      "Freut mich"
+    ]
+  ]
+}

@@ -1,0 +1,160 @@
+{
+ "explanation": [
+  [
+   "The perfect (Perfekt) is the usual tense for talking about the past in conversation. It has two parts: a form of haben (or sein) in position 2 and the past participle at the end of the sentence.",
+   "الماضي التام (Perfekt) هو الزمن المعتاد للحديث عن الماضي في المحادثة. له جزءان: صيغة من haben (أو sein) في الموضع الثاني، واسم المفعول (Partizip II) في آخر الجملة."
+  ],
+  [
+   "Regular verbs form the participle with ge- + stem + -t: machen → gemacht, lernen → gelernt, spielen → gespielt. Irregular verbs use ge- + stem + -en and often change the vowel: schreiben → geschrieben, trinken → getrunken, essen → gegessen.",
+   "الأفعال المنتظمة تصوغ اسم المفعول بـ ge‑ + الجذر + ‑t: machen ← gemacht، lernen ← gelernt، spielen ← gespielt. والأفعال الشاذة بـ ge‑ + الجذر + ‑en وغالبًا يتغير حرف العلة: schreiben ← geschrieben، trinken ← getrunken، essen ← gegessen."
+  ],
+  [
+   "Verbs ending in -ieren and verbs with the prefixes be-, ver-, er-, ent- have no ge-: studieren → studiert, besuchen → besucht, verstehen → verstanden.",
+   "الأفعال المنتهية بـ ‑ieren والأفعال ذات البادئات be‑ وver‑ وer‑ وent‑ لا تأخذ ge‑: studieren ← studiert، besuchen ← besucht، verstehen ← verstanden.",
+   "note"
+  ]
+ ],
+ "examples": [
+  [
+   "ich habe gemacht",
+   "I did / I have done",
+   "فعلتُ",
+   "Ich habe Hausaufgaben gemacht."
+  ],
+  [
+   "du hast gelernt",
+   "you studied",
+   "درستَ",
+   "Du hast viel gelernt."
+  ],
+  [
+   "er hat gespielt",
+   "he played",
+   "لعب",
+   "Er hat Fußball gespielt."
+  ],
+  [
+   "wir haben gegessen",
+   "we ate",
+   "أكلنا",
+   "Wir haben Pizza gegessen."
+  ],
+  [
+   "ihr habt getrunken",
+   "you drank",
+   "شربتم",
+   "Ihr habt Tee getrunken."
+  ],
+  [
+   "sie haben geschrieben",
+   "they wrote",
+   "كتبوا",
+   "Sie haben einen Brief geschrieben."
+  ],
+  [
+   "ich habe studiert",
+   "I studied (no ge- after -ieren)",
+   "درستُ (بلا ge‑ مع ‑ieren)",
+   "Ich habe Informatik studiert."
+  ]
+ ],
+ "multipleChoice": [
+  [
+   [
+    "Choose the correct word: Ich ___ gestern Fußball gespielt.",
+    "اختر الكلمة الصحيحة: Ich ___ gestern Fußball gespielt."
+   ],
+   [
+    "bin",
+    "hat",
+    "habe",
+    "wurde"
+   ],
+   2
+  ],
+  [
+   [
+    "Choose the correct word: Wir haben Pizza ___.",
+    "اختر الكلمة الصحيحة: Wir haben Pizza ___."
+   ],
+   [
+    "gegesst",
+    "gegessen",
+    "geessen",
+    "essen"
+   ],
+   1
+  ],
+  [
+   [
+    "Choose the correct word: Er hat einen Brief ___.",
+    "اختر الكلمة الصحيحة: Er hat einen Brief ___."
+   ],
+   [
+    "geschrieben",
+    "geschreibt",
+    "geschreiben",
+    "geschriebt"
+   ],
+   0
+  ],
+  [
+   [
+    "Choose the correct word: Sie hat Informatik ___.",
+    "اختر الكلمة الصحيحة: Sie hat Informatik ___."
+   ],
+   [
+    "gestudiert",
+    "studieren",
+    "gestudieren",
+    "studiert"
+   ],
+   3
+  ],
+  [
+   [
+    "Choose the correct word: Du ___ viel gelernt.",
+    "اختر الكلمة الصحيحة: Du ___ viel gelernt."
+   ],
+   [
+    "habe",
+    "hat",
+    "hast",
+    "habt"
+   ],
+   2
+  ]
+ ],
+ "reorder": [
+  [
+   [
+    "Ich",
+    "habe",
+    "Hausaufgaben",
+    "gemacht"
+   ],
+   "I did my homework.",
+   "فعلتُ واجباتي."
+  ],
+  [
+   [
+    "Wir",
+    "haben",
+    "Pizza",
+    "gegessen"
+   ],
+   "We ate pizza.",
+   "أكلنا بيتزا."
+  ],
+  [
+   [
+    "Er",
+    "hat",
+    "Fußball",
+    "gespielt"
+   ],
+   "He played football.",
+   "لعب كرة القدم."
+  ]
+ ]
+}

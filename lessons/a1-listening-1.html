@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Greetings and goodbyes – DeutschPfad</title>
+  <link rel="stylesheet" href="../style.css">
+  <script>window.LESSON = {"meta":{"level":"a1","section":"listening","n":1,"total":10,"titleEn":"Greetings and goodbyes","titleAr":"التحيات والوداع"},"voices":{"Anna":"f","Tom":"m"},"vocab":[["Hallo","Hello","مرحبًا"],["Guten Morgen","Good morning","صباح الخير"],["Guten Tag","Good day (hello)","نهارك سعيد (تحية نهارية)"],["Guten Abend","Good evening","مساء الخير"],["Gute Nacht","Good night","تصبح على خير"],["Wie geht’s?","How are you? (informal)","كيف حالك؟ (غير رسمي)"],["Danke, gut.","Thanks, I’m fine.","شكرًا، بخير."],["Und dir?","And you?","وأنت؟"],["Auf Wiedersehen","Goodbye","إلى اللقاء"],["Tschüss","Bye (informal)","مع السلامة (غير رسمي)"],["Bis bald","See you soon","أراك قريبًا"]],"dialogue":[["Anna","Guten Morgen, Tom!","Good morning, Tom!","صباح الخير يا Tom!"],["Tom","Guten Morgen, Anna! Wie geht’s?","Good morning, Anna! How are you?","صباح الخير يا Anna! كيف حالك؟"],["Anna","Danke, gut. Und dir?","Thanks, I’m fine. And you?","شكرًا، بخير. وأنت؟"],["Tom","Auch gut, danke.","Also fine, thanks.","بخير أيضًا، شكرًا."],["Anna","Tschüss, bis bald!","Bye, see you soon!","مع السلامة، أراك قريبًا!"],["Tom","Tschüss!","Bye!","مع السلامة!"]],"dictation":[["Guten Morgen!","Guten Morgen"],["Wie geht’s?","Wie geht’s"],["Danke, gut.","Danke, gut"],["Bis bald!","Bis bald"]],"multipleChoice":[[["Which greeting do Anna and Tom use?","ما التحية التي يستعملها Anna وTom؟"],["Guten Morgen","Guten Abend","Gute Nacht","Guten Tag"],0],[["How does Anna answer “Wie geht’s?”","بماذا تجيب Anna عن “Wie geht’s?”"],["Tschüss.","Danke, gut.","Guten Abend.","Bis bald."],1],[["Which word do they use to say goodbye?","ما الكلمة التي يستعملانها للوداع؟"],["Hallo","Gute Nacht","Tschüss","Auf Wiedersehen"],2]]};</script>
+  <script src="common.js"></script>
+  <script src="listening.js" defer></script>
+  <script type="module" src="progress.js"></script>
+  <script src="../main.js" defer></script>
+</head>
+<body>
+
+  <header class="topbar">
+    <div class="wrap bar">
+      <a class="brand" href="../index.html">DeutschPfad</a>
+      <nav aria-label="Main">
+        <a href="../index.html#home" data-i18n="nav_home">Home</a>
+        <a href="../index.html#levels" data-i18n="nav_levels">Levels</a>
+        <a href="../index.html#placement" data-i18n="nav_test">Placement Test</a>
+        <a href="../index.html#about" data-i18n="nav_about">About</a>
+      </nav>
+      <button class="lang" id="langBtn" type="button" aria-label="Switch language">العربية</button>
+    </div>
+  </header>
+
+  <section class="levelhead">
+    <div class="wrap">
+      <a class="back" href="../levels/a1.html#listening" data-i18n="back">← A1</a>
+      <h1 data-i18n="lesson_title">Greetings and goodbyes</h1>
+      <p class="lead" data-i18n="kicker">A1 · Listening · Lesson 1 of 10</p>
+      <div class="progress" aria-hidden="true"><span style="width:10%"></span></div>
+    </div>
+  </section>
+
+  <main class="wrap lesson">
+    <section>
+      <h2 data-i18n="h_vocab">Vocabulary</h2>
+      <div class="tablewrap">
+        <table class="pron">
+          <thead><tr><th data-i18n="th_de">German</th><th data-i18n="th_mean">Meaning</th></tr></thead>
+          <tbody id="rows"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section>
+      <h2 data-i18n="h_listen">Listen to the dialogue</h2>
+      <p data-i18n="listen_hint">Listen first without reading. Then show the text to check what you understood.</p>
+      <div id="dialogue"></div>
+    </section>
+
+    <section>
+      <h2 data-i18n="h_dict">Dictation</h2>
+      <p data-i18n="dict_hint">Listen and type what you hear.</p>
+      <div id="dict"></div>
+    </section>
+
+    <section>
+      <h2 data-i18n="h_mc">Comprehension</h2>
+      <div id="mc"></div>
+      <div class="score" id="score"></div>
+      <p class="fb" id="saveStatus"></p>
+      <div class="lessonnav">
+        <a href="../levels/a1.html#listening" data-i18n="to_level">Back</a>
+        <a class="btn dark" href="a1-listening-2.html" data-i18n="next">Next lesson</a>
+      </div>
+    </section>
+  </main>
+
+
+  <footer>
+    <div class="wrap">
+      <span>© 2026 DeutschPfad</span>
+      <span data-i18n="foot">Learn German step by step.</span>
+    </div>
+  </footer>
+
+</body>
+</html>

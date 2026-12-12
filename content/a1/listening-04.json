@@ -1,0 +1,160 @@
+{
+ "voices": {
+  "Lena": "f",
+  "Omar": "m"
+ },
+ "vocab": [
+  [
+   "Deutschland",
+   "Germany",
+   "ألمانيا"
+  ],
+  [
+   "Frankreich",
+   "France",
+   "فرنسا"
+  ],
+  [
+   "Spanien",
+   "Spain",
+   "إسبانيا"
+  ],
+  [
+   "Italien",
+   "Italy",
+   "إيطاليا"
+  ],
+  [
+   "die Türkei",
+   "Turkey",
+   "تركيا"
+  ],
+  [
+   "Ägypten",
+   "Egypt",
+   "مصر"
+  ],
+  [
+   "Marokko",
+   "Morocco",
+   "المغرب"
+  ],
+  [
+   "Algerien",
+   "Algeria",
+   "الجزائر"
+  ],
+  [
+   "Englisch",
+   "English",
+   "الإنجليزية"
+  ],
+  [
+   "Spanisch",
+   "Spanish",
+   "الإسبانية"
+  ],
+  [
+   "Türkisch",
+   "Turkish",
+   "التركية"
+  ]
+ ],
+ "dialogue": [
+  [
+   "Lena",
+   "Woher kommst du, Omar?",
+   "Where are you from, Omar?",
+   "من أين أنت يا Omar؟"
+  ],
+  [
+   "Omar",
+   "Ich komme aus Marokko. Und du?",
+   "I come from Morocco. And you?",
+   "أنا من المغرب. وأنت؟"
+  ],
+  [
+   "Lena",
+   "Ich komme aus Deutschland, aus Berlin.",
+   "I come from Germany, from Berlin.",
+   "أنا من ألمانيا، من برلين."
+  ],
+  [
+   "Omar",
+   "Welche Sprachen sprichst du?",
+   "Which languages do you speak?",
+   "ما اللغات التي تتحدثينها؟"
+  ],
+  [
+   "Lena",
+   "Ich spreche Deutsch, Englisch und ein bisschen Spanisch.",
+   "I speak German, English and a little Spanish.",
+   "أتحدث الألمانية والإنجليزية وقليلًا من الإسبانية."
+  ],
+  [
+   "Omar",
+   "Ich spreche Arabisch, Französisch und Englisch.",
+   "I speak Arabic, French and English.",
+   "أتحدث العربية والفرنسية والإنجليزية."
+  ]
+ ],
+ "dictation": [
+  [
+   "Ich komme aus Marokko.",
+   "Ich komme aus Marokko"
+  ],
+  [
+   "Wir sprechen Englisch.",
+   "Wir sprechen Englisch"
+  ],
+  [
+   "Sie kommt aus Deutschland.",
+   "Sie kommt aus Deutschland"
+  ],
+  [
+   "Spricht er Spanisch?",
+   "Spricht er Spanisch"
+  ]
+ ],
+ "multipleChoice": [
+  [
+   [
+    "Where is Omar from?",
+    "من أين Omar؟"
+   ],
+   [
+    "Marokko",
+    "Ägypten",
+    "Algerien",
+    "Spanien"
+   ],
+   0
+  ],
+  [
+   [
+    "Where does Lena come from?",
+    "من أين Lena؟"
+   ],
+   [
+    "Frankreich",
+    "Italien",
+    "Spanien",
+    "Deutschland"
+   ],
+   3
+  ],
+  [
+   [
+    "Which language does Lena speak only a little?",
+    "أي لغة تتحدثها Lena قليلًا فقط؟"
+   ],
+   [
+    "Englisch",
+    "Türkisch",
+    "Spanisch",
+    "Französisch"
+   ],
+   2
+  ]
+ ]
+}

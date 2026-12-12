@@ -1,0 +1,151 @@
+{
+ "explanation": [
+  [
+   "Sein (to be) is the most important verb in German. It is irregular, so you have to learn its forms by heart.",
+   "الفعل sein (يكون) أهم فعل في الألمانية. وهو شاذّ، لذلك يجب حفظ تصريفه."
+  ],
+  [
+   "ich bin, du bist, er/sie/es ist, wir sind, ihr seid, sie/Sie sind. We use sein for names, origin, jobs, age and states: “Ich bin Student.”",
+   "ich bin، du bist، er/sie/es ist، wir sind، ihr seid، sie/Sie sind. نستعمله للاسم والأصل والمهنة والعمر والحالة: “Ich bin Student.”"
+  ],
+  [
+   "In German there is no article before a job: Ich bin Lehrer (not “ein Lehrer”).",
+   "في الألمانية لا نضع أداة قبل المهنة: Ich bin Lehrer (وليس ein Lehrer).",
+   "note"
+  ]
+ ],
+ "examples": [
+  [
+   "ich bin",
+   "I am",
+   "أنا",
+   "Ich bin Student."
+  ],
+  [
+   "du bist",
+   "you are (informal)",
+   "أنت",
+   "Du bist müde."
+  ],
+  [
+   "er / sie / es ist",
+   "he / she / it is",
+   "هو / هي / هو (لغير العاقل)",
+   "Sie ist Ärztin."
+  ],
+  [
+   "wir sind",
+   "we are",
+   "نحن",
+   "Wir sind in Tlemcen."
+  ],
+  [
+   "ihr seid",
+   "you are (plural, informal)",
+   "أنتم",
+   "Ihr seid Freunde."
+  ],
+  [
+   "sie / Sie sind",
+   "they are / you are (formal)",
+   "هم / حضرتك",
+   "Sie sind Lehrer."
+  ]
+ ],
+ "multipleChoice": [
+  [
+   [
+    "Choose the correct word: Ich ___ müde.",
+    "اختر الكلمة الصحيحة: Ich ___ müde."
+   ],
+   [
+    "bist",
+    "ist",
+    "bin",
+    "sind"
+   ],
+   2
+  ],
+  [
+   [
+    "Choose the correct word: Wir ___ Freunde.",
+    "اختر الكلمة الصحيحة: Wir ___ Freunde."
+   ],
+   [
+    "bin",
+    "sind",
+    "ist",
+    "seid"
+   ],
+   1
+  ],
+  [
+   [
+    "Choose the correct word: Du ___ Student.",
+    "اختر الكلمة الصحيحة: Du ___ Student."
+   ],
+   [
+    "bist",
+    "bin",
+    "ist",
+    "seid"
+   ],
+   0
+  ],
+  [
+   [
+    "Choose the correct word: Ihr ___ in Berlin.",
+    "اختر الكلمة الصحيحة: Ihr ___ in Berlin."
+   ],
+   [
+    "sind",
+    "bist",
+    "ist",
+    "seid"
+   ],
+   3
+  ],
+  [
+   [
+    "Choose the correct word: Anna ___ Ärztin.",
+    "اختر الكلمة الصحيحة: Anna ___ Ärztin."
+   ],
+   [
+    "bist",
+    "sind",
+    "ist",
+    "bin"
+   ],
+   2
+  ]
+ ],
+ "reorder": [
+  [
+   [
+    "Ich",
+    "bin",
+    "Student"
+   ],
+   "I am a student.",
+   "أنا طالب."
+  ],
+  [
+   [
+    "Wir",
+    "sind",
+    "müde"
+   ],
+   "We are tired.",
+   "نحن متعبون."
+  ],
+  [
+   [
+    "Sie",
+    "ist",
+    "Ärztin"
+   ],
+   "She is a doctor.",
+   "هي طبيبة."
+  ]
+ ]
+}

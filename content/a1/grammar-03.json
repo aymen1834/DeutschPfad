@@ -1,0 +1,158 @@
+{
+ "explanation": [
+  [
+   "Regular verbs take the stem of the infinitive and add an ending: machen → mach-. The endings are: ich -e, du -st, er/sie/es -t, wir -en, ihr -t, sie/Sie -en.",
+   "الأفعال المنتظمة: نأخذ جذر المصدر ونضيف نهاية: machen ← mach-. النهايات: ich ‑e، du ‑st، er/sie/es ‑t، wir ‑en، ihr ‑t، sie/Sie ‑en."
+  ],
+  [
+   "Example with lernen (to learn): ich lerne, du lernst, er lernt, wir lernen, ihr lernt, sie lernen.",
+   "مثال مع lernen (يتعلّم): ich lerne، du lernst، er lernt، wir lernen، ihr lernt، sie lernen."
+  ],
+  [
+   "If the stem ends in -t or -d, add an extra -e before -st and -t: arbeiten → du arbeitest, er arbeitet.",
+   "إذا انتهى الجذر بـ ‑t أو ‑d نضيف e إضافية قبل ‑st و‑t: arbeiten ← du arbeitest، er arbeitet.",
+   "note"
+  ]
+ ],
+ "examples": [
+  [
+   "ich lerne",
+   "I learn",
+   "أنا أتعلم",
+   "Ich lerne Deutsch."
+  ],
+  [
+   "du wohnst",
+   "you live",
+   "أنت تسكن",
+   "Du wohnst in Oran."
+  ],
+  [
+   "er macht",
+   "he does / makes",
+   "هو يفعل / يصنع",
+   "Er macht Hausaufgaben."
+  ],
+  [
+   "wir spielen",
+   "we play",
+   "نحن نلعب",
+   "Wir spielen Fußball."
+  ],
+  [
+   "ihr kommt",
+   "you come (plural)",
+   "أنتم تأتون",
+   "Ihr kommt aus Algerien."
+  ],
+  [
+   "sie arbeiten",
+   "they work",
+   "هم يعملون",
+   "Sie arbeiten in Algier."
+  ],
+  [
+   "du arbeitest",
+   "you work (extra -e)",
+   "أنت تعمل (مع e إضافية)",
+   "Du arbeitest viel."
+  ]
+ ],
+ "multipleChoice": [
+  [
+   [
+    "Choose the correct word: ich ___ (lernen)",
+    "اختر الكلمة الصحيحة: ich ___ (lernen)"
+   ],
+   [
+    "lernst",
+    "lernt",
+    "lernen",
+    "lerne"
+   ],
+   3
+  ],
+  [
+   [
+    "Choose the correct word: du ___ (wohnen)",
+    "اختر الكلمة الصحيحة: du ___ (wohnen)"
+   ],
+   [
+    "wohne",
+    "wohnt",
+    "wohnst",
+    "wohnen"
+   ],
+   2
+  ],
+  [
+   [
+    "Choose the correct word: er ___ (machen)",
+    "اختر الكلمة الصحيحة: er ___ (machen)"
+   ],
+   [
+    "mache",
+    "macht",
+    "machst",
+    "machen"
+   ],
+   1
+  ],
+  [
+   [
+    "Choose the correct word: wir ___ (spielen)",
+    "اختر الكلمة الصحيحة: wir ___ (spielen)"
+   ],
+   [
+    "spielen",
+    "spiele",
+    "spielst",
+    "spielt"
+   ],
+   0
+  ],
+  [
+   [
+    "Choose the correct word: du ___ (arbeiten)",
+    "اختر الكلمة الصحيحة: du ___ (arbeiten)"
+   ],
+   [
+    "arbeitst",
+    "arbeitet",
+    "arbeiten",
+    "arbeitest"
+   ],
+   3
+  ]
+ ],
+ "reorder": [
+  [
+   [
+    "Ich",
+    "lerne",
+    "Deutsch"
+   ],
+   "I learn German.",
+   "أنا أتعلم الألمانية."
+  ],
+  [
+   [
+    "Du",
+    "wohnst",
+    "in",
+    "Oran"
+   ],
+   "You live in Oran.",
+   "أنت تسكن في وهران."
+  ],
+  [
+   [
+    "Wir",
+    "spielen",
+    "Fußball"
+   ],
+   "We play football.",
+   "نحن نلعب كرة القدم."
+  ]
+ ]
+}

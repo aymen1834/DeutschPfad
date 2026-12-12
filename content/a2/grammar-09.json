@@ -1,0 +1,163 @@
+{
+ "explanation": [
+  [
+   "Weil (because) and dass (that) introduce a subordinate clause. In a subordinate clause the conjugated verb goes to the end: Ich lerne Deutsch, weil ich in Deutschland studieren möchte.",
+   "weil (لأن) وdass (أنّ) تفتتحان جملة فرعية. وفي الجملة الفرعية يذهب الفعل المصرَّف إلى النهاية: Ich lerne Deutsch, weil ich in Deutschland studieren möchte."
+  ],
+  [
+   "A separable verb joins again at the end: …, weil ich früh aufstehe. In the perfect the auxiliary goes last: …, weil ich Deutsch gelernt habe.",
+   "الفعل المنفصل يلتصق من جديد في النهاية: …, weil ich früh aufstehe. وفي الماضي التام يأتي الفعل المساعد أخيرًا: …, weil ich Deutsch gelernt habe."
+  ],
+  [
+   "A comma always separates the two clauses. If the subordinate clause comes first, the main clause starts with its verb: Weil ich krank bin, bleibe ich zu Hause.",
+   "تفصل فاصلة دائمًا بين الجملتين. وإذا جاءت الفرعية أولًا بدأت الرئيسية بفعلها: Weil ich krank bin, bleibe ich zu Hause.",
+   "note"
+  ]
+ ],
+ "examples": [
+  [
+   "weil",
+   "because",
+   "لأن",
+   "Ich lerne Deutsch, weil ich in Deutschland studieren möchte."
+  ],
+  [
+   "dass",
+   "that",
+   "أنّ",
+   "Ich glaube, dass er recht hat."
+  ],
+  [
+   "weil + Verb am Ende",
+   "the verb goes to the end",
+   "الفعل في النهاية",
+   "Ich bleibe zu Hause, weil ich krank bin."
+  ],
+  [
+   "Nebensatz zuerst",
+   "subordinate clause first",
+   "الجملة الفرعية أولًا",
+   "Weil ich krank bin, bleibe ich zu Hause."
+  ],
+  [
+   "trennbares Verb",
+   "the separable verb joins again",
+   "الفعل المنفصل يلتصق",
+   "Ich bin müde, weil ich früh aufstehe."
+  ],
+  [
+   "Perfekt",
+   "the auxiliary goes last",
+   "الفعل المساعد في النهاية",
+   "Er ist froh, dass er den Test bestanden hat."
+  ]
+ ],
+ "multipleChoice": [
+  [
+   [
+    "Choose the correct word: Ich bleibe zu Hause, weil ich ___.",
+    "اختر الكلمة الصحيحة: Ich bleibe zu Hause, weil ich ___."
+   ],
+   [
+    "bin krank",
+    "ich bin krank",
+    "krank bin",
+    "krank ich bin"
+   ],
+   2
+  ],
+  [
+   [
+    "Choose the correct word: Ich glaube, dass er ___.",
+    "اختر الكلمة الصحيحة: Ich glaube, dass er ___."
+   ],
+   [
+    "hat Zeit",
+    "Zeit hat",
+    "Zeit er hat",
+    "er hat Zeit"
+   ],
+   1
+  ],
+  [
+   [
+    "Choose the correct sentence.",
+    "اختر الجملة الصحيحة."
+   ],
+   [
+    "Weil ich müde bin, gehe ich schlafen.",
+    "Weil ich müde bin, ich gehe schlafen.",
+    "Weil ich bin müde, gehe ich schlafen.",
+    "Weil müde ich bin, gehe ich schlafen."
+   ],
+   0
+  ],
+  [
+   [
+    "Choose the correct word: Ich lerne Deutsch, ___ ich in Deutschland studieren möchte.",
+    "اختر الكلمة الصحيحة: Ich lerne Deutsch, ___ ich in Deutschland studieren möchte."
+   ],
+   [
+    "dass",
+    "ob",
+    "aber",
+    "weil"
+   ],
+   3
+  ],
+  [
+   [
+    "Choose the correct word: Ich weiß, ___ du Zeit hast.",
+    "اختر الكلمة الصحيحة: Ich weiß, ___ du Zeit hast."
+   ],
+   [
+    "weil",
+    "aber",
+    "dass",
+    "wo"
+   ],
+   2
+  ]
+ ],
+ "reorder": [
+  [
+   [
+    "Ich",
+    "bleibe",
+    "zu",
+    "Hause",
+    "weil",
+    "ich",
+    "krank",
+    "bin"
+   ],
+   "I stay at home because I am ill.",
+   "أبقى في البيت لأنني مريض."
+  ],
+  [
+   [
+    "Ich",
+    "glaube",
+    "dass",
+    "er",
+    "recht",
+    "hat"
+   ],
+   "I think that he is right.",
+   "أظن أنه محق."
+  ],
+  [
+   [
+    "Weil",
+    "ich",
+    "müde",
+    "bin",
+    "gehe",
+    "ich",
+    "schlafen"
+   ],
+   "Because I am tired, I am going to sleep.",
+   "لأنني متعب سأذهب لأنام."
+  ]
+ ]
+}

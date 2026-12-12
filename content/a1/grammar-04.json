@@ -1,0 +1,152 @@
+{
+ "explanation": [
+  [
+   "Haben (to have) is irregular: ich habe, du hast, er/sie/es hat, wir haben, ihr habt, sie/Sie haben.",
+   "الفعل haben (يملك) شاذّ: ich habe، du hast، er/sie/es hat، wir haben، ihr habt، sie/Sie haben."
+  ],
+  [
+   "We use haben for possession, and also in many expressions: Hunger haben (to be hungry), Durst haben (to be thirsty), Zeit haben (to have time).",
+   "نستعمل haben للملكية وفي تعابير كثيرة: Hunger haben (أن تكون جائعًا)، Durst haben (أن تكون عطشان)، Zeit haben (أن يكون لديك وقت)."
+  ],
+  [
+   "Careful: with du and er/sie/es the -b- disappears: du hast, er hat.",
+   "انتبه: مع du وer/sie/es يختفي الحرف b: du hast، er hat.",
+   "note"
+  ]
+ ],
+ "examples": [
+  [
+   "ich habe",
+   "I have",
+   "لدي",
+   "Ich habe einen Bruder."
+  ],
+  [
+   "du hast",
+   "you have",
+   "لديك",
+   "Du hast Zeit."
+  ],
+  [
+   "er / sie / es hat",
+   "he / she / it has",
+   "لديه / لديها",
+   "Sie hat Hunger."
+  ],
+  [
+   "wir haben",
+   "we have",
+   "لدينا",
+   "Wir haben Durst."
+  ],
+  [
+   "ihr habt",
+   "you have (plural)",
+   "لديكم",
+   "Ihr habt ein Auto."
+  ],
+  [
+   "sie / Sie haben",
+   "they / you (formal) have",
+   "لديهم / لدى حضرتك",
+   "Sie haben Kinder."
+  ]
+ ],
+ "multipleChoice": [
+  [
+   [
+    "Choose the correct word: Ich ___ Hunger.",
+    "اختر الكلمة الصحيحة: Ich ___ Hunger."
+   ],
+   [
+    "habe",
+    "hast",
+    "hat",
+    "habt"
+   ],
+   0
+  ],
+  [
+   [
+    "Choose the correct word: Du ___ Zeit.",
+    "اختر الكلمة الصحيحة: Du ___ Zeit."
+   ],
+   [
+    "habe",
+    "hat",
+    "haben",
+    "hast"
+   ],
+   3
+  ],
+  [
+   [
+    "Choose the correct word: Er ___ einen Bruder.",
+    "اختر الكلمة الصحيحة: Er ___ einen Bruder."
+   ],
+   [
+    "habe",
+    "hast",
+    "hat",
+    "haben"
+   ],
+   2
+  ],
+  [
+   [
+    "Choose the correct word: Wir ___ Durst.",
+    "اختر الكلمة الصحيحة: Wir ___ Durst."
+   ],
+   [
+    "hat",
+    "haben",
+    "habt",
+    "habe"
+   ],
+   1
+  ],
+  [
+   [
+    "Choose the correct word: Ihr ___ ein Auto.",
+    "اختر الكلمة الصحيحة: Ihr ___ ein Auto."
+   ],
+   [
+    "habt",
+    "haben",
+    "hast",
+    "hat"
+   ],
+   0
+  ]
+ ],
+ "reorder": [
+  [
+   [
+    "Ich",
+    "habe",
+    "einen",
+    "Bruder"
+   ],
+   "I have a brother.",
+   "لدي أخ."
+  ],
+  [
+   [
+    "Sie",
+    "hat",
+    "Hunger"
+   ],
+   "She is hungry.",
+   "هي جائعة."
+  ],
+  [
+   [
+    "Wir",
+    "haben",
+    "Zeit"
+   ],
+   "We have time.",
+   "لدينا وقت."
+  ]
+ ]
+}

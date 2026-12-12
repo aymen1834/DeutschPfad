@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>My Dashboard | DeutschPfad</title>
+
+  <link rel="stylesheet" href="../style.css">
+</head>
+
+<body>
+
+  <!-- Header -->
+  <header class="topbar">
+    <div class="wrap bar">
+      <a href="../index.html" class="brand">DeutschPfad</a>
+      <div class="auth-buttons">
+        <button id="langBtn" class="lang" type="button">العربية</button>
+        <button id="logoutBtn" class="lang" type="button">Logout</button>
+      </div>
+    </div>
+  </header>
+
+
+  <!-- Dashboard -->
+  <main class="dashboard-container">
+
+    <section class="dashboard-welcome">
+
+      <h1 id="welcomeTitle">
+        Welcome Back!
+      </h1>
+
+      <p id="welcomeDescription">
+        Continue your German learning journey.
+      </p>
+
+      <h2 id="studentName">
+        Student
+      </h2>
+
+    </section>
+
+
+    <!-- Student Information -->
+    <section class="dashboard-section">
+
+      <h2 id="profileTitle">
+        Your Learning Profile
+      </h2>
+
+      <div class="profile-card">
+
+        <p>
+          <strong id="emailLabel">Email:</strong>
+          <span id="studentEmail">Loading...</span>
+        </p>
+
+        <p>
+          <strong id="levelLabel">Current Level:</strong>
+          <span id="studentLevel">A1</span>
+        </p>
+
+      </div>
+
+    </section>
+
+
+    <!-- Learning Progress -->
+    <section class="dashboard-section">
+
+      <h2 id="progressTitle">
+        Your Progress
+      </h2>
+
+      <div class="progress-card">
+
+        <p id="completedLabel">
+          Completed Lessons
+        </p>
+
+        <div class="progress-bar">
+
+          <div
+            id="progressFill"
+            class="progress-fill"
+            style="width: 0%">
+          </div>
+
+        </div>
+
+        <p id="progressText">
+          0%
+        </p>
+
+      </div>
+
+    </section>
+
+
+    <!-- Learning Sections -->
+    <section class="dashboard-section">
+
+      <h2 id="learningTitle">
+        Continue Learning
+      </h2>
+
+      <div class="dashboard-cards">
+
+        <a href="../levels/a1.html" class="dashboard-card">
+          <h3 id="grammarTitle">Grammar</h3>
+          <p id="grammarDescription">
+            Improve your German grammar.
+          </p>
+        </a>
+
+        <a href="../levels/a1.html" class="dashboard-card">
+          <h3 id="listeningTitle">Listening</h3>
+          <p id="listeningDescription">
+            Improve your listening skills.
+          </p>
+        </a>
+
+        <a href="../levels/a1.html" class="dashboard-card">
+          <h3 id="conversationTitle">Conversation</h3>
+          <p id="conversationDescription">
+            Practice speaking German.
+          </p>
+        </a>
+
+      </div>
+
+    </section>
+
+  </main>
+
+
+  <footer class="footer">
+    <p>© 2026 DeutschPfad</p>
+  </footer>
+
+
+  <script type="module" src="dashboard.js"></script>
+
+</body>
+</html>

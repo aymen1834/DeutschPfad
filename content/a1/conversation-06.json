@@ -1,0 +1,169 @@
+{
+ "voices": {
+  "Kundin": "f",
+  "Mitarbeiter": "m"
+ },
+ "phrases": [
+  [
+   "Wo finde ich …?",
+   "Where can I find …?",
+   "أين أجد …؟"
+  ],
+  [
+   "Ich suche …",
+   "I am looking for …",
+   "أبحث عن …"
+  ],
+  [
+   "ein Kilo / ein Liter",
+   "a kilo / a litre",
+   "كيلو / لتر"
+  ],
+  [
+   "Was kostet …?",
+   "What does … cost?",
+   "كم سعر …؟"
+  ],
+  [
+   "Ich brauche …",
+   "I need …",
+   "أحتاج …"
+  ],
+  [
+   "die Kasse",
+   "the checkout",
+   "الصندوق"
+  ],
+  [
+   "die Tüte",
+   "the bag",
+   "الكيس"
+  ]
+ ],
+ "dialogue": [
+  [
+   "Kundin",
+   "Entschuldigung, wo finde ich Milch?",
+   "Excuse me, where can I find milk?",
+   "عفوًا، أين أجد الحليب؟"
+  ],
+  [
+   "Mitarbeiter",
+   "Die Milch steht dort links, neben dem Käse.",
+   "The milk is over there on the left, next to the cheese.",
+   "الحليب هناك على اليسار، بجانب الجبن."
+  ],
+  [
+   "Kundin",
+   "Danke. Ich brauche auch ein Kilo Äpfel.",
+   "Thanks. I also need a kilo of apples.",
+   "شكرًا. أحتاج أيضًا كيلو تفاح."
+  ],
+  [
+   "Mitarbeiter",
+   "Die Äpfel liegen hier vorne.",
+   "The apples are here at the front.",
+   "التفاح هنا في الأمام."
+  ],
+  [
+   "Kundin",
+   "Was kostet ein Kilo?",
+   "What does a kilo cost?",
+   "كم سعر الكيلو؟"
+  ],
+  [
+   "Mitarbeiter",
+   "Zwei Euro. Bezahlen Sie bitte an der Kasse.",
+   "Two euros. Please pay at the checkout.",
+   "يورو اثنان. ادفع من فضلك عند الصندوق."
+  ]
+ ],
+ "multipleChoice": [
+  [
+   [
+    "How do you ask where something is?",
+    "كيف تسأل عن مكان شيء؟"
+   ],
+   [
+    "Wie heißt du?",
+    "Was machst du?",
+    "Wo finde ich Milch?",
+    "Wie spät ist es?"
+   ],
+   2
+  ],
+  [
+   [
+    "Reply to “Was kostet ein Kilo?”",
+    "ما الرد المناسب على “Was kostet ein Kilo?”"
+   ],
+   [
+    "Um acht Uhr.",
+    "Zwei Euro.",
+    "Links.",
+    "Ich heiße Anna."
+   ],
+   1
+  ],
+  [
+   [
+    "Where do you pay?",
+    "أين تدفع؟"
+   ],
+   [
+    "an der Kasse",
+    "im Park",
+    "zu Hause",
+    "an der Ampel"
+   ],
+   0
+  ]
+ ],
+ "reorder": [
+  [
+   [
+    "Ich",
+    "brauche",
+    "ein",
+    "Kilo",
+    "Äpfel"
+   ],
+   "I need a kilo of apples.",
+   "أحتاج كيلو تفاح."
+  ],
+  [
+   [
+    "Wo",
+    "finde",
+    "ich",
+    "Milch"
+   ],
+   "Where can I find milk?",
+   "أين أجد الحليب؟"
+  ],
+  [
+   [
+    "Was",
+    "kostet",
+    "ein",
+    "Kilo"
+   ],
+   "What does a kilo cost?",
+   "كم سعر الكيلو؟"
+  ]
+ ],
+ "say": [
+  [
+   "Wo finde ich Milch?",
+   "Wo finde ich Milch"
+  ],
+  [
+   "Ich brauche ein Kilo Äpfel.",
+   "Ich brauche ein Kilo Äpfel"
+  ],
+  [
+   "Was kostet das?",
+   "Was kostet das"
+  ]
+ ]
+}

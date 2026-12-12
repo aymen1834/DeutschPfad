@@ -1,0 +1,163 @@
+{
+ "explanation": [
+  [
+   "The dative is the case of the indirect object: the person who receives something. Ich gebe dem Mann das Buch (the man = dative, the book = accusative).",
+   "حالة Dativ هي حالة المفعول غير المباشر: الشخص الذي يتلقى شيئًا. Ich gebe dem Mann das Buch (الرجل = Dativ، الكتاب = Akkusativ)."
+  ],
+  [
+   "Dative articles: dem (masculine), der (feminine), dem (neuter), den + -n (plural). ein-words: einem, einer, einem. Pronouns: mir, dir, ihm, ihr, ihm, uns, euch, ihnen.",
+   "أدوات Dativ: dem (مذكر)، der (مؤنث)، dem (محايد)، den + ‑n (جمع). وللنكرة: einem وeiner وeinem. الضمائر: mir وdir وihm وihr وihm وuns وeuch وihnen."
+  ],
+  [
+   "Some verbs always take the dative: helfen, danken, gehören, gefallen, antworten. Ich helfe dir. Das Buch gehört mir. In the plural the noun gets -n: den Kindern.",
+   "بعض الأفعال تأخذ Dativ دائمًا: helfen وdanken وgehören وgefallen وantworten. Ich helfe dir. Das Buch gehört mir. وفي الجمع تُضاف ‑n إلى الاسم: den Kindern.",
+   "note"
+  ]
+ ],
+ "examples": [
+  [
+   "dem Mann",
+   "to the man (masculine)",
+   "للرجل",
+   "Ich gebe dem Mann das Buch."
+  ],
+  [
+   "der Frau",
+   "to the woman (feminine)",
+   "للمرأة",
+   "Er schenkt der Frau Blumen."
+  ],
+  [
+   "dem Kind",
+   "to the child (neuter)",
+   "للطفل",
+   "Wir helfen dem Kind."
+  ],
+  [
+   "den Kindern",
+   "to the children (plural, +n)",
+   "للأطفال",
+   "Sie gibt den Kindern Kuchen."
+  ],
+  [
+   "mir / dir",
+   "to me / to you",
+   "لي / لك",
+   "Der Lehrer antwortet mir."
+  ],
+  [
+   "ihm / ihr",
+   "to him / to her",
+   "له / لها",
+   "Ich danke ihm."
+  ],
+  [
+   "gehören",
+   "to belong to",
+   "يخصّ",
+   "Das Buch gehört mir."
+  ]
+ ],
+ "multipleChoice": [
+  [
+   [
+    "Choose the correct word: Ich gebe ___ Mann das Buch. (der Mann)",
+    "اختر الكلمة الصحيحة: Ich gebe ___ Mann das Buch. (der Mann)"
+   ],
+   [
+    "den",
+    "der",
+    "dem",
+    "das"
+   ],
+   2
+  ],
+  [
+   [
+    "Choose the correct word: Er schenkt ___ Frau Blumen. (die Frau)",
+    "اختر الكلمة الصحيحة: Er schenkt ___ Frau Blumen. (die Frau)"
+   ],
+   [
+    "die",
+    "der",
+    "dem",
+    "den"
+   ],
+   1
+  ],
+  [
+   [
+    "Choose the correct word: Kannst du ___ helfen? (ich)",
+    "اختر الكلمة الصحيحة: Kannst du ___ helfen? (ich)"
+   ],
+   [
+    "mir",
+    "mich",
+    "mein",
+    "ich"
+   ],
+   0
+  ],
+  [
+   [
+    "Choose the correct word: Das Buch gehört ___. (er)",
+    "اختر الكلمة الصحيحة: Das Buch gehört ___. (er)"
+   ],
+   [
+    "ihn",
+    "er",
+    "sein",
+    "ihm"
+   ],
+   3
+  ],
+  [
+   [
+    "Choose the correct word: Sie gibt ___ Kindern Kuchen. (die Kinder)",
+    "اختر الكلمة الصحيحة: Sie gibt ___ Kindern Kuchen. (die Kinder)"
+   ],
+   [
+    "die",
+    "dem",
+    "den",
+    "der"
+   ],
+   2
+  ]
+ ],
+ "reorder": [
+  [
+   [
+    "Ich",
+    "gebe",
+    "dem",
+    "Mann",
+    "das",
+    "Buch"
+   ],
+   "I give the man the book.",
+   "أعطي الرجل الكتاب."
+  ],
+  [
+   [
+    "Das",
+    "Buch",
+    "gehört",
+    "mir"
+   ],
+   "The book belongs to me.",
+   "هذا الكتاب لي."
+  ],
+  [
+   [
+    "Er",
+    "schenkt",
+    "der",
+    "Frau",
+    "Blumen"
+   ],
+   "He gives the woman flowers.",
+   "يهدي المرأة زهورًا."
+  ]
+ ]
+}

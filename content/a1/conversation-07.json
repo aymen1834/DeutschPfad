@@ -1,0 +1,168 @@
+{
+ "voices": {
+  "Sekretärin": "f",
+  "Patient": "m"
+ },
+ "phrases": [
+  [
+   "Ich möchte einen Termin machen.",
+   "I would like to make an appointment.",
+   "أريد حجز موعد."
+  ],
+  [
+   "Wann haben Sie Zeit?",
+   "When are you free?",
+   "متى لديكم وقت؟"
+  ],
+  [
+   "Passt Ihnen Montag?",
+   "Does Monday suit you?",
+   "هل يناسبكم يوم الاثنين؟"
+  ],
+  [
+   "Das passt mir gut.",
+   "That suits me fine.",
+   "هذا يناسبني."
+  ],
+  [
+   "Das geht leider nicht.",
+   "Unfortunately that is not possible.",
+   "للأسف هذا غير ممكن."
+  ],
+  [
+   "um zehn Uhr",
+   "at ten o’clock",
+   "في الساعة العاشرة"
+  ],
+  [
+   "Bis dann!",
+   "See you then!",
+   "إلى اللقاء حينها!"
+  ]
+ ],
+ "dialogue": [
+  [
+   "Sekretärin",
+   "Praxis Dr. Becker, guten Tag.",
+   "Dr Becker’s practice, good day.",
+   "عيادة الدكتور Becker، مرحبًا."
+  ],
+  [
+   "Patient",
+   "Guten Tag. Ich möchte einen Termin machen.",
+   "Good day. I would like to make an appointment.",
+   "مرحبًا. أريد حجز موعد."
+  ],
+  [
+   "Sekretärin",
+   "Passt Ihnen Montag um zehn Uhr?",
+   "Does Monday at ten o’clock suit you?",
+   "هل يناسبكم يوم الاثنين في العاشرة؟"
+  ],
+  [
+   "Patient",
+   "Das geht leider nicht. Ich habe Montag keine Zeit.",
+   "Unfortunately that is not possible. I have no time on Monday.",
+   "للأسف هذا غير ممكن. ليس لدي وقت يوم الاثنين."
+  ],
+  [
+   "Sekretärin",
+   "Und Dienstag um elf Uhr?",
+   "And Tuesday at eleven o’clock?",
+   "وماذا عن الثلاثاء في الحادية عشرة؟"
+  ],
+  [
+   "Patient",
+   "Ja, das passt mir gut. Bis dann!",
+   "Yes, that suits me fine. See you then!",
+   "نعم، هذا يناسبني. إلى اللقاء حينها!"
+  ]
+ ],
+ "multipleChoice": [
+  [
+   [
+    "How do you ask for an appointment?",
+    "كيف تطلب موعدًا؟"
+   ],
+   [
+    "Ich habe Hunger.",
+    "Wo ist der Bahnhof?",
+    "Wie alt bist du?",
+    "Ich möchte einen Termin machen."
+   ],
+   3
+  ],
+  [
+   [
+    "What do you say when the time does not suit you?",
+    "ماذا تقول إذا كان الوقت لا يناسبك؟"
+   ],
+   [
+    "Das passt mir gut.",
+    "Bis dann!",
+    "Das geht leider nicht.",
+    "Ich bin Student."
+   ],
+   2
+  ],
+  [
+   [
+    "What do you say when the time suits you?",
+    "ماذا تقول إذا كان الوقت يناسبك؟"
+   ],
+   [
+    "Das geht leider nicht.",
+    "Das passt mir gut.",
+    "Ich habe keine Zeit.",
+    "Tschüss, ich gehe."
+   ],
+   1
+  ]
+ ],
+ "reorder": [
+  [
+   [
+    "Ich",
+    "möchte",
+    "einen",
+    "Termin",
+    "machen"
+   ],
+   "I would like to make an appointment.",
+   "أريد حجز موعد."
+  ],
+  [
+   [
+    "Passt",
+    "Ihnen",
+    "Montag"
+   ],
+   "Does Monday suit you?",
+   "هل يناسبكم يوم الاثنين؟"
+  ],
+  [
+   [
+    "Das",
+    "passt",
+    "mir",
+    "gut"
+   ],
+   "That suits me fine.",
+   "هذا يناسبني."
+  ]
+ ],
+ "say": [
+  [
+   "Ich möchte einen Termin machen.",
+   "Ich möchte einen Termin machen"
+  ],
+  [
+   "Das passt mir gut.",
+   "Das passt mir gut"
+  ],
+  [
+   "Bis dann!",
+   "Bis dann"
+  ]
+ ]
+}

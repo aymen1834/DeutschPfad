@@ -1,0 +1,154 @@
+{
+ "explanation": [
+  [
+   "Every German noun has a gender: masculine (der), feminine (die) or neuter (das). Nouns are always written with a capital letter.",
+   "لكل اسم في الألمانية جنس: مذكر (der) أو مؤنث (die) أو محايد (das). وتُكتب الأسماء دائمًا بحرف كبير."
+  ],
+  [
+   "The gender is often not logical, so learn each noun together with its article: der Tisch, die Lampe, das Buch.",
+   "الجنس غالبًا ليس منطقيًا، لذلك تعلّم كل اسم مع أداته: der Tisch، die Lampe، das Buch."
+  ],
+  [
+   "Some endings help: -ung, -heit, -keit and -ion are almost always die (die Zeitung, die Freiheit); -chen and -lein are always das (das Mädchen).",
+   "بعض النهايات تساعد: ‑ung و‑heit و‑keit و‑ion تكون غالبًا die (die Zeitung، die Freiheit)، و‑chen و‑lein تكون دائمًا das (das Mädchen).",
+   "note"
+  ]
+ ],
+ "examples": [
+  [
+   "der Tisch",
+   "the table (masculine)",
+   "الطاولة (مذكر)",
+   "Der Tisch ist groß."
+  ],
+  [
+   "die Lampe",
+   "the lamp (feminine)",
+   "المصباح (مؤنث)",
+   "Die Lampe ist neu."
+  ],
+  [
+   "das Buch",
+   "the book (neuter)",
+   "الكتاب (محايد)",
+   "Das Buch ist interessant."
+  ],
+  [
+   "der Mann",
+   "the man",
+   "الرجل",
+   "Der Mann kommt aus Oran."
+  ],
+  [
+   "die Zeitung",
+   "the newspaper (-ung → die)",
+   "الجريدة (النهاية ‑ung ← die)",
+   "Die Zeitung liegt hier."
+  ],
+  [
+   "das Mädchen",
+   "the girl (-chen → das)",
+   "الفتاة (النهاية ‑chen ← das)",
+   "Das Mädchen spielt."
+  ]
+ ],
+ "multipleChoice": [
+  [
+   [
+    "Which article goes with “Tisch”?",
+    "ما الأداة المناسبة لكلمة “Tisch”؟"
+   ],
+   [
+    "die",
+    "der",
+    "das",
+    "den"
+   ],
+   1
+  ],
+  [
+   [
+    "Which article goes with “Lampe”?",
+    "ما الأداة المناسبة لكلمة “Lampe”؟"
+   ],
+   [
+    "die",
+    "der",
+    "das",
+    "dem"
+   ],
+   0
+  ],
+  [
+   [
+    "Which article goes with “Buch”?",
+    "ما الأداة المناسبة لكلمة “Buch”؟"
+   ],
+   [
+    "der",
+    "die",
+    "den",
+    "das"
+   ],
+   3
+  ],
+  [
+   [
+    "Which article goes with “Zeitung”?",
+    "ما الأداة المناسبة لكلمة “Zeitung”؟"
+   ],
+   [
+    "der",
+    "das",
+    "die",
+    "den"
+   ],
+   2
+  ],
+  [
+   [
+    "Which article goes with “Mädchen”?",
+    "ما الأداة المناسبة لكلمة “Mädchen”؟"
+   ],
+   [
+    "der",
+    "das",
+    "die",
+    "dem"
+   ],
+   1
+  ]
+ ],
+ "reorder": [
+  [
+   [
+    "Der",
+    "Tisch",
+    "ist",
+    "groß"
+   ],
+   "The table is big.",
+   "الطاولة كبيرة."
+  ],
+  [
+   [
+    "Die",
+    "Lampe",
+    "ist",
+    "neu"
+   ],
+   "The lamp is new.",
+   "المصباح جديد."
+  ],
+  [
+   [
+    "Das",
+    "Buch",
+    "ist",
+    "interessant"
+   ],
+   "The book is interesting.",
+   "الكتاب ممتع."
+  ]
+ ]
+}

@@ -1,0 +1,163 @@
+{
+ "explanation": [
+  [
+   "Verbs of movement and verbs that show a change of state form the perfect with sein: gehen, fahren, kommen, fliegen, laufen, aufstehen, werden. Also sein and bleiben.",
+   "أفعال الحركة والأفعال التي تدل على تغيّر الحالة تصوغ الماضي التام بـ sein: gehen وfahren وkommen وfliegen وlaufen وaufstehen وwerden. وكذلك sein وbleiben."
+  ],
+  [
+   "Participles to learn: gehen → gegangen, fahren → gefahren, kommen → gekommen, fliegen → geflogen, bleiben → geblieben, sein → gewesen.",
+   "أسماء المفعول التي يجب حفظها: gehen ← gegangen، fahren ← gefahren، kommen ← gekommen، fliegen ← geflogen، bleiben ← geblieben، sein ← gewesen."
+  ],
+  [
+   "The word order is the same as with haben: Ich bin gestern nach Oran gefahren. Ask yourself: does the verb show movement from A to B or a change of state? Then it takes sein.",
+   "ترتيب الكلمات هو نفسه كما مع haben: Ich bin gestern nach Oran gefahren. اسأل نفسك: هل يدل الفعل على حركة من نقطة إلى أخرى أو على تغيّر حالة؟ إذن يأخذ sein.",
+   "note"
+  ]
+ ],
+ "examples": [
+  [
+   "ich bin gegangen",
+   "I went",
+   "ذهبتُ",
+   "Ich bin zur Uni gegangen."
+  ],
+  [
+   "du bist gefahren",
+   "you drove / travelled",
+   "سافرتَ",
+   "Du bist nach Oran gefahren."
+  ],
+  [
+   "er ist gekommen",
+   "he came",
+   "جاء",
+   "Er ist spät gekommen."
+  ],
+  [
+   "wir sind geflogen",
+   "we flew",
+   "طِرنا",
+   "Wir sind nach Paris geflogen."
+  ],
+  [
+   "ihr seid geblieben",
+   "you stayed",
+   "بقيتم",
+   "Ihr seid zu Hause geblieben."
+  ],
+  [
+   "sie ist gewesen",
+   "she was",
+   "كانت",
+   "Sie ist in Berlin gewesen."
+  ],
+  [
+   "ich bin aufgestanden",
+   "I got up",
+   "استيقظتُ",
+   "Ich bin um sieben aufgestanden."
+  ]
+ ],
+ "multipleChoice": [
+  [
+   [
+    "Choose the correct word: Wir ___ nach Paris geflogen.",
+    "اختر الكلمة الصحيحة: Wir ___ nach Paris geflogen."
+   ],
+   [
+    "haben",
+    "ist",
+    "seid",
+    "sind"
+   ],
+   3
+  ],
+  [
+   [
+    "Choose the correct word: Er ist spät ___.",
+    "اختر الكلمة الصحيحة: Er ist spät ___."
+   ],
+   [
+    "gekommt",
+    "gekomen",
+    "gekommen",
+    "kommen"
+   ],
+   2
+  ],
+  [
+   [
+    "Choose the correct word: Ich bin zu Hause ___.",
+    "اختر الكلمة الصحيحة: Ich bin zu Hause ___."
+   ],
+   [
+    "gebleibt",
+    "geblieben",
+    "gebleiben",
+    "bleibt"
+   ],
+   1
+  ],
+  [
+   [
+    "Choose the correct word: Du ___ nach Oran gefahren.",
+    "اختر الكلمة الصحيحة: Du ___ nach Oran gefahren."
+   ],
+   [
+    "bist",
+    "hast",
+    "ist",
+    "bin"
+   ],
+   0
+  ],
+  [
+   [
+    "Choose the correct word: Anna ___ zur Uni gegangen.",
+    "اختر الكلمة الصحيحة: Anna ___ zur Uni gegangen."
+   ],
+   [
+    "hat",
+    "hast",
+    "haben",
+    "ist"
+   ],
+   3
+  ]
+ ],
+ "reorder": [
+  [
+   [
+    "Ich",
+    "bin",
+    "zur",
+    "Uni",
+    "gegangen"
+   ],
+   "I went to university.",
+   "ذهبتُ إلى الجامعة."
+  ],
+  [
+   [
+    "Wir",
+    "sind",
+    "nach",
+    "Paris",
+    "geflogen"
+   ],
+   "We flew to Paris.",
+   "طِرنا إلى باريس."
+  ],
+  [
+   [
+    "Er",
+    "ist",
+    "zu",
+    "Hause",
+    "geblieben"
+   ],
+   "He stayed at home.",
+   "بقي في البيت."
+  ]
+ ]
+}

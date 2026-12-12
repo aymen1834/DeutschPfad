@@ -1,0 +1,160 @@
+{
+ "explanation": [
+  [
+   "Possessive articles show who owns something: mein (my), dein (your), sein (his), ihr (her), unser (our), euer (your, plural), ihr (their), Ihr (your, formal).",
+   "أدوات الملكية تبيّن مَن يملك الشيء: mein (ـي)، dein (ـك)، sein (ـه)، ihr (ـها)، unser (ـنا)، euer (ـكم)، ihr (ـهم)، Ihr (ـك، رسمي)."
+  ],
+  [
+   "They take the endings of ein/kein: mein Bruder, meine Schwester, mein Buch, meine Eltern. In the accusative the masculine adds -en: Ich sehe meinen Bruder.",
+   "وتأخذ نهايات ein/kein: mein Bruder وmeine Schwester وmein Buch وmeine Eltern. وفي Akkusativ يأخذ المذكر ‑en: Ich sehe meinen Bruder."
+  ],
+  [
+   "Sein and ihr depend on the owner, the ending depends on the noun: Tom’s sister → seine Schwester; Anna’s brother → ihr Bruder.",
+   "sein وihr يتبعان المالك، أما النهاية فتتبع الاسم: أخت Tom ← seine Schwester؛ أخو Anna ← ihr Bruder.",
+   "note"
+  ]
+ ],
+ "examples": [
+  [
+   "mein / meine",
+   "my",
+   "ـي",
+   "Das ist mein Bruder."
+  ],
+  [
+   "dein / deine",
+   "your",
+   "ـك",
+   "Wo ist deine Tasche?"
+  ],
+  [
+   "sein / seine",
+   "his",
+   "ـه",
+   "Seine Schwester wohnt in Oran."
+  ],
+  [
+   "ihr / ihre",
+   "her",
+   "ـها",
+   "Ihr Auto ist neu."
+  ],
+  [
+   "unser / unsere",
+   "our",
+   "ـنا",
+   "Unsere Wohnung ist klein."
+  ],
+  [
+   "euer / eure",
+   "your (plural)",
+   "ـكم",
+   "Wo ist euer Lehrer?"
+  ],
+  [
+   "Ihr / Ihre",
+   "your (formal)",
+   "ـك (رسمي)",
+   "Wie ist Ihr Name?"
+  ]
+ ],
+ "multipleChoice": [
+  [
+   [
+    "Choose the correct word: Das ist ___ Bruder. (ich)",
+    "اختر الكلمة الصحيحة: Das ist ___ Bruder. (ich)"
+   ],
+   [
+    "mein",
+    "meine",
+    "meinen",
+    "dein"
+   ],
+   0
+  ],
+  [
+   [
+    "Choose the correct word: Wo ist ___ Tasche? (du)",
+    "اختر الكلمة الصحيحة: Wo ist ___ Tasche? (du)"
+   ],
+   [
+    "dein",
+    "deinen",
+    "sein",
+    "deine"
+   ],
+   3
+  ],
+  [
+   [
+    "Choose the correct word: Das ist Tom. ___ Schwester wohnt in Oran.",
+    "اختر الكلمة الصحيحة: Das ist Tom. ___ Schwester wohnt in Oran."
+   ],
+   [
+    "Ihre",
+    "Sein",
+    "Seine",
+    "Seinen"
+   ],
+   2
+  ],
+  [
+   [
+    "Choose the correct word: Das ist Anna. ___ Auto ist neu.",
+    "اختر الكلمة الصحيحة: Das ist Anna. ___ Auto ist neu."
+   ],
+   [
+    "Sein",
+    "Ihr",
+    "Ihre",
+    "Seine"
+   ],
+   1
+  ],
+  [
+   [
+    "Choose the correct word: Ich sehe ___ Bruder. (ich, accusative)",
+    "اختر الكلمة الصحيحة: Ich sehe ___ Bruder. (ich, accusative)"
+   ],
+   [
+    "meinen",
+    "mein",
+    "meine",
+    "meinem"
+   ],
+   0
+  ]
+ ],
+ "reorder": [
+  [
+   [
+    "Das",
+    "ist",
+    "mein",
+    "Bruder"
+   ],
+   "This is my brother.",
+   "هذا أخي."
+  ],
+  [
+   [
+    "Unsere",
+    "Wohnung",
+    "ist",
+    "klein"
+   ],
+   "Our apartment is small.",
+   "شقتنا صغيرة."
+  ],
+  [
+   [
+    "Wie",
+    "ist",
+    "Ihr",
+    "Name"
+   ],
+   "What is your name? (formal)",
+   "ما اسمك؟ (رسمي)"
+  ]
+ ]
+}

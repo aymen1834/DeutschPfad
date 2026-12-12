@@ -1,0 +1,160 @@
+{
+ "voices": {
+  "Nora": "f",
+  "Tarek": "m"
+ },
+ "vocab": [
+  [
+   "die Familie",
+   "the family",
+   "العائلة"
+  ],
+  [
+   "der Vater",
+   "the father",
+   "الأب"
+  ],
+  [
+   "die Mutter",
+   "the mother",
+   "الأم"
+  ],
+  [
+   "der Bruder",
+   "the brother",
+   "الأخ"
+  ],
+  [
+   "die Schwester",
+   "the sister",
+   "الأخت"
+  ],
+  [
+   "die Eltern",
+   "the parents",
+   "الوالدان"
+  ],
+  [
+   "der Sohn",
+   "the son",
+   "الابن"
+  ],
+  [
+   "die Tochter",
+   "the daughter",
+   "الابنة"
+  ],
+  [
+   "die Großmutter",
+   "the grandmother",
+   "الجدة"
+  ],
+  [
+   "der Großvater",
+   "the grandfather",
+   "الجد"
+  ],
+  [
+   "die Geschwister",
+   "the siblings",
+   "الإخوة والأخوات"
+  ]
+ ],
+ "dialogue": [
+  [
+   "Nora",
+   "Wer ist das auf dem Foto?",
+   "Who is that in the photo?",
+   "من هذا في الصورة؟"
+  ],
+  [
+   "Tarek",
+   "Das ist meine Familie. Das sind meine Eltern.",
+   "This is my family. These are my parents.",
+   "هذه عائلتي. وهذان والداي."
+  ],
+  [
+   "Nora",
+   "Und wer ist das?",
+   "And who is that?",
+   "ومن هذا؟"
+  ],
+  [
+   "Tarek",
+   "Das ist mein Bruder Amine. Er ist fünfzehn.",
+   "This is my brother Amine. He is fifteen.",
+   "هذا أخي Amine. عمره خمس عشرة سنة."
+  ],
+  [
+   "Nora",
+   "Hast du auch eine Schwester?",
+   "Do you also have a sister?",
+   "هل لديك أخت أيضًا؟"
+  ],
+  [
+   "Tarek",
+   "Ja, meine Schwester heißt Lina. Sie ist zwölf.",
+   "Yes, my sister is called Lina. She is twelve.",
+   "نعم، اسم أختي Lina. عمرها اثنتا عشرة سنة."
+  ]
+ ],
+ "dictation": [
+  [
+   "Das ist meine Mutter.",
+   "Das ist meine Mutter"
+  ],
+  [
+   "Das sind meine Eltern.",
+   "Das sind meine Eltern"
+  ],
+  [
+   "Ich habe zwei Geschwister.",
+   "Ich habe zwei Geschwister"
+  ],
+  [
+   "Mein Bruder ist fünfzehn.",
+   "Mein Bruder ist fünfzehn"
+  ]
+ ],
+ "multipleChoice": [
+  [
+   [
+    "Whose family is in the photo?",
+    "عائلة من في الصورة؟"
+   ],
+   [
+    "Noras Familie",
+    "Tareks Familie",
+    "Freunde",
+    "Lehrer"
+   ],
+   1
+  ],
+  [
+   [
+    "How old is Tarek’s brother?",
+    "كم عمر أخي Tarek؟"
+   ],
+   [
+    "fünfzehn",
+    "zwölf",
+    "zwanzig",
+    "achtzehn"
+   ],
+   0
+  ],
+  [
+   [
+    "What is the name of Tarek’s sister?",
+    "ما اسم أخت Tarek؟"
+   ],
+   [
+    "Amine",
+    "Nora",
+    "Sara",
+    "Lina"
+   ],
+   3
+  ]
+ ]
+}

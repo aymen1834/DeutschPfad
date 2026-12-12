@@ -1,0 +1,185 @@
+{
+ "voices": {
+  "Sara": "f",
+  "Jan": "m"
+ },
+ "vocab": [
+  [
+   "null",
+   "zero",
+   "صفر"
+  ],
+  [
+   "eins",
+   "one",
+   "واحد"
+  ],
+  [
+   "zwei",
+   "two",
+   "اثنان"
+  ],
+  [
+   "drei",
+   "three",
+   "ثلاثة"
+  ],
+  [
+   "vier",
+   "four",
+   "أربعة"
+  ],
+  [
+   "fünf",
+   "five",
+   "خمسة"
+  ],
+  [
+   "sechs",
+   "six",
+   "ستة"
+  ],
+  [
+   "sieben",
+   "seven",
+   "سبعة"
+  ],
+  [
+   "acht",
+   "eight",
+   "ثمانية"
+  ],
+  [
+   "neun",
+   "nine",
+   "تسعة"
+  ],
+  [
+   "zehn",
+   "ten",
+   "عشرة"
+  ],
+  [
+   "elf",
+   "eleven",
+   "أحد عشر"
+  ],
+  [
+   "zwölf",
+   "twelve",
+   "اثنا عشر"
+  ],
+  [
+   "fünfzehn",
+   "fifteen",
+   "خمسة عشر"
+  ],
+  [
+   "achtzehn",
+   "eighteen",
+   "ثمانية عشر"
+  ],
+  [
+   "zwanzig",
+   "twenty",
+   "عشرون"
+  ]
+ ],
+ "dialogue": [
+  [
+   "Sara",
+   "Wie alt bist du?",
+   "How old are you?",
+   "كم عمرك؟"
+  ],
+  [
+   "Jan",
+   "Ich bin zwanzig. Und du?",
+   "I am twenty. And you?",
+   "عمري عشرون. وأنت؟"
+  ],
+  [
+   "Sara",
+   "Ich bin achtzehn.",
+   "I am eighteen.",
+   "عمري ثماني عشرة سنة."
+  ],
+  [
+   "Jan",
+   "Hast du Geschwister?",
+   "Do you have siblings?",
+   "هل لديك إخوة؟"
+  ],
+  [
+   "Sara",
+   "Ja, ich habe zwei Brüder.",
+   "Yes, I have two brothers.",
+   "نعم، لدي أخوان."
+  ],
+  [
+   "Jan",
+   "Ich habe eine Schwester.",
+   "I have one sister.",
+   "لدي أخت واحدة."
+  ]
+ ],
+ "dictation": [
+  [
+   "Ich bin zwanzig.",
+   "Ich bin zwanzig"
+  ],
+  [
+   "Ich habe zwei Brüder.",
+   "Ich habe zwei Brüder"
+  ],
+  [
+   "Wie alt bist du?",
+   "Wie alt bist du"
+  ],
+  [
+   "Meine Nummer ist fünf, drei, zwölf.",
+   "Meine Nummer ist fünf drei zwölf"
+  ]
+ ],
+ "multipleChoice": [
+  [
+   [
+    "How old is Jan?",
+    "كم عمر Jan؟"
+   ],
+   [
+    "achtzehn",
+    "zwölf",
+    "zwanzig",
+    "fünfzehn"
+   ],
+   2
+  ],
+  [
+   [
+    "How many brothers does Sara have?",
+    "كم أخًا لدى Sara؟"
+   ],
+   [
+    "eins",
+    "zwei",
+    "drei",
+    "vier"
+   ],
+   1
+  ],
+  [
+   [
+    "How old is Sara?",
+    "كم عمر Sara؟"
+   ],
+   [
+    "achtzehn",
+    "zwanzig",
+    "acht",
+    "elf"
+   ],
+   0
+  ]
+ ]
+}

@@ -1,0 +1,160 @@
+{
+ "voices": {
+  "Julia": "f",
+  "Hamza": "m"
+ },
+ "vocab": [
+  [
+   "das Brot",
+   "the bread",
+   "الخبز"
+  ],
+  [
+   "der Käse",
+   "the cheese",
+   "الجبن"
+  ],
+  [
+   "das Ei",
+   "the egg",
+   "البيضة"
+  ],
+  [
+   "der Apfel",
+   "the apple",
+   "التفاحة"
+  ],
+  [
+   "das Wasser",
+   "the water",
+   "الماء"
+  ],
+  [
+   "der Kaffee",
+   "the coffee",
+   "القهوة"
+  ],
+  [
+   "der Tee",
+   "the tea",
+   "الشاي"
+  ],
+  [
+   "die Milch",
+   "the milk",
+   "الحليب"
+  ],
+  [
+   "der Saft",
+   "the juice",
+   "العصير"
+  ],
+  [
+   "die Suppe",
+   "the soup",
+   "الحساء"
+  ],
+  [
+   "der Reis",
+   "the rice",
+   "الأرز"
+  ]
+ ],
+ "dialogue": [
+  [
+   "Julia",
+   "Guten Morgen! Was isst du zum Frühstück?",
+   "Good morning! What do you eat for breakfast?",
+   "صباح الخير! ماذا تأكل في الفطور؟"
+  ],
+  [
+   "Hamza",
+   "Ich esse Brot mit Käse und ein Ei.",
+   "I eat bread with cheese and an egg.",
+   "آكل خبزًا مع جبن وبيضة."
+  ],
+  [
+   "Julia",
+   "Und was trinkst du?",
+   "And what do you drink?",
+   "وماذا تشرب؟"
+  ],
+  [
+   "Hamza",
+   "Ich trinke Tee mit Milch. Und du?",
+   "I drink tea with milk. And you?",
+   "أشرب شايًا بالحليب. وأنتِ؟"
+  ],
+  [
+   "Julia",
+   "Ich trinke Kaffee und esse einen Apfel.",
+   "I drink coffee and eat an apple.",
+   "أشرب قهوة وآكل تفاحة."
+  ],
+  [
+   "Hamza",
+   "Das klingt gut!",
+   "That sounds good!",
+   "يبدو ذلك جيدًا!"
+  ]
+ ],
+ "dictation": [
+  [
+   "Ich trinke Wasser.",
+   "Ich trinke Wasser"
+  ],
+  [
+   "Ich esse Brot mit Käse.",
+   "Ich esse Brot mit Käse"
+  ],
+  [
+   "Sie trinkt Kaffee.",
+   "Sie trinkt Kaffee"
+  ],
+  [
+   "Möchtest du Tee oder Saft?",
+   "Möchtest du Tee oder Saft"
+  ]
+ ],
+ "multipleChoice": [
+  [
+   [
+    "What does Hamza drink?",
+    "ماذا يشرب Hamza؟"
+   ],
+   [
+    "Tee mit Milch",
+    "Kaffee",
+    "Wasser",
+    "Saft"
+   ],
+   0
+  ],
+  [
+   [
+    "What does Julia eat?",
+    "ماذا تأكل Julia؟"
+   ],
+   [
+    "ein Ei",
+    "Brot mit Käse",
+    "Reis",
+    "einen Apfel"
+   ],
+   3
+  ],
+  [
+   [
+    "What does Hamza eat?",
+    "ماذا يأكل Hamza؟"
+   ],
+   [
+    "Reis",
+    "eine Suppe",
+    "Brot mit Käse und ein Ei",
+    "einen Apfel"
+   ],
+   2
+  ]
+ ]
+}

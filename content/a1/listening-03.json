@@ -1,0 +1,172 @@
+{
+ "voices": {
+  "Mia": "f",
+  "Yassine": "m"
+ },
+ "vocab": [
+  [
+   "Ich bin …",
+   "I am …",
+   "أنا …"
+  ],
+  [
+   "Ich heiße …",
+   "My name is …",
+   "اسمي …"
+  ],
+  [
+   "Ich komme aus …",
+   "I come from …",
+   "أنا من …"
+  ],
+  [
+   "Ich wohne in …",
+   "I live in …",
+   "أسكن في …"
+  ],
+  [
+   "Ich bin … Jahre alt.",
+   "I am … years old.",
+   "عمري … سنة."
+  ],
+  [
+   "Ich bin Student / Studentin.",
+   "I am a student.",
+   "أنا طالب / طالبة."
+  ],
+  [
+   "Ich studiere …",
+   "I study …",
+   "أدرس …"
+  ],
+  [
+   "Ich spreche …",
+   "I speak …",
+   "أتحدث …"
+  ],
+  [
+   "Informatik",
+   "computer science",
+   "علوم الحاسوب"
+  ],
+  [
+   "Arabisch",
+   "Arabic",
+   "العربية"
+  ],
+  [
+   "Französisch",
+   "French",
+   "الفرنسية"
+  ]
+ ],
+ "dialogue": [
+  [
+   "Mia",
+   "Hallo! Stell dich bitte vor.",
+   "Hello! Please introduce yourself.",
+   "مرحبًا! عرّف بنفسك من فضلك."
+  ],
+  [
+   "Yassine",
+   "Ich heiße Yassine. Ich bin zwanzig Jahre alt.",
+   "My name is Yassine. I am twenty years old.",
+   "اسمي ياسين. عمري عشرون سنة."
+  ],
+  [
+   "Mia",
+   "Woher kommst du?",
+   "Where are you from?",
+   "من أين أنت؟"
+  ],
+  [
+   "Yassine",
+   "Ich komme aus Algerien und wohne in Tlemcen.",
+   "I come from Algeria and live in Tlemcen.",
+   "أنا من الجزائر وأسكن في تلمسان."
+  ],
+  [
+   "Mia",
+   "Was machst du?",
+   "What do you do?",
+   "ما عملك أو دراستك؟"
+  ],
+  [
+   "Yassine",
+   "Ich bin Student. Ich studiere Informatik.",
+   "I am a student. I study computer science.",
+   "أنا طالب. أدرس علوم الحاسوب."
+  ],
+  [
+   "Mia",
+   "Welche Sprachen sprichst du?",
+   "Which languages do you speak?",
+   "ما اللغات التي تتحدثها؟"
+  ],
+  [
+   "Yassine",
+   "Ich spreche Arabisch, Französisch und ein bisschen Deutsch.",
+   "I speak Arabic, French and a little German.",
+   "أتحدث العربية والفرنسية وقليلًا من الألمانية."
+  ]
+ ],
+ "dictation": [
+  [
+   "Ich heiße Yassine.",
+   "Ich heiße Yassine"
+  ],
+  [
+   "Ich komme aus Algerien.",
+   "Ich komme aus Algerien"
+  ],
+  [
+   "Ich studiere Informatik.",
+   "Ich studiere Informatik"
+  ],
+  [
+   "Ich spreche Arabisch und Französisch.",
+   "Ich spreche Arabisch und Französisch"
+  ]
+ ],
+ "multipleChoice": [
+  [
+   [
+    "Where does Yassine live?",
+    "أين يسكن Yassine؟"
+   ],
+   [
+    "in Oran",
+    "in Berlin",
+    "in Algier",
+    "in Tlemcen"
+   ],
+   3
+  ],
+  [
+   [
+    "What does Yassine study?",
+    "ماذا يدرس Yassine؟"
+   ],
+   [
+    "Medizin",
+    "Physik",
+    "Informatik",
+    "Deutsch"
+   ],
+   2
+  ],
+  [
+   [
+    "Which languages does Yassine speak?",
+    "ما اللغات التي يتحدثها Yassine؟"
+   ],
+   [
+    "Englisch und Spanisch",
+    "Arabisch, Französisch und ein bisschen Deutsch",
+    "nur Deutsch",
+    "Arabisch und Chinesisch"
+   ],
+   1
+  ]
+ ]
+}

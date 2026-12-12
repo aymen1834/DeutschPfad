@@ -1,0 +1,141 @@
+{
+ "explanation": [
+  [
+   "In a statement the conjugated verb is always in second position. The first position can be the subject or something else: Ich lerne heute Deutsch. Heute lerne ich Deutsch.",
+   "في الجملة الخبرية يكون الفعل المصرَّف دائمًا في الموضع الثاني. والموضع الأول قد يكون الفاعل أو غيره: Ich lerne heute Deutsch. Heute lerne ich Deutsch."
+  ],
+  [
+   "In a yes/no question the verb comes first: Lernst du Deutsch?",
+   "في سؤال إجابته نعم أو لا يأتي الفعل أولًا: Lernst du Deutsch?"
+  ],
+  [
+   "Position 2 means the second idea, not the second word: “In Tlemcen” counts as one position, so we say In Tlemcen wohne ich.",
+   "الموضع الثاني يعني الفكرة الثانية وليس الكلمة الثانية: “In Tlemcen” تُحسب موضعًا واحدًا، لذلك نقول In Tlemcen wohne ich.",
+   "note"
+  ]
+ ],
+ "examples": [
+  [
+   "Subjekt – Verb",
+   "statement starting with the subject",
+   "جملة تبدأ بالفاعل",
+   "Ich lerne heute Deutsch."
+  ],
+  [
+   "Zeit – Verb – Subjekt",
+   "statement starting with the time",
+   "جملة تبدأ بالزمن",
+   "Heute lerne ich Deutsch."
+  ],
+  [
+   "Ort – Verb – Subjekt",
+   "statement starting with the place",
+   "جملة تبدأ بالمكان",
+   "In Tlemcen wohne ich."
+  ],
+  [
+   "Verb – Subjekt",
+   "yes/no question",
+   "سؤال إجابته نعم أو لا",
+   "Lernst du Deutsch?"
+  ]
+ ],
+ "multipleChoice": [
+  [
+   [
+    "Where is the conjugated verb in a statement?",
+    "أين يقع الفعل المصرَّف في الجملة الخبرية؟"
+   ],
+   [
+    "position 2",
+    "position 1",
+    "the last position",
+    "any position"
+   ],
+   0
+  ],
+  [
+   [
+    "Choose the correct sentence.",
+    "اختر الجملة الصحيحة."
+   ],
+   [
+    "Ich Deutsch lerne.",
+    "Lerne ich Deutsch.",
+    "Deutsch ich lerne.",
+    "Ich lerne Deutsch."
+   ],
+   3
+  ],
+  [
+   [
+    "Choose the correct sentence.",
+    "اختر الجملة الصحيحة."
+   ],
+   [
+    "Heute ich lerne Deutsch.",
+    "Heute lerne Deutsch ich.",
+    "Heute lerne ich Deutsch.",
+    "Ich heute lerne Deutsch."
+   ],
+   2
+  ],
+  [
+   [
+    "Choose the correct yes/no question.",
+    "اختر السؤال الصحيح (إجابته نعم أو لا)."
+   ],
+   [
+    "Lernst Deutsch du?",
+    "Lernst du Deutsch?",
+    "Du Deutsch lernst?",
+    "Deutsch du lernst?"
+   ],
+   1
+  ],
+  [
+   [
+    "Choose the correct sentence.",
+    "اختر الجملة الصحيحة."
+   ],
+   [
+    "In Tlemcen wohne ich.",
+    "In Tlemcen ich wohne.",
+    "Ich in Tlemcen wohne.",
+    "Wohne in Tlemcen ich."
+   ],
+   0
+  ]
+ ],
+ "reorder": [
+  [
+   [
+    "Heute",
+    "lerne",
+    "ich",
+    "Deutsch"
+   ],
+   "Today I learn German.",
+   "اليوم أتعلم الألمانية."
+  ],
+  [
+   [
+    "Lernst",
+    "du",
+    "Deutsch"
+   ],
+   "Do you learn German?",
+   "هل تتعلم الألمانية؟"
+  ],
+  [
+   [
+    "In",
+    "Tlemcen",
+    "wohne",
+    "ich"
+   ],
+   "I live in Tlemcen.",
+   "أنا أسكن في تلمسان."
+  ]
+ ]
+}

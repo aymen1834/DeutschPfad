@@ -1,0 +1,169 @@
+{
+ "voices": {
+  "Hana": "f",
+  "Lukas": "m"
+ },
+ "phrases": [
+  [
+   "Ich wohne in einer Wohnung.",
+   "I live in an apartment.",
+   "أسكن في شقة."
+  ],
+  [
+   "Wir haben ein Haus.",
+   "We have a house.",
+   "لدينا بيت."
+  ],
+  [
+   "das Zimmer",
+   "the room",
+   "الغرفة"
+  ],
+  [
+   "die Küche / das Bad",
+   "the kitchen / the bathroom",
+   "المطبخ / الحمام"
+  ],
+  [
+   "Mein Zimmer ist klein.",
+   "My room is small.",
+   "غرفتي صغيرة."
+  ],
+  [
+   "Es gibt …",
+   "There is / there are …",
+   "يوجد …"
+  ],
+  [
+   "Die Wohnung ist hell.",
+   "The apartment is bright.",
+   "الشقة مضيئة."
+  ]
+ ],
+ "dialogue": [
+  [
+   "Hana",
+   "Wo wohnst du, Lukas?",
+   "Where do you live, Lukas?",
+   "أين تسكن يا Lukas؟"
+  ],
+  [
+   "Lukas",
+   "Ich wohne in einer Wohnung in der Stadt.",
+   "I live in an apartment in the city.",
+   "أسكن في شقة في المدينة."
+  ],
+  [
+   "Hana",
+   "Wie viele Zimmer hat sie?",
+   "How many rooms does it have?",
+   "كم غرفة فيها؟"
+  ],
+  [
+   "Lukas",
+   "Drei Zimmer, eine Küche und ein Bad.",
+   "Three rooms, a kitchen and a bathroom.",
+   "ثلاث غرف ومطبخ وحمام."
+  ],
+  [
+   "Hana",
+   "Ist die Wohnung groß?",
+   "Is the apartment big?",
+   "هل الشقة كبيرة؟"
+  ],
+  [
+   "Lukas",
+   "Sie ist nicht groß, aber sehr hell.",
+   "It is not big, but very bright.",
+   "ليست كبيرة لكنها مضيئة جدًا."
+  ]
+ ],
+ "multipleChoice": [
+  [
+   [
+    "Where does Lukas live?",
+    "أين يسكن Lukas؟"
+   ],
+   [
+    "in einem Haus",
+    "in einer Wohnung",
+    "im Hotel",
+    "auf dem Land"
+   ],
+   1
+  ],
+  [
+   [
+    "How many rooms does the apartment have?",
+    "كم غرفة في الشقة؟"
+   ],
+   [
+    "drei",
+    "zwei",
+    "vier",
+    "fünf"
+   ],
+   0
+  ],
+  [
+   [
+    "How is the apartment?",
+    "كيف هي الشقة؟"
+   ],
+   [
+    "sehr groß",
+    "dunkel",
+    "teuer",
+    "nicht groß, aber hell"
+   ],
+   3
+  ]
+ ],
+ "reorder": [
+  [
+   [
+    "Ich",
+    "wohne",
+    "in",
+    "einer",
+    "Wohnung"
+   ],
+   "I live in an apartment.",
+   "أسكن في شقة."
+  ],
+  [
+   [
+    "Mein",
+    "Zimmer",
+    "ist",
+    "klein"
+   ],
+   "My room is small.",
+   "غرفتي صغيرة."
+  ],
+  [
+   [
+    "Die",
+    "Wohnung",
+    "ist",
+    "hell"
+   ],
+   "The apartment is bright.",
+   "الشقة مضيئة."
+  ]
+ ],
+ "say": [
+  [
+   "Ich wohne in einer Wohnung.",
+   "Ich wohne in einer Wohnung"
+  ],
+  [
+   "Mein Zimmer ist klein.",
+   "Mein Zimmer ist klein"
+  ],
+  [
+   "Die Wohnung ist hell.",
+   "Die Wohnung ist hell"
+  ]
+ ]
+}

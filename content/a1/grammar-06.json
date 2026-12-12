@@ -1,0 +1,152 @@
+{
+ "explanation": [
+  [
+   "German has several plural endings: -e, -er, -n/-en, -s, a vowel change (umlaut), or no change at all. In the plural the article is always die.",
+   "للجمع في الألمانية نهايات عدة: ‑e و‑er و‑n/‑en و‑s وتغيير حرف العلة (Umlaut) أو بلا تغيير. وفي الجمع تكون الأداة دائمًا die."
+  ],
+  [
+   "Learn the plural together with each noun: der Tisch – die Tische, das Kind – die Kinder, die Lampe – die Lampen, das Auto – die Autos.",
+   "تعلّم الجمع مع كل اسم: der Tisch – die Tische، das Kind – die Kinder، die Lampe – die Lampen، das Auto – die Autos."
+  ],
+  [
+   "Feminine nouns ending in -e usually take -n: die Lampe → die Lampen. Many foreign words take -s: das Handy → die Handys.",
+   "الأسماء المؤنثة المنتهية بـ ‑e تأخذ غالبًا ‑n: die Lampe ← die Lampen. وكثير من الكلمات الأجنبية تأخذ ‑s: das Handy ← die Handys.",
+   "note"
+  ]
+ ],
+ "examples": [
+  [
+   "der Tisch → die Tische",
+   "table → tables (+e)",
+   "طاولة ← طاولات",
+   "Die Tische sind groß."
+  ],
+  [
+   "das Kind → die Kinder",
+   "child → children (+er)",
+   "طفل ← أطفال",
+   "Die Kinder spielen."
+  ],
+  [
+   "die Lampe → die Lampen",
+   "lamp → lamps (+n)",
+   "مصباح ← مصابيح",
+   "Die Lampen sind neu."
+  ],
+  [
+   "die Frau → die Frauen",
+   "woman → women (+en)",
+   "امرأة ← نساء",
+   "Die Frauen arbeiten."
+  ],
+  [
+   "das Auto → die Autos",
+   "car → cars (+s)",
+   "سيارة ← سيارات",
+   "Die Autos sind schnell."
+  ],
+  [
+   "der Apfel → die Äpfel",
+   "apple → apples (umlaut)",
+   "تفاحة ← تفاح (تغيّر حرف العلة)",
+   "Die Äpfel sind rot."
+  ]
+ ],
+ "multipleChoice": [
+  [
+   [
+    "What is the plural of “das Kind”?",
+    "ما جمع “das Kind”؟"
+   ],
+   [
+    "die Kinde",
+    "die Kinds",
+    "die Kinder",
+    "die Kindern"
+   ],
+   2
+  ],
+  [
+   [
+    "What is the plural of “die Lampe”?",
+    "ما جمع “die Lampe”؟"
+   ],
+   [
+    "die Lampes",
+    "die Lampen",
+    "die Lampe",
+    "die Lämpe"
+   ],
+   1
+  ],
+  [
+   [
+    "What is the plural of “das Auto”?",
+    "ما جمع “das Auto”؟"
+   ],
+   [
+    "die Autos",
+    "die Auten",
+    "die Autoe",
+    "die Äuter"
+   ],
+   0
+  ],
+  [
+   [
+    "What is the plural of “der Apfel”?",
+    "ما جمع “der Apfel”؟"
+   ],
+   [
+    "die Apfeln",
+    "die Apfels",
+    "die Apfele",
+    "die Äpfel"
+   ],
+   3
+  ],
+  [
+   [
+    "What is the plural of “die Frau”?",
+    "ما جمع “die Frau”؟"
+   ],
+   [
+    "die Fraus",
+    "die Fräue",
+    "die Frauen",
+    "die Frauer"
+   ],
+   2
+  ]
+ ],
+ "reorder": [
+  [
+   [
+    "Die",
+    "Kinder",
+    "spielen"
+   ],
+   "The children are playing.",
+   "الأطفال يلعبون."
+  ],
+  [
+   [
+    "Die",
+    "Autos",
+    "sind",
+    "schnell"
+   ],
+   "The cars are fast.",
+   "السيارات سريعة."
+  ],
+  [
+   [
+    "Die",
+    "Frauen",
+    "arbeiten"
+   ],
+   "The women work.",
+   "النساء يعملن."
+  ]
+ ]
+}

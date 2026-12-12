@@ -1,0 +1,166 @@
+{
+ "voices": {
+  "Kellner": "m",
+  "Gast": "f"
+ },
+ "phrases": [
+  [
+   "Was möchten Sie trinken?",
+   "What would you like to drink?",
+   "ماذا تريد أن تشرب؟"
+  ],
+  [
+   "Ich möchte einen Kaffee, bitte.",
+   "I would like a coffee, please.",
+   "أريد قهوة من فضلك."
+  ],
+  [
+   "Haben Sie …?",
+   "Do you have …?",
+   "هل لديكم …؟"
+  ],
+  [
+   "Noch etwas?",
+   "Anything else?",
+   "شيء آخر؟"
+  ],
+  [
+   "Das ist alles.",
+   "That is all.",
+   "هذا كل شيء."
+  ],
+  [
+   "Die Rechnung, bitte.",
+   "The bill, please.",
+   "الحساب من فضلك."
+  ],
+  [
+   "Zusammen oder getrennt?",
+   "Together or separately?",
+   "معًا أم منفصلين؟"
+  ]
+ ],
+ "dialogue": [
+  [
+   "Kellner",
+   "Guten Tag! Was möchten Sie trinken?",
+   "Good day! What would you like to drink?",
+   "مرحبًا! ماذا تريدين أن تشربي؟"
+  ],
+  [
+   "Gast",
+   "Ich möchte einen Kaffee und ein Wasser, bitte.",
+   "I would like a coffee and a water, please.",
+   "أريد قهوة وماء من فضلك."
+  ],
+  [
+   "Kellner",
+   "Gern. Noch etwas?",
+   "Gladly. Anything else?",
+   "بكل سرور. شيء آخر؟"
+  ],
+  [
+   "Gast",
+   "Haben Sie Kuchen?",
+   "Do you have cake?",
+   "هل لديكم كعك؟"
+  ],
+  [
+   "Kellner",
+   "Ja, wir haben Apfelkuchen.",
+   "Yes, we have apple cake.",
+   "نعم، لدينا كعكة التفاح."
+  ],
+  [
+   "Gast",
+   "Dann nehme ich ein Stück Kuchen. Das ist alles.",
+   "Then I will take a piece of cake. That is all.",
+   "إذن سآخذ قطعة كعك. هذا كل شيء."
+  ]
+ ],
+ "multipleChoice": [
+  [
+   [
+    "Reply to “Was möchten Sie trinken?”",
+    "ما الرد المناسب على “Was möchten Sie trinken?”"
+   ],
+   [
+    "Ich möchte einen Kaffee, bitte.",
+    "Ich bin Student.",
+    "Ich komme aus Algerien.",
+    "Tschüss!"
+   ],
+   0
+  ],
+  [
+   [
+    "Reply to “Noch etwas?”",
+    "ما الرد المناسب على “Noch etwas?”"
+   ],
+   [
+    "Ich heiße Tom.",
+    "Ja, ich bin müde.",
+    "Guten Morgen!",
+    "Nein, das ist alles."
+   ],
+   3
+  ],
+  [
+   [
+    "How do you ask for the bill?",
+    "كيف تطلب الحساب؟"
+   ],
+   [
+    "Wie geht’s?",
+    "Noch etwas?",
+    "Die Rechnung, bitte.",
+    "Haben Sie Kuchen?"
+   ],
+   2
+  ]
+ ],
+ "reorder": [
+  [
+   [
+    "Ich",
+    "möchte",
+    "einen",
+    "Kaffee"
+   ],
+   "I would like a coffee.",
+   "أريد قهوة."
+  ],
+  [
+   [
+    "Haben",
+    "Sie",
+    "Kuchen"
+   ],
+   "Do you have cake?",
+   "هل لديكم كعك؟"
+  ],
+  [
+   [
+    "Die",
+    "Rechnung",
+    "bitte"
+   ],
+   "The bill, please.",
+   "الحساب من فضلك."
+  ]
+ ],
+ "say": [
+  [
+   "Ich möchte einen Kaffee, bitte.",
+   "Ich möchte einen Kaffee bitte"
+  ],
+  [
+   "Haben Sie Kuchen?",
+   "Haben Sie Kuchen"
+  ],
+  [
+   "Die Rechnung, bitte.",
+   "Die Rechnung bitte"
+  ]
+ ]
+}

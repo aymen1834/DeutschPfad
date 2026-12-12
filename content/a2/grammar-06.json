@@ -1,0 +1,163 @@
+{
+ "explanation": [
+  [
+   "Some prepositions always take the accusative: durch, für, gegen, ohne, um. Others always take the dative: aus, bei, mit, nach, seit, von, zu.",
+   "بعض حروف الجر تأخذ Akkusativ دائمًا: durch وfür وgegen وohne وum. وبعضها يأخذ Dativ دائمًا: aus وbei وmit وnach وseit وvon وzu."
+  ],
+  [
+   "Two-way prepositions (an, auf, in, über, unter, vor, hinter, neben, zwischen) take the accusative for movement (wohin?) and the dative for a location (wo?).",
+   "حروف الجر المزدوجة (an وauf وin وüber وunter وvor وhinter وneben وzwischen) تأخذ Akkusativ للحركة (wohin؟) وDativ للمكان (wo؟)."
+  ],
+  [
+   "Ich gehe in die Schule (movement, accusative). Ich bin in der Schule (location, dative). Contractions: in dem → im, zu dem → zum, zu der → zur, bei dem → beim, von dem → vom.",
+   "Ich gehe in die Schule (حركة، Akkusativ). Ich bin in der Schule (مكان، Dativ). اختصارات: in dem ← im، zu dem ← zum، zu der ← zur، bei dem ← beim، von dem ← vom.",
+   "note"
+  ]
+ ],
+ "examples": [
+  [
+   "für + Akkusativ",
+   "for",
+   "لأجل",
+   "Das Geschenk ist für meinen Bruder."
+  ],
+  [
+   "mit + Dativ",
+   "with, by (transport)",
+   "مع / بواسطة",
+   "Ich fahre mit dem Bus."
+  ],
+  [
+   "zu + Dativ",
+   "to (a person or place)",
+   "إلى",
+   "Ich gehe zum Arzt."
+  ],
+  [
+   "in + Akkusativ (wohin?)",
+   "into (movement)",
+   "إلى داخل (حركة)",
+   "Ich gehe in die Stadt."
+  ],
+  [
+   "in + Dativ (wo?)",
+   "in (location)",
+   "في (مكان)",
+   "Ich bin in der Stadt."
+  ],
+  [
+   "auf + Dativ (wo?)",
+   "on (location)",
+   "على (مكان)",
+   "Das Buch liegt auf dem Tisch."
+  ],
+  [
+   "nach + Dativ",
+   "to (cities, countries) / after",
+   "إلى (المدن والدول) / بعد",
+   "Wir fliegen nach Berlin."
+  ]
+ ],
+ "multipleChoice": [
+  [
+   [
+    "Choose the correct word: Ich fahre ___ dem Bus.",
+    "اختر الكلمة الصحيحة: Ich fahre ___ dem Bus."
+   ],
+   [
+    "für",
+    "durch",
+    "ohne",
+    "mit"
+   ],
+   3
+  ],
+  [
+   [
+    "Choose the correct word: Das Geschenk ist ___ meinen Bruder.",
+    "اختر الكلمة الصحيحة: Das Geschenk ist ___ meinen Bruder."
+   ],
+   [
+    "mit",
+    "aus",
+    "für",
+    "bei"
+   ],
+   2
+  ],
+  [
+   [
+    "Choose the correct word: Ich gehe in ___ Stadt. (die Stadt)",
+    "اختر الكلمة الصحيحة: Ich gehe in ___ Stadt. (die Stadt)"
+   ],
+   [
+    "der",
+    "die",
+    "dem",
+    "den"
+   ],
+   1
+  ],
+  [
+   [
+    "Choose the correct word: Ich bin in ___ Stadt. (die Stadt)",
+    "اختر الكلمة الصحيحة: Ich bin in ___ Stadt. (die Stadt)"
+   ],
+   [
+    "der",
+    "die",
+    "dem",
+    "den"
+   ],
+   0
+  ],
+  [
+   [
+    "Choose the correct word: Das Buch liegt auf ___ Tisch. (der Tisch)",
+    "اختر الكلمة الصحيحة: Das Buch liegt auf ___ Tisch. (der Tisch)"
+   ],
+   [
+    "den",
+    "der",
+    "das",
+    "dem"
+   ],
+   3
+  ]
+ ],
+ "reorder": [
+  [
+   [
+    "Ich",
+    "fahre",
+    "mit",
+    "dem",
+    "Bus"
+   ],
+   "I go by bus.",
+   "أذهب بالحافلة."
+  ],
+  [
+   [
+    "Wir",
+    "fliegen",
+    "nach",
+    "Berlin"
+   ],
+   "We fly to Berlin.",
+   "نسافر بالطائرة إلى برلين."
+  ],
+  [
+   [
+    "Das",
+    "Buch",
+    "liegt",
+    "auf",
+    "dem",
+    "Tisch"
+   ],
+   "The book is on the table.",
+   "الكتاب على الطاولة."
+  ]
+ ]
+}
