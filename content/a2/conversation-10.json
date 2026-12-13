@@ -1,0 +1,173 @@
+{
+ "voices": {
+  "Jana": "f",
+  "Omar": "m"
+ },
+ "phrases": [
+  [
+   "Was machen wir am Wochenende?",
+   "What shall we do at the weekend?",
+   "ماذا سنفعل في عطلة نهاية الأسبوع؟"
+  ],
+  [
+   "Wie wäre es mit …?",
+   "How about …?",
+   "ما رأيك في …؟"
+  ],
+  [
+   "Wir könnten … machen.",
+   "We could do …",
+   "يمكننا أن نفعل …"
+  ],
+  [
+   "Ich schlage vor, dass …",
+   "I suggest that …",
+   "أقترح أن …"
+  ],
+  [
+   "Einverstanden!",
+   "Agreed!",
+   "موافق!"
+  ],
+  [
+   "Das klingt gut.",
+   "That sounds good.",
+   "يبدو ذلك جيدًا."
+  ],
+  [
+   "Wir treffen uns um … Uhr.",
+   "We meet at … o’clock.",
+   "نلتقي في الساعة …"
+  ]
+ ],
+ "dialogue": [
+  [
+   "Jana",
+   "Was machen wir am Wochenende, Omar?",
+   "What shall we do at the weekend, Omar?",
+   "ماذا سنفعل في عطلة نهاية الأسبوع يا Omar؟"
+  ],
+  [
+   "Omar",
+   "Wie wäre es mit einem Ausflug ans Meer?",
+   "How about a trip to the sea?",
+   "ما رأيك في رحلة إلى البحر؟"
+  ],
+  [
+   "Jana",
+   "Das klingt gut. Wir könnten am Samstag früh losfahren.",
+   "That sounds good. We could set off early on Saturday.",
+   "يبدو ذلك جيدًا. يمكننا الانطلاق مبكرًا يوم السبت."
+  ],
+  [
+   "Omar",
+   "Einverstanden. Ich schlage vor, dass wir ein Picknick mitnehmen.",
+   "Agreed. I suggest that we take a picnic.",
+   "موافق. أقترح أن نأخذ معنا طعامًا لنزهة."
+  ],
+  [
+   "Jana",
+   "Super Idee! Ich kaufe Obst und Brot.",
+   "Great idea! I will buy fruit and bread.",
+   "فكرة رائعة! سأشتري فاكهة وخبزًا."
+  ],
+  [
+   "Omar",
+   "Dann treffen wir uns um acht Uhr am Bahnhof.",
+   "Then we meet at eight o’clock at the station.",
+   "إذن نلتقي في الثامنة في المحطة."
+  ]
+ ],
+ "multipleChoice": [
+  [
+   [
+    "How do you suggest an activity?",
+    "كيف تقترح نشاطًا؟"
+   ],
+   [
+    "Was kostet ein Ausflug?",
+    "Wo ist der Ausflug?",
+    "Ich habe keinen Ausflug.",
+    "Wie wäre es mit einem Ausflug?"
+   ],
+   3
+  ],
+  [
+   [
+    "How do you say that you agree?",
+    "كيف تقول إنك موافق؟"
+   ],
+   [
+    "Auf keinen Fall!",
+    "Ich weiß nicht.",
+    "Einverstanden!",
+    "Leider nicht."
+   ],
+   2
+  ],
+  [
+   [
+    "When and where do they meet?",
+    "متى وأين يلتقيان؟"
+   ],
+   [
+    "um sieben Uhr am Strand",
+    "um acht Uhr am Bahnhof",
+    "um zehn Uhr zu Hause",
+    "um neun Uhr am Meer"
+   ],
+   1
+  ]
+ ],
+ "reorder": [
+  [
+   [
+    "Wie",
+    "wäre",
+    "es",
+    "mit",
+    "einem",
+    "Ausflug"
+   ],
+   "How about a trip?",
+   "ما رأيك في رحلة؟"
+  ],
+  [
+   [
+    "Wir",
+    "könnten",
+    "am",
+    "Samstag",
+    "losfahren"
+   ],
+   "We could set off on Saturday.",
+   "يمكننا الانطلاق يوم السبت."
+  ],
+  [
+   [
+    "Wir",
+    "treffen",
+    "uns",
+    "um",
+    "acht",
+    "Uhr"
+   ],
+   "We meet at eight o’clock.",
+   "نلتقي في الثامنة."
+  ]
+ ],
+ "say": [
+  [
+   "Wie wäre es mit einem Ausflug?",
+   "Wie wäre es mit einem Ausflug"
+  ],
+  [
+   "Das klingt gut.",
+   "Das klingt gut"
+  ],
+  [
+   "Einverstanden!",
+   "Einverstanden"
+  ]
+ ]
+}

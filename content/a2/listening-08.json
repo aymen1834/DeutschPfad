@@ -1,0 +1,160 @@
+{
+ "voices": {
+  "Anja": "f",
+  "Mehdi": "m"
+ },
+ "vocab": [
+  [
+   "der Urlaub",
+   "the holiday",
+   "العطلة"
+  ],
+  [
+   "die Reise",
+   "the trip",
+   "الرحلة"
+  ],
+  [
+   "das Meer",
+   "the sea",
+   "البحر"
+  ],
+  [
+   "der Strand",
+   "the beach",
+   "الشاطئ"
+  ],
+  [
+   "das Hotel",
+   "the hotel",
+   "الفندق"
+  ],
+  [
+   "der Koffer",
+   "the suitcase",
+   "الحقيبة"
+  ],
+  [
+   "das Flugzeug",
+   "the plane",
+   "الطائرة"
+  ],
+  [
+   "der Flughafen",
+   "the airport",
+   "المطار"
+  ],
+  [
+   "buchen",
+   "to book",
+   "يحجز"
+  ],
+  [
+   "die Ferien",
+   "the holidays",
+   "العطلة المدرسية"
+  ],
+  [
+   "planen",
+   "to plan",
+   "يخطط"
+  ]
+ ],
+ "dialogue": [
+  [
+   "Anja",
+   "Wohin fährst du im Urlaub, Mehdi?",
+   "Where are you going on holiday, Mehdi?",
+   "إلى أين تسافر في العطلة يا Mehdi؟"
+  ],
+  [
+   "Mehdi",
+   "Ich fliege im August nach Spanien.",
+   "I am flying to Spain in August.",
+   "أسافر بالطائرة في أغسطس إلى إسبانيا."
+  ],
+  [
+   "Anja",
+   "Hast du schon ein Hotel gebucht?",
+   "Have you already booked a hotel?",
+   "هل حجزت فندقًا بعد؟"
+  ],
+  [
+   "Mehdi",
+   "Ja, ein kleines Hotel direkt am Strand.",
+   "Yes, a small hotel right on the beach.",
+   "نعم، فندقًا صغيرًا على الشاطئ مباشرة."
+  ],
+  [
+   "Anja",
+   "Wie lange bleibst du?",
+   "How long are you staying?",
+   "كم ستبقى؟"
+  ],
+  [
+   "Mehdi",
+   "Zwei Wochen. Ich möchte schwimmen und viel lesen.",
+   "Two weeks. I want to swim and read a lot.",
+   "أسبوعين. أريد السباحة والقراءة كثيرًا."
+  ]
+ ],
+ "dictation": [
+  [
+   "Ich fliege im August nach Spanien.",
+   "Ich fliege im August nach Spanien"
+  ],
+  [
+   "Ich habe ein Hotel gebucht.",
+   "Ich habe ein Hotel gebucht"
+  ],
+  [
+   "Das Hotel liegt am Strand.",
+   "Das Hotel liegt am Strand"
+  ],
+  [
+   "Wir bleiben zwei Wochen.",
+   "Wir bleiben zwei Wochen"
+  ]
+ ],
+ "multipleChoice": [
+  [
+   [
+    "Where is Mehdi going?",
+    "إلى أين يسافر Mehdi؟"
+   ],
+   [
+    "nach Italien",
+    "nach Marokko",
+    "nach Spanien",
+    "nach Frankreich"
+   ],
+   2
+  ],
+  [
+   [
+    "Where is the hotel?",
+    "أين الفندق؟"
+   ],
+   [
+    "in der Stadt",
+    "direkt am Strand",
+    "in den Bergen",
+    "am Flughafen"
+   ],
+   1
+  ],
+  [
+   [
+    "How long will he stay?",
+    "كم سيبقى؟"
+   ],
+   [
+    "zwei Wochen",
+    "eine Woche",
+    "drei Wochen",
+    "einen Monat"
+   ],
+   0
+  ]
+ ]
+}

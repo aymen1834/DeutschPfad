@@ -1,0 +1,171 @@
+{
+ "voices": {
+  "Reisender": "m",
+  "Schalterbeamtin": "f"
+ },
+ "phrases": [
+  [
+   "Eine Fahrkarte nach …, bitte.",
+   "A ticket to …, please.",
+   "تذكرة إلى …، من فضلك."
+  ],
+  [
+   "Einfach oder hin und zurück?",
+   "One way or return?",
+   "ذهاب فقط أم ذهاب وإياب؟"
+  ],
+  [
+   "Erste oder zweite Klasse?",
+   "First or second class?",
+   "درجة أولى أم ثانية؟"
+  ],
+  [
+   "Wann fährt der nächste Zug?",
+   "When does the next train leave?",
+   "متى يغادر القطار التالي؟"
+  ],
+  [
+   "Von welchem Gleis?",
+   "From which platform?",
+   "من أي رصيف؟"
+  ],
+  [
+   "Gibt es eine Ermäßigung für Studenten?",
+   "Is there a discount for students?",
+   "هل هناك تخفيض للطلاب؟"
+  ],
+  [
+   "Das macht … Euro.",
+   "That is … euros.",
+   "المجموع … يورو."
+  ]
+ ],
+ "dialogue": [
+  [
+   "Reisender",
+   "Guten Tag. Eine Fahrkarte nach Hamburg, bitte.",
+   "Good day. A ticket to Hamburg, please.",
+   "مرحبًا. تذكرة إلى هامبورغ من فضلك."
+  ],
+  [
+   "Schalterbeamtin",
+   "Einfach oder hin und zurück?",
+   "One way or return?",
+   "ذهاب فقط أم ذهاب وإياب؟"
+  ],
+  [
+   "Reisender",
+   "Hin und zurück, zweite Klasse. Gibt es eine Ermäßigung für Studenten?",
+   "Return, second class. Is there a discount for students?",
+   "ذهاب وإياب، درجة ثانية. هل هناك تخفيض للطلاب؟"
+  ],
+  [
+   "Schalterbeamtin",
+   "Ja, mit Studentenausweis zahlen Sie fünfzig Euro.",
+   "Yes, with a student card you pay fifty euros.",
+   "نعم، ببطاقة الطالب تدفع خمسين يورو."
+  ],
+  [
+   "Reisender",
+   "Gut. Wann fährt der nächste Zug?",
+   "Good. When does the next train leave?",
+   "حسنًا. متى يغادر القطار التالي؟"
+  ],
+  [
+   "Schalterbeamtin",
+   "In zwanzig Minuten, von Gleis drei.",
+   "In twenty minutes, from platform three.",
+   "بعد عشرين دقيقة من الرصيف الثالث."
+  ]
+ ],
+ "multipleChoice": [
+  [
+   [
+    "How do you ask for a return ticket?",
+    "كيف تطلب تذكرة ذهاب وإياب؟"
+   ],
+   [
+    "Hin und zurück, bitte.",
+    "Einfach, bitte.",
+    "Erste Klasse, bitte.",
+    "Gleis drei, bitte."
+   ],
+   0
+  ],
+  [
+   [
+    "What does the traveller ask about for students?",
+    "عمّ يسأل المسافر بخصوص الطلاب؟"
+   ],
+   [
+    "ein Frühstück",
+    "einen Koffer",
+    "eine Reservierung",
+    "eine Ermäßigung"
+   ],
+   3
+  ],
+  [
+   [
+    "How do you ask about the platform?",
+    "كيف تسأل عن الرصيف؟"
+   ],
+   [
+    "Wann kommt er an?",
+    "Wie viel kostet das?",
+    "Von welchem Gleis?",
+    "Wo ist der Bahnhof?"
+   ],
+   2
+  ]
+ ],
+ "reorder": [
+  [
+   [
+    "Eine",
+    "Fahrkarte",
+    "nach",
+    "Hamburg",
+    "bitte"
+   ],
+   "A ticket to Hamburg, please.",
+   "تذكرة إلى هامبورغ من فضلك."
+  ],
+  [
+   [
+    "Wann",
+    "fährt",
+    "der",
+    "nächste",
+    "Zug"
+   ],
+   "When does the next train leave?",
+   "متى يغادر القطار التالي؟"
+  ],
+  [
+   [
+    "Von",
+    "welchem",
+    "Gleis",
+    "fährt",
+    "er"
+   ],
+   "From which platform does it leave?",
+   "من أي رصيف يغادر؟"
+  ]
+ ],
+ "say": [
+  [
+   "Eine Fahrkarte nach Hamburg, bitte.",
+   "Eine Fahrkarte nach Hamburg bitte"
+  ],
+  [
+   "Hin und zurück, bitte.",
+   "Hin und zurück bitte"
+  ],
+  [
+   "Wann fährt der nächste Zug?",
+   "Wann fährt der nächste Zug"
+  ]
+ ]
+}

@@ -1,0 +1,160 @@
+{
+ "voices": {
+  "Reisende": "f",
+  "Mitarbeiter": "m"
+ },
+ "vocab": [
+  [
+   "der Bahnhof",
+   "the station",
+   "المحطة"
+  ],
+  [
+   "der Zug",
+   "the train",
+   "القطار"
+  ],
+  [
+   "die Fahrkarte",
+   "the ticket",
+   "التذكرة"
+  ],
+  [
+   "das Gleis",
+   "the platform",
+   "الرصيف"
+  ],
+  [
+   "die Abfahrt",
+   "the departure",
+   "المغادرة"
+  ],
+  [
+   "die Ankunft",
+   "the arrival",
+   "الوصول"
+  ],
+  [
+   "die Verspätung",
+   "the delay",
+   "التأخير"
+  ],
+  [
+   "umsteigen",
+   "to change trains",
+   "يغيّر القطار"
+  ],
+  [
+   "einfach / hin und zurück",
+   "one way / return",
+   "ذهاب فقط / ذهاب وإياب"
+  ],
+  [
+   "der Fahrplan",
+   "the timetable",
+   "جدول المواعيد"
+  ],
+  [
+   "die Reservierung",
+   "the reservation",
+   "الحجز"
+  ]
+ ],
+ "dialogue": [
+  [
+   "Reisende",
+   "Guten Tag. Wann fährt der nächste Zug nach München?",
+   "Good day. When does the next train to Munich leave?",
+   "مرحبًا. متى يغادر القطار التالي إلى ميونيخ؟"
+  ],
+  [
+   "Mitarbeiter",
+   "Um 10.15 Uhr von Gleis fünf.",
+   "At 10:15 from platform five.",
+   "في العاشرة والربع من الرصيف الخامس."
+  ],
+  [
+   "Reisende",
+   "Muss ich umsteigen?",
+   "Do I have to change trains?",
+   "هل يجب أن أغيّر القطار؟"
+  ],
+  [
+   "Mitarbeiter",
+   "Ja, in Nürnberg. Sie haben dort zehn Minuten Zeit.",
+   "Yes, in Nuremberg. You have ten minutes there.",
+   "نعم، في نورنبرغ. لديك هناك عشر دقائق."
+  ],
+  [
+   "Reisende",
+   "Und wann komme ich an?",
+   "And when do I arrive?",
+   "ومتى أصل؟"
+  ],
+  [
+   "Mitarbeiter",
+   "Um 14.30 Uhr. Leider hat der Zug fünfzehn Minuten Verspätung.",
+   "At 14:30. Unfortunately the train is fifteen minutes late.",
+   "في الثانية والنصف. للأسف القطار متأخر خمس عشرة دقيقة."
+  ]
+ ],
+ "dictation": [
+  [
+   "Der Zug fährt von Gleis fünf.",
+   "Der Zug fährt von Gleis fünf"
+  ],
+  [
+   "Ich muss in Nürnberg umsteigen.",
+   "Ich muss in Nürnberg umsteigen"
+  ],
+  [
+   "Der Zug hat Verspätung.",
+   "Der Zug hat Verspätung"
+  ],
+  [
+   "Eine Fahrkarte nach München, bitte.",
+   "Eine Fahrkarte nach München bitte"
+  ]
+ ],
+ "multipleChoice": [
+  [
+   [
+    "From which platform does the train leave?",
+    "من أي رصيف يغادر القطار؟"
+   ],
+   [
+    "Gleis fünf",
+    "Gleis drei",
+    "Gleis zehn",
+    "Gleis acht"
+   ],
+   0
+  ],
+  [
+   [
+    "Where must the traveller change trains?",
+    "أين يجب أن يغيّر المسافر القطار؟"
+   ],
+   [
+    "in München",
+    "in Berlin",
+    "in Köln",
+    "in Nürnberg"
+   ],
+   3
+  ],
+  [
+   [
+    "How late is the train?",
+    "كم يتأخر القطار؟"
+   ],
+   [
+    "zehn Minuten",
+    "eine Stunde",
+    "fünfzehn Minuten",
+    "gar nicht"
+   ],
+   2
+  ]
+ ]
+}

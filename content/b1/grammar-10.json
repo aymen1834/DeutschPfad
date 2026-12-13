@@ -1,0 +1,163 @@
+{
+ "explanation": [
+  [
+   "Many German verbs are used with a fixed preposition, and the preposition decides the case: warten auf + accusative, sich freuen auf + accusative, denken an + accusative, sich interessieren für + accusative, sprechen mit + dative, träumen von + dative.",
+   "كثير من الأفعال الألمانية تُستعمل مع حرف جر ثابت، وهو الذي يحدد الحالة: warten auf + Akkusativ وsich freuen auf + Akkusativ وdenken an + Akkusativ وsich interessieren für + Akkusativ وsprechen mit + Dativ وträumen von + Dativ."
+  ],
+  [
+   "Learn the verb together with its preposition and case: Ich warte auf den Bus. Er denkt an seine Familie. Sie träumt von einer Reise.",
+   "تعلّم الفعل مع حرف جره وحالته: Ich warte auf den Bus. Er denkt an seine Familie. Sie träumt von einer Reise."
+  ],
+  [
+   "Questions: for things wo(r)- + preposition (Worauf wartest du?), for people preposition + wen/wem (Auf wen wartest du?). Answers: for things da(r)- (Ich warte darauf), for people the preposition + pronoun (Ich warte auf ihn).",
+   "الأسئلة: للأشياء wo(r)‑ + حرف الجر (Worauf wartest du؟)، وللأشخاص حرف الجر + wen/wem (Auf wen wartest du؟). الأجوبة: للأشياء da(r)‑ (Ich warte darauf)، وللأشخاص حرف الجر + ضمير (Ich warte auf ihn).",
+   "note"
+  ]
+ ],
+ "examples": [
+  [
+   "warten auf + Akk.",
+   "to wait for",
+   "ينتظر",
+   "Ich warte auf den Bus."
+  ],
+  [
+   "sich freuen auf + Akk.",
+   "to look forward to",
+   "يتطلع إلى",
+   "Wir freuen uns auf den Urlaub."
+  ],
+  [
+   "denken an + Akk.",
+   "to think of",
+   "يفكر في",
+   "Er denkt an seine Familie."
+  ],
+  [
+   "sich interessieren für + Akk.",
+   "to be interested in",
+   "يهتم بـ",
+   "Sie interessiert sich für Musik."
+  ],
+  [
+   "sprechen mit + Dat.",
+   "to speak with",
+   "يتحدث مع",
+   "Ich spreche mit dem Lehrer."
+  ],
+  [
+   "träumen von + Dat.",
+   "to dream of",
+   "يحلم بـ",
+   "Sie träumt von einer Reise."
+  ],
+  [
+   "Worauf …? / Auf wen …?",
+   "question forms",
+   "صيغ السؤال",
+   "Worauf wartest du? – Auf wen wartest du?"
+  ]
+ ],
+ "multipleChoice": [
+  [
+   [
+    "Choose the correct word: Ich warte ___ den Bus.",
+    "اختر الكلمة الصحيحة: Ich warte ___ den Bus."
+   ],
+   [
+    "an",
+    "auf",
+    "für",
+    "von"
+   ],
+   1
+  ],
+  [
+   [
+    "Choose the correct word: Er denkt ___ seine Familie.",
+    "اختر الكلمة الصحيحة: Er denkt ___ seine Familie."
+   ],
+   [
+    "an",
+    "auf",
+    "von",
+    "mit"
+   ],
+   0
+  ],
+  [
+   [
+    "Choose the correct word: Sie interessiert sich ___ Musik.",
+    "اختر الكلمة الصحيحة: Sie interessiert sich ___ Musik."
+   ],
+   [
+    "auf",
+    "an",
+    "mit",
+    "für"
+   ],
+   3
+  ],
+  [
+   [
+    "Choose the correct word: Sie träumt ___ einer Reise.",
+    "اختر الكلمة الصحيحة: Sie träumt ___ einer Reise."
+   ],
+   [
+    "an",
+    "auf",
+    "von",
+    "für"
+   ],
+   2
+  ],
+  [
+   [
+    "Choose the correct word: ___ wartest du? – Auf den Bus.",
+    "اختر الكلمة الصحيحة: ___ wartest du? – Auf den Bus."
+   ],
+   [
+    "Wofür",
+    "Worauf",
+    "Woran",
+    "Wovon"
+   ],
+   1
+  ]
+ ],
+ "reorder": [
+  [
+   [
+    "Ich",
+    "warte",
+    "auf",
+    "den",
+    "Bus"
+   ],
+   "I am waiting for the bus.",
+   "أنتظر الحافلة."
+  ],
+  [
+   [
+    "Er",
+    "denkt",
+    "an",
+    "seine",
+    "Familie"
+   ],
+   "He is thinking of his family.",
+   "يفكر في عائلته."
+  ],
+  [
+   [
+    "Sie",
+    "interessiert",
+    "sich",
+    "für",
+    "Musik"
+   ],
+   "She is interested in music.",
+   "هي مهتمة بالموسيقى."
+  ]
+ ]
+}

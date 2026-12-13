@@ -5,9 +5,10 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Health and the body – DeutschPfad</title>
   <link rel="stylesheet" href="../style.css">
-  <script>window.LESSON = {"meta":{"level":"a2","section":"listening","n":10,"total":10,"titleEn":"Health and the body","titleAr":"الصحة والجسم"}};</script>
+  <script>window.LESSON = {"meta":{"level":"a2","section":"listening","n":10,"total":10,"titleEn":"Health and the body","titleAr":"الصحة والجسم"},"voices":{"Physiotherapeut":"m","Patientin":"f"},"vocab":[["der Kopf","the head","الرأس"],["der Arm","the arm","الذراع"],["das Bein","the leg","الساق"],["der Rücken","the back","الظهر"],["der Bauch","the stomach","البطن"],["die Hand","the hand","اليد"],["der Fuß","the foot","القدم"],["der Hals","the neck / throat","الرقبة / الحلق"],["das Auge","the eye","العين"],["das Ohr","the ear","الأذن"],["wehtun","to hurt","يؤلم"]],"dialogue":[["Physiotherapeut","Wo tut es weh?","Where does it hurt?","أين يؤلمك؟"],["Patientin","Mein Rücken tut seit einer Woche weh.","My back has hurt for a week.","ظهري يؤلمني منذ أسبوع."],["Physiotherapeut","Sitzen Sie viel am Computer?","Do you sit at the computer a lot?","هل تجلسين كثيرًا أمام الحاسوب؟"],["Patientin","Ja, acht Stunden am Tag.","Yes, eight hours a day.","نعم، ثماني ساعات في اليوم."],["Physiotherapeut","Sie sollten jeden Tag spazieren gehen und Übungen machen.","You should go for a walk every day and do exercises.","ينبغي أن تتمشي كل يوم وتمارسي تمارين."],["Patientin","Gut, das mache ich. Vielen Dank!","Good, I will do that. Thank you very much!","حسنًا، سأفعل ذلك. شكرًا جزيلًا!"]],"dictation":[["Mein Rücken tut weh.","Mein Rücken tut weh"],["Wo tut es weh?","Wo tut es weh"],["Ich sitze acht Stunden am Computer.","Ich sitze acht Stunden am Computer"],["Sie sollten spazieren gehen.","Sie sollten spazieren gehen"]],"multipleChoice":[[["What hurts?","ما الذي يؤلم؟"],["der Rücken","der Kopf","der Fuß","der Hals"],0],[["For how long has it hurt?","منذ متى يؤلم؟"],["seit einem Tag","seit einem Monat","seit gestern","seit einer Woche"],3],[["What does the therapist advise?","بماذا ينصح المعالج؟"],["im Bett bleiben","mehr am Computer arbeiten","spazieren gehen und Übungen machen","Tabletten nehmen"],2]]};</script>
   <script src="common.js"></script>
-  <script>window.PAGE_TEXT = {"en":{"soon":"This lesson is coming soon."},"ar":{"soon":"هذا الدرس قادم قريبًا."}}; applyMeta(window.PAGE_TEXT);</script>
+  <script src="listening.js" defer></script>
+  <script type="module" src="progress.js"></script>
   <script src="../main.js" defer></script>
 </head>
 <body>
@@ -36,8 +37,35 @@
 
   <main class="wrap lesson">
     <section>
-      <p class="note" data-i18n="soon">This lesson is coming soon.</p>
-      <div class="lessonnav"><a href="../levels/a2.html#listening" data-i18n="to_level">Back</a></div>
+      <h2 data-i18n="h_vocab">Vocabulary</h2>
+      <div class="tablewrap">
+        <table class="pron">
+          <thead><tr><th data-i18n="th_de">German</th><th data-i18n="th_mean">Meaning</th></tr></thead>
+          <tbody id="rows"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section>
+      <h2 data-i18n="h_listen">Listen to the dialogue</h2>
+      <p data-i18n="listen_hint">Listen first without reading. Then show the text to check what you understood.</p>
+      <div id="dialogue"></div>
+    </section>
+
+    <section>
+      <h2 data-i18n="h_dict">Dictation</h2>
+      <p data-i18n="dict_hint">Listen and type what you hear.</p>
+      <div id="dict"></div>
+    </section>
+
+    <section>
+      <h2 data-i18n="h_mc">Comprehension</h2>
+      <div id="mc"></div>
+      <div class="score" id="score"></div>
+      <p class="fb" id="saveStatus"></p>
+      <div class="lessonnav">
+        <a href="../levels/a2.html#listening" data-i18n="to_level">Back</a>
+      </div>
     </section>
   </main>
 

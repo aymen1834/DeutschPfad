@@ -1,0 +1,160 @@
+{
+ "voices": {
+  "Leyla": "f",
+  "Sven": "m"
+ },
+ "vocab": [
+  [
+   "die Stadt",
+   "the city",
+   "المدينة"
+  ],
+  [
+   "das Zentrum",
+   "the centre",
+   "وسط المدينة"
+  ],
+  [
+   "die Straße",
+   "the street",
+   "الشارع"
+  ],
+  [
+   "der Park",
+   "the park",
+   "الحديقة"
+  ],
+  [
+   "die Bibliothek",
+   "the library",
+   "المكتبة"
+  ],
+  [
+   "das Krankenhaus",
+   "the hospital",
+   "المستشفى"
+  ],
+  [
+   "die Haltestelle",
+   "the stop",
+   "محطة الحافلة"
+  ],
+  [
+   "die U-Bahn",
+   "the underground",
+   "المترو"
+  ],
+  [
+   "laut / ruhig",
+   "loud / quiet",
+   "صاخب / هادئ"
+  ],
+  [
+   "das Viertel",
+   "the district",
+   "الحي"
+  ],
+  [
+   "in der Nähe",
+   "nearby",
+   "قريب"
+  ]
+ ],
+ "dialogue": [
+  [
+   "Leyla",
+   "Wohnst du gern in der Stadt, Sven?",
+   "Do you like living in the city, Sven?",
+   "هل تحب السكن في المدينة يا Sven؟"
+  ],
+  [
+   "Sven",
+   "Ja, im Zentrum gibt es viele Geschäfte und Cafés.",
+   "Yes, in the centre there are many shops and cafés.",
+   "نعم، في وسط المدينة محلات ومقاهٍ كثيرة."
+  ],
+  [
+   "Leyla",
+   "Ist es nicht zu laut?",
+   "Isn’t it too loud?",
+   "أليس صاخبًا أكثر من اللازم؟"
+  ],
+  [
+   "Sven",
+   "Manchmal schon. Aber der Park ist ganz in der Nähe.",
+   "Sometimes it is. But the park is very close.",
+   "أحيانًا نعم. لكن الحديقة قريبة جدًا."
+  ],
+  [
+   "Leyla",
+   "Wie kommst du zur Arbeit?",
+   "How do you get to work?",
+   "كيف تصل إلى عملك؟"
+  ],
+  [
+   "Sven",
+   "Mit der U-Bahn. Die Haltestelle ist direkt vor meinem Haus.",
+   "By underground. The stop is right in front of my house.",
+   "بالمترو. المحطة أمام بيتي مباشرة."
+  ]
+ ],
+ "dictation": [
+  [
+   "Ich wohne im Zentrum.",
+   "Ich wohne im Zentrum"
+  ],
+  [
+   "Der Park ist ganz in der Nähe.",
+   "Der Park ist ganz in der Nähe"
+  ],
+  [
+   "Ich fahre mit der U-Bahn zur Arbeit.",
+   "Ich fahre mit der U-Bahn zur Arbeit"
+  ],
+  [
+   "Die Stadt ist manchmal zu laut.",
+   "Die Stadt ist manchmal zu laut"
+  ]
+ ],
+ "multipleChoice": [
+  [
+   [
+    "Where does Sven live?",
+    "أين يسكن Sven؟"
+   ],
+   [
+    "auf dem Land",
+    "am Stadtrand",
+    "in einem Dorf",
+    "im Zentrum"
+   ],
+   3
+  ],
+  [
+   [
+    "What is close to his home?",
+    "ما القريب من بيته؟"
+   ],
+   [
+    "ein Krankenhaus",
+    "eine Bibliothek",
+    "ein Park",
+    "ein Bahnhof"
+   ],
+   2
+  ],
+  [
+   [
+    "How does he get to work?",
+    "كيف يصل إلى عمله؟"
+   ],
+   [
+    "mit dem Auto",
+    "mit der U-Bahn",
+    "zu Fuß",
+    "mit dem Fahrrad"
+   ],
+   1
+  ]
+ ]
+}

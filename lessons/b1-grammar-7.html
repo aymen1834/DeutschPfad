@@ -5,9 +5,10 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Adjective endings – DeutschPfad</title>
   <link rel="stylesheet" href="../style.css">
-  <script>window.LESSON = {"meta":{"level":"b1","section":"grammar","n":7,"total":10,"titleEn":"Adjective endings","titleAr":"نهايات الصفات"}};</script>
+  <script>window.LESSON = {"meta":{"level":"b1","section":"grammar","n":7,"total":10,"titleEn":"Adjective endings","titleAr":"نهايات الصفات"},"explanation":[["Adjectives before a noun take endings. After the definite article (der, die, das) the endings are mostly -e or -en: der alte Mann, die neue Wohnung, das kleine Haus.","تأخذ الصفات قبل الاسم نهايات. وبعد أداة التعريف (der وdie وdas) تكون النهاية غالبًا ‑e أو ‑en: der alte Mann وdie neue Wohnung وdas kleine Haus."],["Nominative: -e (singular), -en (plural). Accusative: only the masculine changes to -en: den alten Mann; die neue Wohnung and das kleine Haus keep -e. Dative and genitive: always -en: mit dem alten Mann, mit der neuen Wohnung.","Nominativ: ‑e (مفرد)، ‑en (جمع). Akkusativ: المذكر وحده يتغير إلى ‑en: den alten Mann؛ أما die neue Wohnung وdas kleine Haus فتبقيان ‑e. Dativ وGenitiv: دائمًا ‑en: mit dem alten Mann، mit der neuen Wohnung."],["After ein-words (ein, kein, mein …) the masculine nominative takes -er (ein alter Mann), the neuter nominative and accusative -es (ein kleines Haus), the feminine -e (eine neue Wohnung). Without an article: guter Kaffee, frische Milch, kaltes Wasser.","بعد كلمات ein (ein وkein وmein …) يأخذ المذكر في Nominativ النهاية ‑er (ein alter Mann)، والمحايد في Nominativ وAkkusativ ‑es (ein kleines Haus)، والمؤنث ‑e (eine neue Wohnung). وبلا أداة: guter Kaffee وfrische Milch وkaltes Wasser.","note"]],"examples":[["der alte Mann","the old man (nominative)","الرجل العجوز (فاعل)","Der alte Mann sitzt im Park."],["den alten Mann","the old man (accusative)","الرجل العجوز (مفعول)","Ich sehe den alten Mann."],["die neue Wohnung","the new flat","الشقة الجديدة","Die neue Wohnung ist groß."],["das kleine Haus","the small house","البيت الصغير","Das kleine Haus gefällt mir."],["mit dem alten Mann","with the old man (dative)","مع الرجل العجوز","Ich spreche mit dem alten Mann."],["ein alter Mann","an old man","رجل عجوز","Ein alter Mann sitzt dort."],["frische Milch","fresh milk (no article)","حليب طازج","Ich trinke frische Milch."]],"multipleChoice":[[["Choose the correct word: Der ___ Mann sitzt im Park. (alt)","اختر الكلمة الصحيحة: Der ___ Mann sitzt im Park. (alt)"],["alten","alter","alte","altes"],2],[["Choose the correct word: Ich sehe den ___ Mann. (alt)","اختر الكلمة الصحيحة: Ich sehe den ___ Mann. (alt)"],["alte","alten","alter","altes"],1],[["Choose the correct word: Das ___ Haus gefällt mir. (klein)","اختر الكلمة الصحيحة: Das ___ Haus gefällt mir. (klein)"],["kleine","kleinen","kleiner","kleines"],0],[["Choose the correct word: Ich spreche mit dem ___ Mann. (alt)","اختر الكلمة الصحيحة: Ich spreche mit dem ___ Mann. (alt)"],["alte","alter","altem","alten"],3],[["Choose the correct word: Ein ___ Mann sitzt dort. (alt)","اختر الكلمة الصحيحة: Ein ___ Mann sitzt dort. (alt)"],["alte","alten","alter","altes"],2]],"reorder":[[["Der","alte","Mann","sitzt","im","Park"],"The old man is sitting in the park.","الرجل العجوز جالس في الحديقة."],[["Ich","sehe","den","alten","Mann"],"I see the old man.","أرى الرجل العجوز."],[["Die","neue","Wohnung","ist","groß"],"The new flat is big.","الشقة الجديدة كبيرة."]]};</script>
   <script src="common.js"></script>
-  <script>window.PAGE_TEXT = {"en":{"soon":"This lesson is coming soon."},"ar":{"soon":"هذا الدرس قادم قريبًا."}}; applyMeta(window.PAGE_TEXT);</script>
+  <script src="grammar.js" defer></script>
+  <script type="module" src="progress.js"></script>
   <script src="../main.js" defer></script>
 </head>
 <body>
@@ -36,8 +37,32 @@
 
   <main class="wrap lesson">
     <section>
-      <p class="note" data-i18n="soon">This lesson is coming soon.</p>
-      <div class="lessonnav"><a href="../levels/b1.html#grammar" data-i18n="to_level">Back</a></div>
+      <h2 data-i18n="h_explain">Explanation</h2>
+      <div id="explain"></div>
+    </section>
+
+    <section>
+      <h2 data-i18n="h_examples">Examples</h2>
+      <div class="tablewrap">
+        <table class="pron">
+          <thead><tr><th data-i18n="th_de">German</th><th data-i18n="th_mean">Meaning</th><th data-i18n="th_ex">Example</th></tr></thead>
+          <tbody id="rows"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section>
+      <h2 data-i18n="h_exercises">Exercises</h2>
+      <h3 data-i18n="h_mc">Choose the correct answer</h3>
+      <div id="mc"></div>
+      <h3 data-i18n="h_ro">Put the words in order</h3>
+      <div id="ro"></div>
+      <div class="score" id="score"></div>
+      <p class="fb" id="saveStatus"></p>
+      <div class="lessonnav">
+        <a href="../levels/b1.html#grammar" data-i18n="to_level">Back</a>
+        <a class="btn dark" href="b1-grammar-8.html" data-i18n="next">Next lesson</a>
+      </div>
     </section>
   </main>
 

@@ -5,9 +5,10 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>The infinitive with zu – DeutschPfad</title>
   <link rel="stylesheet" href="../style.css">
-  <script>window.LESSON = {"meta":{"level":"b1","section":"grammar","n":6,"total":10,"titleEn":"The infinitive with zu","titleAr":"المصدر مع zu"}};</script>
+  <script>window.LESSON = {"meta":{"level":"b1","section":"grammar","n":6,"total":10,"titleEn":"The infinitive with zu","titleAr":"المصدر مع zu"},"explanation":[["Many verbs, nouns and adjectives are followed by an infinitive with zu: Ich habe vergessen, dich anzurufen. Es ist wichtig, pünktlich zu sein.","كثير من الأفعال والأسماء والصفات يتبعها مصدر مع zu: Ich habe vergessen, dich anzurufen. Es ist wichtig, pünktlich zu sein."],["zu stands directly before the infinitive. With separable verbs zu goes between the prefix and the verb: anzurufen, aufzustehen, einzukaufen. A comma often separates the two parts: Ich habe keine Lust, heute zu lernen.","تقف zu قبل المصدر مباشرة. ومع الأفعال المنفصلة تدخل zu بين البادئة والفعل: anzurufen وaufzustehen وeinzukaufen. وغالبًا تفصل فاصلة بين الجزأين: Ich habe keine Lust, heute zu lernen."],["No zu after modal verbs and after gehen, bleiben, lassen, sehen, hören: Ich kann schwimmen. Wir gehen essen. For purpose use um … zu: Ich lerne Deutsch, um in Deutschland zu studieren.","لا zu بعد الأفعال المساعدة ولا بعد gehen وbleiben وlassen وsehen وhören: Ich kann schwimmen. Wir gehen essen. وللغرض نستعمل um … zu: Ich lerne Deutsch, um in Deutschland zu studieren.","note"]],"examples":[["zu + Infinitiv","infinitive with zu","المصدر مع zu","Ich habe vergessen, dich anzurufen."],["Es ist wichtig, … zu …","It is important to …","من المهم أن …","Es ist wichtig, pünktlich zu sein."],["keine Lust haben, … zu …","not to feel like …","لا رغبة في …","Ich habe keine Lust, heute zu lernen."],["an-zu-rufen","zu inside a separable verb","zu داخل الفعل المنفصل","Er hat vergessen, mich anzurufen."],["um … zu …","in order to","من أجل أن","Ich lerne Deutsch, um in Deutschland zu studieren."],["ohne … zu …","without …ing","دون أن","Er ging, ohne ein Wort zu sagen."],["kein zu nach Modalverb","no zu after a modal verb","لا zu بعد فعل مساعد","Ich kann schwimmen."]],"multipleChoice":[[["Choose the correct word: Ich habe keine Lust, heute ___ lernen.","اختر الكلمة الصحيحة: Ich habe keine Lust, heute ___ lernen."],["um","zu","zum","dass"],1],[["Choose the correct word: Er hat vergessen, mich ___.","اختر الكلمة الصحيحة: Er hat vergessen, mich ___."],["anzurufen","zu anrufen","anzurufen zu","angerufen"],0],[["Choose the correct word: Ich lerne Deutsch, ___ in Deutschland zu studieren.","اختر الكلمة الصحيحة: Ich lerne Deutsch, ___ in Deutschland zu studieren."],["für","zu","damit","um"],3],[["Choose the correct sentence.","اختر الجملة الصحيحة."],["Ich kann zu schwimmen.","Ich kann schwimmen zu.","Ich kann schwimmen.","Ich zu kann schwimmen."],2],[["Choose the correct word: Es ist wichtig, pünktlich ___ sein.","اختر الكلمة الصحيحة: Es ist wichtig, pünktlich ___ sein."],["um","zu","zum","dass"],1]],"reorder":[[["Es","ist","wichtig","pünktlich","zu","sein"],"It is important to be on time.","من المهم أن تكون في الموعد."],[["Ich","habe","keine","Lust","heute","zu","lernen"],"I do not feel like studying today.","لا رغبة لدي في الدراسة اليوم."],[["Er","hat","vergessen","mich","anzurufen"],"He forgot to call me.","نسي أن يتصل بي."]]};</script>
   <script src="common.js"></script>
-  <script>window.PAGE_TEXT = {"en":{"soon":"This lesson is coming soon."},"ar":{"soon":"هذا الدرس قادم قريبًا."}}; applyMeta(window.PAGE_TEXT);</script>
+  <script src="grammar.js" defer></script>
+  <script type="module" src="progress.js"></script>
   <script src="../main.js" defer></script>
 </head>
 <body>
@@ -36,8 +37,32 @@
 
   <main class="wrap lesson">
     <section>
-      <p class="note" data-i18n="soon">This lesson is coming soon.</p>
-      <div class="lessonnav"><a href="../levels/b1.html#grammar" data-i18n="to_level">Back</a></div>
+      <h2 data-i18n="h_explain">Explanation</h2>
+      <div id="explain"></div>
+    </section>
+
+    <section>
+      <h2 data-i18n="h_examples">Examples</h2>
+      <div class="tablewrap">
+        <table class="pron">
+          <thead><tr><th data-i18n="th_de">German</th><th data-i18n="th_mean">Meaning</th><th data-i18n="th_ex">Example</th></tr></thead>
+          <tbody id="rows"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section>
+      <h2 data-i18n="h_exercises">Exercises</h2>
+      <h3 data-i18n="h_mc">Choose the correct answer</h3>
+      <div id="mc"></div>
+      <h3 data-i18n="h_ro">Put the words in order</h3>
+      <div id="ro"></div>
+      <div class="score" id="score"></div>
+      <p class="fb" id="saveStatus"></p>
+      <div class="lessonnav">
+        <a href="../levels/b1.html#grammar" data-i18n="to_level">Back</a>
+        <a class="btn dark" href="b1-grammar-7.html" data-i18n="next">Next lesson</a>
+      </div>
     </section>
   </main>
 

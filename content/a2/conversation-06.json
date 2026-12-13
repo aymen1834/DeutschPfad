@@ -1,0 +1,170 @@
+{
+ "voices": {
+  "Laura": "f",
+  "Karim": "m"
+ },
+ "phrases": [
+  [
+   "Was hast du am Wochenende gemacht?",
+   "What did you do at the weekend?",
+   "ماذا فعلت في عطلة نهاية الأسبوع؟"
+  ],
+  [
+   "Ich war in …",
+   "I was in …",
+   "كنتُ في …"
+  ],
+  [
+   "Ich habe … besucht.",
+   "I visited …",
+   "زرتُ …"
+  ],
+  [
+   "Wir sind … gefahren.",
+   "We travelled / went …",
+   "ذهبنا …"
+  ],
+  [
+   "Es war toll!",
+   "It was great!",
+   "كان رائعًا!"
+  ],
+  [
+   "letzte Woche / vor zwei Tagen",
+   "last week / two days ago",
+   "الأسبوع الماضي / قبل يومين"
+  ],
+  [
+   "Und du?",
+   "And you?",
+   "وأنت؟"
+  ]
+ ],
+ "dialogue": [
+  [
+   "Laura",
+   "Was hast du am Wochenende gemacht, Karim?",
+   "What did you do at the weekend, Karim?",
+   "ماذا فعلت في عطلة نهاية الأسبوع يا Karim؟"
+  ],
+  [
+   "Karim",
+   "Ich war bei meinen Eltern. Wir sind zusammen nach Oran gefahren.",
+   "I was at my parents’. We went to Oran together.",
+   "كنت عند والديّ. ذهبنا معًا إلى وهران."
+  ],
+  [
+   "Laura",
+   "Wie schön! Was habt ihr dort gemacht?",
+   "How nice! What did you do there?",
+   "ما أجمل ذلك! ماذا فعلتم هناك؟"
+  ],
+  [
+   "Karim",
+   "Wir haben das Meer besucht und im Restaurant gegessen. Es war toll!",
+   "We visited the sea and ate in a restaurant. It was great!",
+   "زرنا البحر وأكلنا في مطعم. كان رائعًا!"
+  ],
+  [
+   "Laura",
+   "Ich war leider nur zu Hause und habe gelernt.",
+   "Unfortunately I was only at home and studied.",
+   "أما أنا فكنت في البيت للأسف أدرس."
+  ],
+  [
+   "Karim",
+   "Nächstes Mal kommst du mit!",
+   "Next time you come along!",
+   "في المرة القادمة ستأتين معنا!"
+  ]
+ ],
+ "multipleChoice": [
+  [
+   [
+    "How do you ask about the weekend?",
+    "كيف تسأل عن عطلة نهاية الأسبوع؟"
+   ],
+   [
+    "Was machst du morgen?",
+    "Wohin fährst du?",
+    "Wann kommst du an?",
+    "Was hast du am Wochenende gemacht?"
+   ],
+   3
+  ],
+  [
+   [
+    "Where did Karim go?",
+    "إلى أين ذهب Karim؟"
+   ],
+   [
+    "nach Berlin",
+    "nach Algier",
+    "nach Oran",
+    "nach Tlemcen"
+   ],
+   2
+  ],
+  [
+   [
+    "What did Laura do?",
+    "ماذا فعلت Laura؟"
+   ],
+   [
+    "Sie war am Meer.",
+    "Sie hat zu Hause gelernt.",
+    "Sie ist nach Oran gefahren.",
+    "Sie hat gekocht."
+   ],
+   1
+  ]
+ ],
+ "reorder": [
+  [
+   [
+    "Was",
+    "hast",
+    "du",
+    "am",
+    "Wochenende",
+    "gemacht"
+   ],
+   "What did you do at the weekend?",
+   "ماذا فعلت في عطلة نهاية الأسبوع؟"
+  ],
+  [
+   [
+    "Wir",
+    "sind",
+    "nach",
+    "Oran",
+    "gefahren"
+   ],
+   "We went to Oran.",
+   "ذهبنا إلى وهران."
+  ],
+  [
+   [
+    "Es",
+    "war",
+    "toll"
+   ],
+   "It was great.",
+   "كان رائعًا."
+  ]
+ ],
+ "say": [
+  [
+   "Was hast du am Wochenende gemacht?",
+   "Was hast du am Wochenende gemacht"
+  ],
+  [
+   "Wir sind nach Oran gefahren.",
+   "Wir sind nach Oran gefahren"
+  ],
+  [
+   "Es war toll!",
+   "Es war toll"
+  ]
+ ]
+}

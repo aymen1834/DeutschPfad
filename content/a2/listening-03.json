@@ -1,0 +1,165 @@
+{
+ "voices": {
+  "Lisa": "f",
+  "Jonas": "m"
+ },
+ "vocab": [
+  [
+   "das Wetter",
+   "the weather",
+   "الطقس"
+  ],
+  [
+   "die Sonne",
+   "the sun",
+   "الشمس"
+  ],
+  [
+   "der Regen",
+   "the rain",
+   "المطر"
+  ],
+  [
+   "der Wind",
+   "the wind",
+   "الريح"
+  ],
+  [
+   "der Schnee",
+   "the snow",
+   "الثلج"
+  ],
+  [
+   "die Wolke",
+   "the cloud",
+   "الغيمة"
+  ],
+  [
+   "heiß",
+   "hot",
+   "حار"
+  ],
+  [
+   "kalt",
+   "cold",
+   "بارد"
+  ],
+  [
+   "der Frühling",
+   "spring",
+   "الربيع"
+  ],
+  [
+   "der Sommer",
+   "summer",
+   "الصيف"
+  ],
+  [
+   "der Herbst",
+   "autumn",
+   "الخريف"
+  ],
+  [
+   "der Winter",
+   "winter",
+   "الشتاء"
+  ]
+ ],
+ "dialogue": [
+  [
+   "Lisa",
+   "Wie ist das Wetter heute?",
+   "How is the weather today?",
+   "كيف الطقس اليوم؟"
+  ],
+  [
+   "Jonas",
+   "Es regnet und es ist kalt.",
+   "It is raining and it is cold.",
+   "تمطر والجو بارد."
+  ],
+  [
+   "Lisa",
+   "Schade! Gestern war es noch sonnig.",
+   "Too bad! Yesterday it was still sunny.",
+   "يا للأسف! أمس كان الجو مشمسًا."
+  ],
+  [
+   "Jonas",
+   "Im Herbst ist das Wetter oft so.",
+   "In autumn the weather is often like that.",
+   "في الخريف يكون الطقس هكذا غالبًا."
+  ],
+  [
+   "Lisa",
+   "Ich mag den Sommer lieber. Dann ist es warm.",
+   "I prefer summer. Then it is warm.",
+   "أفضّل الصيف. يكون الجو دافئًا حينها."
+  ],
+  [
+   "Jonas",
+   "Ich mag den Winter. Ich fahre gern Ski im Schnee.",
+   "I like winter. I like skiing in the snow.",
+   "أحب الشتاء. أحب التزلج على الثلج."
+  ]
+ ],
+ "dictation": [
+  [
+   "Es regnet.",
+   "Es regnet"
+  ],
+  [
+   "Heute ist es kalt und windig.",
+   "Heute ist es kalt und windig"
+  ],
+  [
+   "Im Sommer ist es heiß.",
+   "Im Sommer ist es heiß"
+  ],
+  [
+   "Ich fahre im Winter Ski.",
+   "Ich fahre im Winter Ski"
+  ]
+ ],
+ "multipleChoice": [
+  [
+   [
+    "What is the weather like today?",
+    "كيف الطقس اليوم؟"
+   ],
+   [
+    "Es ist sonnig und heiß.",
+    "Es regnet und ist kalt.",
+    "Es schneit.",
+    "Es ist windig und warm."
+   ],
+   1
+  ],
+  [
+   [
+    "Which season does Lisa prefer?",
+    "أي فصل تفضّله Lisa؟"
+   ],
+   [
+    "den Sommer",
+    "den Winter",
+    "den Herbst",
+    "den Frühling"
+   ],
+   0
+  ],
+  [
+   [
+    "What does Jonas like to do in winter?",
+    "ماذا يحب Jonas أن يفعل في الشتاء؟"
+   ],
+   [
+    "schwimmen",
+    "spazieren gehen",
+    "Fußball spielen",
+    "Ski fahren"
+   ],
+   3
+  ]
+ ]
+}

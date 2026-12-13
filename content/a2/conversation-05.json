@@ -1,0 +1,171 @@
+{
+ "voices": {
+  "Nadia": "f",
+  "Felix": "m"
+ },
+ "phrases": [
+  [
+   "Hast du am Samstag Zeit?",
+   "Do you have time on Saturday?",
+   "هل لديك وقت يوم السبت؟"
+  ],
+  [
+   "Ich möchte dich einladen.",
+   "I would like to invite you.",
+   "أريد أن أدعوك."
+  ],
+  [
+   "Hast du Lust, ins Kino zu gehen?",
+   "Do you feel like going to the cinema?",
+   "هل لديك رغبة في الذهاب إلى السينما؟"
+  ],
+  [
+   "Ja, gern!",
+   "Yes, gladly!",
+   "نعم، بكل سرور!"
+  ],
+  [
+   "Tut mir leid, ich kann nicht.",
+   "Sorry, I cannot.",
+   "آسف، لا أستطيع."
+  ],
+  [
+   "Wann und wo treffen wir uns?",
+   "When and where shall we meet?",
+   "متى وأين نلتقي؟"
+  ],
+  [
+   "Das ist eine gute Idee.",
+   "That is a good idea.",
+   "هذه فكرة جيدة."
+  ]
+ ],
+ "dialogue": [
+  [
+   "Nadia",
+   "Hallo Felix! Hast du am Samstag Zeit?",
+   "Hello Felix! Do you have time on Saturday?",
+   "مرحبًا Felix! هل لديك وقت يوم السبت؟"
+  ],
+  [
+   "Felix",
+   "Ich glaube schon. Warum?",
+   "I think so. Why?",
+   "أظن ذلك. لماذا؟"
+  ],
+  [
+   "Nadia",
+   "Ich möchte dich zu meinem Geburtstag einladen. Wir gehen essen.",
+   "I would like to invite you to my birthday. We are going out to eat.",
+   "أريد أن أدعوك إلى عيد ميلادي. سنذهب لتناول الطعام."
+  ],
+  [
+   "Felix",
+   "Das ist eine gute Idee! Wann und wo treffen wir uns?",
+   "That is a good idea! When and where do we meet?",
+   "فكرة جيدة! متى وأين نلتقي؟"
+  ],
+  [
+   "Nadia",
+   "Um sieben Uhr vor dem Restaurant „Sonne“.",
+   "At seven o’clock in front of the restaurant “Sonne”.",
+   "في السابعة أمام مطعم «Sonne»."
+  ],
+  [
+   "Felix",
+   "Super, ich komme gern. Danke für die Einladung!",
+   "Great, I will gladly come. Thank you for the invitation!",
+   "رائع، سآتي بكل سرور. شكرًا على الدعوة!"
+  ]
+ ],
+ "multipleChoice": [
+  [
+   [
+    "How do you invite someone?",
+    "كيف تدعو شخصًا؟"
+   ],
+   [
+    "Ich möchte dich fragen.",
+    "Ich muss dich anrufen.",
+    "Ich möchte dich einladen.",
+    "Ich habe dich gesehen."
+   ],
+   2
+  ],
+  [
+   [
+    "How do you accept an invitation?",
+    "كيف تقبل دعوة؟"
+   ],
+   [
+    "Tut mir leid, ich kann nicht.",
+    "Ja, gern!",
+    "Das weiß ich nicht.",
+    "Bis später!"
+   ],
+   1
+  ],
+  [
+   [
+    "How do you politely decline?",
+    "كيف ترفض بلطف؟"
+   ],
+   [
+    "Tut mir leid, ich kann nicht.",
+    "Ja, gern!",
+    "Das ist eine gute Idee.",
+    "Wann treffen wir uns?"
+   ],
+   0
+  ]
+ ],
+ "reorder": [
+  [
+   [
+    "Hast",
+    "du",
+    "am",
+    "Samstag",
+    "Zeit"
+   ],
+   "Do you have time on Saturday?",
+   "هل لديك وقت يوم السبت؟"
+  ],
+  [
+   [
+    "Ich",
+    "möchte",
+    "dich",
+    "einladen"
+   ],
+   "I would like to invite you.",
+   "أريد أن أدعوك."
+  ],
+  [
+   [
+    "Wann",
+    "und",
+    "wo",
+    "treffen",
+    "wir",
+    "uns"
+   ],
+   "When and where shall we meet?",
+   "متى وأين نلتقي؟"
+  ]
+ ],
+ "say": [
+  [
+   "Hast du am Samstag Zeit?",
+   "Hast du am Samstag Zeit"
+  ],
+  [
+   "Ja, gern!",
+   "Ja gern"
+  ],
+  [
+   "Tut mir leid, ich kann nicht.",
+   "Tut mir leid ich kann nicht"
+  ]
+ ]
+}

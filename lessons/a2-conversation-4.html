@@ -5,9 +5,10 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Describing your day – DeutschPfad</title>
   <link rel="stylesheet" href="../style.css">
-  <script>window.LESSON = {"meta":{"level":"a2","section":"conversation","n":4,"total":10,"titleEn":"Describing your day","titleAr":"وصف يومك"}};</script>
+  <script>window.LESSON = {"meta":{"level":"a2","section":"conversation","n":4,"total":10,"titleEn":"Describing your day","titleAr":"وصف يومك"},"voices":{"Hanna":"f","Ben":"m"},"phrases":[["Zuerst …, dann …","First …, then …","أولًا …، ثم …"],["Danach …","After that …","بعد ذلك …"],["Am Nachmittag …","In the afternoon …","بعد الظهر …"],["Am Abend …","In the evening …","في المساء …"],["Ich bin um … aufgestanden.","I got up at …","استيقظتُ في الساعة …"],["Ich habe viel gearbeitet.","I worked a lot.","عملتُ كثيرًا."],["Und wie war dein Tag?","And how was your day?","وكيف كان يومك؟"]],"dialogue":[["Hanna","Wie war dein Tag, Ben?","How was your day, Ben?","كيف كان يومك يا Ben؟"],["Ben","Ziemlich lang. Ich bin um sechs aufgestanden und habe gefrühstückt.","Quite long. I got up at six and had breakfast.","طويلًا نوعًا ما. استيقظت في السادسة وتناولت الفطور."],["Hanna","Und danach?","And after that?","وبعد ذلك؟"],["Ben","Danach bin ich zur Arbeit gefahren. Am Nachmittag hatte ich ein Meeting.","After that I went to work. In the afternoon I had a meeting.","بعدها ذهبت إلى العمل. وبعد الظهر كان لدي اجتماع."],["Hanna","Und am Abend?","And in the evening?","وفي المساء؟"],["Ben","Am Abend habe ich gekocht und ein bisschen ferngesehen.","In the evening I cooked and watched a bit of TV.","في المساء طبخت وشاهدت التلفاز قليلًا."]],"multipleChoice":[[["How do you ask about someone’s day?","كيف تسأل عن يوم شخص ما؟"],["Wie spät ist es?","Wie war dein Tag?","Wo wohnst du?","Was kostet das?"],1],[["What did Ben do in the afternoon?","ماذا فعل Ben بعد الظهر؟"],["Er hatte ein Meeting.","Er hat gekocht.","Er ist spazieren gegangen.","Er hat geschlafen."],0],[["Which word means “after that”?","أي كلمة تعني «بعد ذلك»؟"],["zuerst","gestern","vorher","danach"],3]],"reorder":[[["Ich","bin","um","sechs","aufgestanden"],"I got up at six.","استيقظتُ في السادسة."],[["Danach","bin","ich","zur","Arbeit","gefahren"],"After that I went to work.","بعد ذلك ذهبتُ إلى العمل."],[["Am","Abend","habe","ich","gekocht"],"In the evening I cooked.","في المساء طبختُ."]],"say":[["Wie war dein Tag?","Wie war dein Tag"],["Ich bin um sechs aufgestanden.","Ich bin um sechs aufgestanden"],["Am Abend habe ich gekocht.","Am Abend habe ich gekocht"]]};</script>
   <script src="common.js"></script>
-  <script>window.PAGE_TEXT = {"en":{"soon":"This lesson is coming soon."},"ar":{"soon":"هذا الدرس قادم قريبًا."}}; applyMeta(window.PAGE_TEXT);</script>
+  <script src="conversation.js" defer></script>
+  <script type="module" src="progress.js"></script>
   <script src="../main.js" defer></script>
 </head>
 <body>
@@ -36,8 +37,44 @@
 
   <main class="wrap lesson">
     <section>
-      <p class="note" data-i18n="soon">This lesson is coming soon.</p>
-      <div class="lessonnav"><a href="../levels/a2.html#conversation" data-i18n="to_level">Back</a></div>
+      <h2 data-i18n="h_phr">Key phrases</h2>
+      <div class="tablewrap">
+        <table class="pron">
+          <thead><tr><th data-i18n="th_de">German</th><th data-i18n="th_mean">Meaning</th></tr></thead>
+          <tbody id="rows"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section>
+      <h2 data-i18n="h_model">Model dialogue</h2>
+      <p data-i18n="model_hint">Listen to the dialogue, then show the text and its translation.</p>
+      <div id="dialogue"></div>
+    </section>
+
+    <section>
+      <h2 data-i18n="h_mc">Choose the reply</h2>
+      <div id="mc"></div>
+    </section>
+
+    <section>
+      <h2 data-i18n="h_ro">Put the words in order</h2>
+      <div id="ro"></div>
+    </section>
+
+    <section id="saysec">
+      <h2 data-i18n="h_say">Say it</h2>
+      <p data-i18n="say_hint">Listen, then press the microphone and say the phrase aloud.</p>
+      <div id="say"></div>
+    </section>
+
+    <section>
+      <div class="score" id="score"></div>
+      <p class="fb" id="saveStatus"></p>
+      <div class="lessonnav">
+        <a href="../levels/a2.html#conversation" data-i18n="to_level">Back</a>
+        <a class="btn dark" href="a2-conversation-5.html" data-i18n="next">Next lesson</a>
+      </div>
     </section>
   </main>
 

@@ -1,0 +1,167 @@
+{
+ "explanation": [
+  [
+   "The Konjunktiv II expresses wishes, polite requests, advice and unreal situations. For most verbs use würde + infinitive: Ich würde gern reisen. Würdest du mir helfen?",
+   "يعبّر Konjunktiv II عن الأمنيات والطلبات المهذبة والنصائح والأحوال غير الواقعية. مع معظم الأفعال نستعمل würde + المصدر: Ich würde gern reisen. Würdest du mir helfen؟"
+  ],
+  [
+   "Some verbs have their own forms: sein → wäre, haben → hätte, können → könnte, müssen → müsste, wollen → wollte, dürfen → dürfte. Ich wäre gern reich. Ich hätte gern mehr Zeit.",
+   "بعض الأفعال لها صيغ خاصة: sein ← wäre، haben ← hätte، können ← könnte، müssen ← müsste، wollen ← wollte، dürfen ← dürfte. Ich wäre gern reich. Ich hätte gern mehr Zeit."
+  ],
+  [
+   "Advice: Du solltest mehr schlafen. An deiner Stelle würde ich zum Arzt gehen. Unreal condition: Wenn ich Zeit hätte, würde ich reisen (but I do not have time). Könnten Sie mir helfen? is more polite than Können Sie mir helfen?",
+   "النصيحة: Du solltest mehr schlafen. An deiner Stelle würde ich zum Arzt gehen. الشرط غير الواقعي: Wenn ich Zeit hätte, würde ich reisen (لكن ليس لدي وقت). وسؤال Könnten Sie mir helfen؟ أكثر تهذيبًا من Können Sie mir helfen؟",
+   "note"
+  ]
+ ],
+ "examples": [
+  [
+   "würde + Infinitiv",
+   "would + infinitive",
+   "كنتُ سأفعل",
+   "Ich würde gern reisen."
+  ],
+  [
+   "wäre",
+   "would be",
+   "سيكون",
+   "Ich wäre gern reich."
+  ],
+  [
+   "hätte",
+   "would have",
+   "سيكون لديه",
+   "Ich hätte gern mehr Zeit."
+  ],
+  [
+   "könnte",
+   "could (polite)",
+   "يمكنه (مهذب)",
+   "Könnten Sie mir helfen?"
+  ],
+  [
+   "solltest",
+   "should (advice)",
+   "ينبغي (نصيحة)",
+   "Du solltest mehr schlafen."
+  ],
+  [
+   "An deiner Stelle …",
+   "If I were you …",
+   "لو كنت مكانك …",
+   "An deiner Stelle würde ich zum Arzt gehen."
+  ],
+  [
+   "Wenn … hätte, würde …",
+   "unreal condition",
+   "شرط غير واقعي",
+   "Wenn ich Zeit hätte, würde ich reisen."
+  ]
+ ],
+ "multipleChoice": [
+  [
+   [
+    "Choose the correct word: Ich ___ gern mehr Zeit.",
+    "اختر الكلمة الصحيحة: Ich ___ gern mehr Zeit."
+   ],
+   [
+    "hätte",
+    "habe",
+    "hatte",
+    "haben"
+   ],
+   0
+  ],
+  [
+   [
+    "Choose the correct word: Ich ___ gern reich.",
+    "اختر الكلمة الصحيحة: Ich ___ gern reich."
+   ],
+   [
+    "bin",
+    "war",
+    "wurde",
+    "wäre"
+   ],
+   3
+  ],
+  [
+   [
+    "Choose the correct word: ___ Sie mir bitte helfen? (more polite)",
+    "اختر الكلمة الصحيحة: ___ Sie mir bitte helfen? (more polite)"
+   ],
+   [
+    "Können",
+    "Konnten",
+    "Könnten",
+    "Kann"
+   ],
+   2
+  ],
+  [
+   [
+    "Choose the correct word: Wenn ich Zeit hätte, ___ ich reisen.",
+    "اختر الكلمة الصحيحة: Wenn ich Zeit hätte, ___ ich reisen."
+   ],
+   [
+    "werde",
+    "würde",
+    "wurde",
+    "wird"
+   ],
+   1
+  ],
+  [
+   [
+    "Choose the correct word: Du ___ mehr schlafen. (advice)",
+    "اختر الكلمة الصحيحة: Du ___ mehr schlafen. (advice)"
+   ],
+   [
+    "solltest",
+    "sollst",
+    "solltet",
+    "sollten"
+   ],
+   0
+  ]
+ ],
+ "reorder": [
+  [
+   [
+    "Ich",
+    "würde",
+    "gern",
+    "reisen"
+   ],
+   "I would like to travel.",
+   "أود أن أسافر."
+  ],
+  [
+   [
+    "Wenn",
+    "ich",
+    "Zeit",
+    "hätte",
+    "würde",
+    "ich",
+    "reisen"
+   ],
+   "If I had time I would travel.",
+   "لو كان لدي وقت لسافرت."
+  ],
+  [
+   [
+    "An",
+    "deiner",
+    "Stelle",
+    "würde",
+    "ich",
+    "zum",
+    "Arzt",
+    "gehen"
+   ],
+   "If I were you I would go to the doctor.",
+   "لو كنت مكانك لذهبت إلى الطبيب."
+  ]
+ ]
+}

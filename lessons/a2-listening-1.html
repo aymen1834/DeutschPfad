@@ -5,9 +5,10 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>At the doctor’s – DeutschPfad</title>
   <link rel="stylesheet" href="../style.css">
-  <script>window.LESSON = {"meta":{"level":"a2","section":"listening","n":1,"total":10,"titleEn":"At the doctor’s","titleAr":"عند الطبيب"}};</script>
+  <script>window.LESSON = {"meta":{"level":"a2","section":"listening","n":1,"total":10,"titleEn":"At the doctor’s","titleAr":"عند الطبيب"},"voices":{"Ärztin":"f","Patient":"m"},"vocab":[["der Arzt / die Ärztin","the doctor","الطبيب / الطبيبة"],["die Praxis","the doctor’s office","العيادة"],["der Termin","the appointment","الموعد"],["Was fehlt Ihnen?","What is wrong with you?","ما الذي تشكو منه؟"],["die Kopfschmerzen","headache","الصداع"],["der Husten","cough","السعال"],["das Fieber","fever","الحمى"],["die Tablette","the tablet","القرص"],["das Rezept","the prescription","الوصفة الطبية"],["sich ausruhen","to rest","يرتاح"],["gesund / krank","healthy / ill","سليم / مريض"]],"dialogue":[["Ärztin","Guten Tag. Was fehlt Ihnen?","Good day. What is wrong with you?","مرحبًا. ما الذي تشكو منه؟"],["Patient","Ich habe seit zwei Tagen Kopfschmerzen und Husten.","I have had a headache and a cough for two days.","لدي صداع وسعال منذ يومين."],["Ärztin","Haben Sie auch Fieber?","Do you also have a fever?","هل لديك حمى أيضًا؟"],["Patient","Ja, gestern hatte ich achtunddreißig Grad.","Yes, yesterday I had thirty-eight degrees.","نعم، أمس كانت حرارتي ثماني وثلاثين درجة."],["Ärztin","Sie müssen sich ausruhen. Ich gebe Ihnen ein Rezept.","You must rest. I will give you a prescription.","يجب أن ترتاح. سأعطيك وصفة طبية."],["Patient","Wie oft muss ich die Tabletten nehmen?","How often must I take the tablets?","كم مرة يجب أن أتناول الأقراص؟"],["Ärztin","Dreimal am Tag, nach dem Essen.","Three times a day, after meals.","ثلاث مرات في اليوم بعد الأكل."]],"dictation":[["Ich habe Kopfschmerzen.","Ich habe Kopfschmerzen"],["Sie müssen sich ausruhen.","Sie müssen sich ausruhen"],["Ich nehme dreimal am Tag eine Tablette.","Ich nehme dreimal am Tag eine Tablette"],["Haben Sie Fieber?","Haben Sie Fieber"]],"multipleChoice":[[["How long has the patient been ill?","منذ متى المريض مريض؟"],["seit einer Woche","seit gestern","seit drei Tagen","seit zwei Tagen"],3],[["What does the doctor give the patient?","ماذا تعطي الطبيبة للمريض؟"],["Tee","Urlaub","ein Rezept","eine Spritze"],2],[["How often must he take the tablets?","كم مرة يجب أن يتناول الأقراص؟"],["einmal am Tag","dreimal am Tag","zweimal am Tag","jede Stunde"],1]]};</script>
   <script src="common.js"></script>
-  <script>window.PAGE_TEXT = {"en":{"soon":"This lesson is coming soon."},"ar":{"soon":"هذا الدرس قادم قريبًا."}}; applyMeta(window.PAGE_TEXT);</script>
+  <script src="listening.js" defer></script>
+  <script type="module" src="progress.js"></script>
   <script src="../main.js" defer></script>
 </head>
 <body>
@@ -36,8 +37,36 @@
 
   <main class="wrap lesson">
     <section>
-      <p class="note" data-i18n="soon">This lesson is coming soon.</p>
-      <div class="lessonnav"><a href="../levels/a2.html#listening" data-i18n="to_level">Back</a></div>
+      <h2 data-i18n="h_vocab">Vocabulary</h2>
+      <div class="tablewrap">
+        <table class="pron">
+          <thead><tr><th data-i18n="th_de">German</th><th data-i18n="th_mean">Meaning</th></tr></thead>
+          <tbody id="rows"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section>
+      <h2 data-i18n="h_listen">Listen to the dialogue</h2>
+      <p data-i18n="listen_hint">Listen first without reading. Then show the text to check what you understood.</p>
+      <div id="dialogue"></div>
+    </section>
+
+    <section>
+      <h2 data-i18n="h_dict">Dictation</h2>
+      <p data-i18n="dict_hint">Listen and type what you hear.</p>
+      <div id="dict"></div>
+    </section>
+
+    <section>
+      <h2 data-i18n="h_mc">Comprehension</h2>
+      <div id="mc"></div>
+      <div class="score" id="score"></div>
+      <p class="fb" id="saveStatus"></p>
+      <div class="lessonnav">
+        <a href="../levels/a2.html#listening" data-i18n="to_level">Back</a>
+        <a class="btn dark" href="a2-listening-2.html" data-i18n="next">Next lesson</a>
+      </div>
     </section>
   </main>
 

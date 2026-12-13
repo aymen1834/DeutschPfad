@@ -1,0 +1,161 @@
+{
+ "explanation": [
+  [
+   "The future is formed with werden + infinitive at the end of the sentence: Ich werde morgen arbeiten. Wir werden nach Berlin fahren.",
+   "يُصاغ المستقبل بـ werden + المصدر في آخر الجملة: Ich werde morgen arbeiten. Wir werden nach Berlin fahren."
+  ],
+  [
+   "werden: ich werde, du wirst, er/sie/es wird, wir werden, ihr werdet, sie/Sie werden.",
+   "تصريف werden: ich werde وdu wirst وer/sie/es wird وwir werden وihr werdet وsie/Sie werden."
+  ],
+  [
+   "In everyday German we often use the present with a time word instead: Morgen fahre ich nach Berlin. Werden + infinitive is also used for predictions and assumptions: Es wird bald regnen. Er wird wohl krank sein.",
+   "في الألمانية اليومية نستعمل المضارع غالبًا مع ظرف زمان بدل ذلك: Morgen fahre ich nach Berlin. وتُستعمل werden + المصدر أيضًا للتوقعات والافتراضات: Es wird bald regnen. Er wird wohl krank sein.",
+   "note"
+  ]
+ ],
+ "examples": [
+  [
+   "ich werde",
+   "I will",
+   "سوف أ…",
+   "Ich werde morgen arbeiten."
+  ],
+  [
+   "du wirst",
+   "you will",
+   "سوف ت…",
+   "Du wirst es schaffen."
+  ],
+  [
+   "er / sie / es wird",
+   "he / she / it will",
+   "سوف ي… / ت…",
+   "Es wird bald regnen."
+  ],
+  [
+   "wir werden",
+   "we will",
+   "سوف ن…",
+   "Wir werden nach Berlin fahren."
+  ],
+  [
+   "ihr werdet",
+   "you will (plural)",
+   "سوف ت…ون",
+   "Ihr werdet viel lernen."
+  ],
+  [
+   "sie werden",
+   "they will",
+   "سوف ي…ون",
+   "Sie werden bald kommen."
+  ],
+  [
+   "Präsens + Zeitangabe",
+   "present + time word",
+   "المضارع مع ظرف زمان",
+   "Morgen fahre ich nach Berlin."
+  ]
+ ],
+ "multipleChoice": [
+  [
+   [
+    "Choose the correct word: Ich ___ morgen arbeiten.",
+    "اختر الكلمة الصحيحة: Ich ___ morgen arbeiten."
+   ],
+   [
+    "wirst",
+    "wird",
+    "werden",
+    "werde"
+   ],
+   3
+  ],
+  [
+   [
+    "Choose the correct word: Du ___ es schaffen.",
+    "اختر الكلمة الصحيحة: Du ___ es schaffen."
+   ],
+   [
+    "werde",
+    "wird",
+    "wirst",
+    "werdet"
+   ],
+   2
+  ],
+  [
+   [
+    "Choose the correct word: Es ___ bald regnen.",
+    "اختر الكلمة الصحيحة: Es ___ bald regnen."
+   ],
+   [
+    "werde",
+    "wird",
+    "werden",
+    "wirst"
+   ],
+   1
+  ],
+  [
+   [
+    "Choose the correct word: Wir ___ nach Berlin fahren.",
+    "اختر الكلمة الصحيحة: Wir ___ nach Berlin fahren."
+   ],
+   [
+    "werden",
+    "wird",
+    "wirst",
+    "werdet"
+   ],
+   0
+  ],
+  [
+   [
+    "Where does the infinitive go in the future?",
+    "أين يوضع المصدر في المستقبل؟"
+   ],
+   [
+    "right after werden",
+    "before the subject",
+    "it is not used",
+    "at the end of the sentence"
+   ],
+   3
+  ]
+ ],
+ "reorder": [
+  [
+   [
+    "Ich",
+    "werde",
+    "morgen",
+    "arbeiten"
+   ],
+   "I will work tomorrow.",
+   "سأعمل غدًا."
+  ],
+  [
+   [
+    "Es",
+    "wird",
+    "bald",
+    "regnen"
+   ],
+   "It will rain soon.",
+   "ستمطر قريبًا."
+  ],
+  [
+   [
+    "Wir",
+    "werden",
+    "nach",
+    "Berlin",
+    "fahren"
+   ],
+   "We will go to Berlin.",
+   "سنسافر إلى برلين."
+  ]
+ ]
+}

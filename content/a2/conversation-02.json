@@ -1,0 +1,170 @@
+{
+ "voices": {
+  "Rezeptionistin": "f",
+  "Gast": "m"
+ },
+ "phrases": [
+  [
+   "Haben Sie ein Zimmer frei?",
+   "Do you have a room available?",
+   "هل لديكم غرفة شاغرة؟"
+  ],
+  [
+   "ein Einzelzimmer / ein Doppelzimmer",
+   "a single / a double room",
+   "غرفة فردية / مزدوجة"
+  ],
+  [
+   "Wie viel kostet das Zimmer pro Nacht?",
+   "How much is the room per night?",
+   "كم سعر الغرفة في الليلة؟"
+  ],
+  [
+   "Ist das Frühstück inbegriffen?",
+   "Is breakfast included?",
+   "هل الفطور مشمول؟"
+  ],
+  [
+   "Ich möchte das Zimmer reservieren.",
+   "I would like to reserve the room.",
+   "أريد حجز الغرفة."
+  ],
+  [
+   "Auf welchen Namen?",
+   "Under what name?",
+   "باسم من؟"
+  ],
+  [
+   "Wann ist der Check-out?",
+   "When is check-out?",
+   "متى موعد المغادرة؟"
+  ]
+ ],
+ "dialogue": [
+  [
+   "Rezeptionistin",
+   "Hotel Sonne, guten Tag.",
+   "Hotel Sonne, good day.",
+   "فندق Sonne، مرحبًا."
+  ],
+  [
+   "Gast",
+   "Guten Tag. Haben Sie vom zehnten bis zum zwölften Mai ein Doppelzimmer frei?",
+   "Good day. Do you have a double room available from the tenth to the twelfth of May?",
+   "مرحبًا. هل لديكم غرفة مزدوجة شاغرة من العاشر إلى الثاني عشر من مايو؟"
+  ],
+  [
+   "Rezeptionistin",
+   "Ja, wir haben noch eines. Es kostet neunzig Euro pro Nacht.",
+   "Yes, we still have one. It costs ninety euros per night.",
+   "نعم، بقيت لدينا واحدة. سعرها تسعون يورو في الليلة."
+  ],
+  [
+   "Gast",
+   "Ist das Frühstück inbegriffen?",
+   "Is breakfast included?",
+   "هل الفطور مشمول؟"
+  ],
+  [
+   "Rezeptionistin",
+   "Ja, von sieben bis zehn Uhr. Auf welchen Namen darf ich reservieren?",
+   "Yes, from seven to ten. Under what name may I reserve?",
+   "نعم، من السابعة إلى العاشرة. باسم من أحجز؟"
+  ],
+  [
+   "Gast",
+   "Auf den Namen Benali. Vielen Dank!",
+   "Under the name Benali. Thank you very much!",
+   "باسم Benali. شكرًا جزيلًا!"
+  ]
+ ],
+ "multipleChoice": [
+  [
+   [
+    "How do you ask whether a room is available?",
+    "كيف تسأل إن كانت غرفة شاغرة؟"
+   ],
+   [
+    "Wo ist das Zimmer?",
+    "Was kostet das Frühstück?",
+    "Wie spät ist es?",
+    "Haben Sie ein Zimmer frei?"
+   ],
+   3
+  ],
+  [
+   [
+    "What does the receptionist ask at the end?",
+    "ماذا تسأل موظفة الاستقبال في النهاية؟"
+   ],
+   [
+    "Wie alt sind Sie?",
+    "Woher kommen Sie?",
+    "Auf welchen Namen?",
+    "Wann kommen Sie an?"
+   ],
+   2
+  ],
+  [
+   [
+    "How do you ask about breakfast?",
+    "كيف تسأل عن الفطور؟"
+   ],
+   [
+    "Ist das Zimmer groß?",
+    "Ist das Frühstück inbegriffen?",
+    "Gibt es einen Aufzug?",
+    "Wann ist der Check-out?"
+   ],
+   1
+  ]
+ ],
+ "reorder": [
+  [
+   [
+    "Haben",
+    "Sie",
+    "ein",
+    "Doppelzimmer",
+    "frei"
+   ],
+   "Do you have a double room available?",
+   "هل لديكم غرفة مزدوجة شاغرة؟"
+  ],
+  [
+   [
+    "Ist",
+    "das",
+    "Frühstück",
+    "inbegriffen"
+   ],
+   "Is breakfast included?",
+   "هل الفطور مشمول؟"
+  ],
+  [
+   [
+    "Ich",
+    "möchte",
+    "das",
+    "Zimmer",
+    "reservieren"
+   ],
+   "I would like to reserve the room.",
+   "أريد حجز الغرفة."
+  ]
+ ],
+ "say": [
+  [
+   "Haben Sie ein Zimmer frei?",
+   "Haben Sie ein Zimmer frei"
+  ],
+  [
+   "Wie viel kostet das Zimmer?",
+   "Wie viel kostet das Zimmer"
+  ],
+  [
+   "Ist das Frühstück inbegriffen?",
+   "Ist das Frühstück inbegriffen"
+  ]
+ ]
+}

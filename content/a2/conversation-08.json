@@ -1,0 +1,176 @@
+{
+ "voices": {
+  "Touristin": "f",
+  "Passant": "m"
+ },
+ "phrases": [
+  [
+   "Entschuldigung, können Sie mir helfen?",
+   "Excuse me, can you help me?",
+   "عفوًا، هل يمكنك مساعدتي؟"
+  ],
+  [
+   "Ich habe mich verlaufen.",
+   "I am lost.",
+   "لقد ضللتُ الطريق."
+  ],
+  [
+   "Wo ist die nächste Apotheke?",
+   "Where is the nearest pharmacy?",
+   "أين أقرب صيدلية؟"
+  ],
+  [
+   "Wie weit ist es bis zum Zentrum?",
+   "How far is it to the centre?",
+   "كم يبعد وسط المدينة؟"
+  ],
+  [
+   "Nehmen Sie die Buslinie …",
+   "Take bus line …",
+   "استقل الحافلة رقم …"
+  ],
+  [
+   "Das ist gleich um die Ecke.",
+   "That is just around the corner.",
+   "هذا على الناصية."
+  ],
+  [
+   "Vielen Dank für Ihre Hilfe!",
+   "Thank you for your help!",
+   "شكرًا على مساعدتك!"
+  ]
+ ],
+ "dialogue": [
+  [
+   "Touristin",
+   "Entschuldigung, können Sie mir helfen? Ich habe mich verlaufen.",
+   "Excuse me, can you help me? I am lost.",
+   "عفوًا، هل يمكنك مساعدتي؟ لقد ضللت الطريق."
+  ],
+  [
+   "Passant",
+   "Natürlich. Wohin möchten Sie?",
+   "Of course. Where would you like to go?",
+   "بالطبع. إلى أين تريدين الذهاب؟"
+  ],
+  [
+   "Touristin",
+   "Ich suche eine Apotheke.",
+   "I am looking for a pharmacy.",
+   "أبحث عن صيدلية."
+  ],
+  [
+   "Passant",
+   "Die nächste Apotheke ist gleich um die Ecke, neben der Bank.",
+   "The nearest pharmacy is just around the corner, next to the bank.",
+   "أقرب صيدلية على الناصية، بجانب البنك."
+  ],
+  [
+   "Touristin",
+   "Und wie komme ich von dort zum Bahnhof?",
+   "And how do I get from there to the station?",
+   "وكيف أصل من هناك إلى المحطة؟"
+  ],
+  [
+   "Passant",
+   "Nehmen Sie die Buslinie fünf. Das sind nur drei Haltestellen.",
+   "Take bus line five. That is only three stops.",
+   "استقلي الحافلة رقم خمسة. ثلاث محطات فقط."
+  ],
+  [
+   "Touristin",
+   "Vielen Dank für Ihre Hilfe!",
+   "Thank you very much for your help!",
+   "شكرًا جزيلًا على مساعدتك!"
+  ]
+ ],
+ "multipleChoice": [
+  [
+   [
+    "How do you say that you are lost?",
+    "كيف تقول إنك ضللت الطريق؟"
+   ],
+   [
+    "Ich habe mich gefreut.",
+    "Ich habe mich verlaufen.",
+    "Ich habe Hunger.",
+    "Ich habe gewartet."
+   ],
+   1
+  ],
+  [
+   [
+    "Where is the pharmacy?",
+    "أين الصيدلية؟"
+   ],
+   [
+    "gleich um die Ecke",
+    "am Bahnhof",
+    "drei Haltestellen weit",
+    "neben dem Park"
+   ],
+   0
+  ],
+  [
+   [
+    "Which bus line goes to the station?",
+    "أي حافلة تذهب إلى المحطة؟"
+   ],
+   [
+    "die Linie drei",
+    "die Linie acht",
+    "die Linie zehn",
+    "die Linie fünf"
+   ],
+   3
+  ]
+ ],
+ "reorder": [
+  [
+   [
+    "Ich",
+    "habe",
+    "mich",
+    "verlaufen"
+   ],
+   "I am lost.",
+   "لقد ضللتُ الطريق."
+  ],
+  [
+   [
+    "Wo",
+    "ist",
+    "die",
+    "nächste",
+    "Apotheke"
+   ],
+   "Where is the nearest pharmacy?",
+   "أين أقرب صيدلية؟"
+  ],
+  [
+   [
+    "Nehmen",
+    "Sie",
+    "die",
+    "Buslinie",
+    "fünf"
+   ],
+   "Take bus line five.",
+   "استقل الحافلة رقم خمسة."
+  ]
+ ],
+ "say": [
+  [
+   "Können Sie mir helfen?",
+   "Können Sie mir helfen"
+  ],
+  [
+   "Wo ist die nächste Apotheke?",
+   "Wo ist die nächste Apotheke"
+  ],
+  [
+   "Vielen Dank für Ihre Hilfe!",
+   "Vielen Dank für Ihre Hilfe"
+  ]
+ ]
+}

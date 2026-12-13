@@ -1,0 +1,161 @@
+{
+ "explanation": [
+  [
+   "Obwohl (although) introduces a subordinate clause, so the verb goes to the end: Ich gehe spazieren, obwohl es regnet.",
+   "تفتتح obwohl (رغم أنّ) جملة فرعية، فيذهب الفعل إلى النهاية: Ich gehe spazieren, obwohl es regnet."
+  ],
+  [
+   "Deshalb / deswegen (therefore) and trotzdem (nevertheless) are adverbs. They stand in position 1 and the verb comes in position 2: Es regnet. Deshalb bleibe ich zu Hause. Es regnet. Trotzdem gehe ich spazieren.",
+   "deshalb / deswegen (لذلك) وtrotzdem (ومع ذلك) ظروف. تقف في الموضع الأول ويأتي الفعل في الموضع الثاني: Es regnet. Deshalb bleibe ich zu Hause. Es regnet. Trotzdem gehe ich spazieren."
+  ],
+  [
+   "Compare: weil is a conjunction (verb at the end): Ich bleibe zu Hause, weil es regnet. Deshalb is an adverb (verb second): Es regnet, deshalb bleibe ich zu Hause.",
+   "قارن: weil أداة ربط (الفعل في النهاية): Ich bleibe zu Hause, weil es regnet. أما deshalb فظرف (الفعل ثانيًا): Es regnet, deshalb bleibe ich zu Hause.",
+   "note"
+  ]
+ ],
+ "examples": [
+  [
+   "obwohl",
+   "although",
+   "رغم أنّ",
+   "Ich gehe spazieren, obwohl es regnet."
+  ],
+  [
+   "deshalb",
+   "therefore",
+   "لذلك",
+   "Es regnet. Deshalb bleibe ich zu Hause."
+  ],
+  [
+   "deswegen",
+   "for that reason",
+   "لهذا السبب",
+   "Ich bin krank, deswegen bleibe ich im Bett."
+  ],
+  [
+   "trotzdem",
+   "nevertheless",
+   "ومع ذلك",
+   "Es regnet. Trotzdem gehe ich spazieren."
+  ],
+  [
+   "weil (Nebensatz)",
+   "because (verb at the end)",
+   "لأن (الفعل في النهاية)",
+   "Ich bleibe zu Hause, weil es regnet."
+  ],
+  [
+   "deshalb (Hauptsatz)",
+   "therefore (verb second)",
+   "لذلك (الفعل ثانيًا)",
+   "Es regnet, deshalb bleibe ich zu Hause."
+  ]
+ ],
+ "multipleChoice": [
+  [
+   [
+    "Choose the correct word: Ich gehe spazieren, ___ es regnet.",
+    "اختر الكلمة الصحيحة: Ich gehe spazieren, ___ es regnet."
+   ],
+   [
+    "obwohl",
+    "deshalb",
+    "trotzdem",
+    "damit"
+   ],
+   0
+  ],
+  [
+   [
+    "Choose the correct word: Es regnet. ___ bleibe ich zu Hause.",
+    "اختر الكلمة الصحيحة: Es regnet. ___ bleibe ich zu Hause."
+   ],
+   [
+    "Obwohl",
+    "Weil",
+    "Dass",
+    "Deshalb"
+   ],
+   3
+  ],
+  [
+   [
+    "Choose the correct word: Es regnet. ___ gehe ich spazieren.",
+    "اختر الكلمة الصحيحة: Es regnet. ___ gehe ich spazieren."
+   ],
+   [
+    "Obwohl",
+    "Weil",
+    "Trotzdem",
+    "Dass"
+   ],
+   2
+  ],
+  [
+   [
+    "Choose the correct sentence.",
+    "اختر الجملة الصحيحة."
+   ],
+   [
+    "Ich bleibe zu Hause, weil regnet es.",
+    "Ich bleibe zu Hause, weil es regnet.",
+    "Ich bleibe zu Hause, weil es regnen.",
+    "Ich bleibe zu Hause, weil es ich regnet."
+   ],
+   1
+  ],
+  [
+   [
+    "Choose the correct sentence.",
+    "اختر الجملة الصحيحة."
+   ],
+   [
+    "Es regnet, deshalb bleibe ich zu Hause.",
+    "Es regnet, deshalb ich bleibe zu Hause.",
+    "Es regnet, deshalb ich zu Hause bleibe.",
+    "Es regnet, deshalb bleibt zu Hause ich."
+   ],
+   0
+  ]
+ ],
+ "reorder": [
+  [
+   [
+    "Ich",
+    "gehe",
+    "spazieren",
+    "obwohl",
+    "es",
+    "regnet"
+   ],
+   "I go for a walk although it is raining.",
+   "أذهب في نزهة رغم أنها تمطر."
+  ],
+  [
+   [
+    "Es",
+    "regnet",
+    "deshalb",
+    "bleibe",
+    "ich",
+    "zu",
+    "Hause"
+   ],
+   "It is raining, so I stay at home.",
+   "تمطر، لذلك أبقى في البيت."
+  ],
+  [
+   [
+    "Es",
+    "regnet",
+    "trotzdem",
+    "gehe",
+    "ich",
+    "spazieren"
+   ],
+   "It is raining; nevertheless I go for a walk.",
+   "تمطر، ومع ذلك أذهب في نزهة."
+  ]
+ ]
+}

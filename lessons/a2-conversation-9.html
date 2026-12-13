@@ -5,9 +5,10 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Talking about the weather – DeutschPfad</title>
   <link rel="stylesheet" href="../style.css">
-  <script>window.LESSON = {"meta":{"level":"a2","section":"conversation","n":9,"total":10,"titleEn":"Talking about the weather","titleAr":"الحديث عن الطقس"}};</script>
+  <script>window.LESSON = {"meta":{"level":"a2","section":"conversation","n":9,"total":10,"titleEn":"Talking about the weather","titleAr":"الحديث عن الطقس"},"voices":{"Frau Braun":"f","Herr Ali":"m"},"phrases":[["Was für ein schönes Wetter!","What lovely weather!","يا له من طقس جميل!"],["Es ist sehr heiß / kalt.","It is very hot / cold.","الجو حار جدًا / بارد جدًا."],["Es regnet in Strömen.","It is pouring.","تمطر بغزارة."],["Wie wird das Wetter morgen?","What will the weather be like tomorrow?","كيف سيكون الطقس غدًا؟"],["Morgen soll es schneien.","It is supposed to snow tomorrow.","يُتوقع أن يتساقط الثلج غدًا."],["Nimm einen Regenschirm mit!","Take an umbrella!","خذ مظلة معك!"],["Hoffentlich scheint die Sonne.","Hopefully the sun will shine.","آمل أن تشرق الشمس."]],"dialogue":[["Frau Braun","Guten Morgen, Herr Ali! Was für ein schönes Wetter heute!","Good morning, Mr Ali! What lovely weather today!","صباح الخير سيد Ali! يا له من طقس جميل اليوم!"],["Herr Ali","Ja, endlich Sonne! Gestern hat es den ganzen Tag geregnet.","Yes, finally sun! Yesterday it rained all day.","نعم، أخيرًا شمس! أمس أمطرت طوال اليوم."],["Frau Braun","Wie wird das Wetter morgen?","What will the weather be like tomorrow?","كيف سيكون الطقس غدًا؟"],["Herr Ali","Morgen soll es wieder regnen. Nehmen Sie lieber einen Regenschirm mit.","Tomorrow it is supposed to rain again. You had better take an umbrella.","يُتوقع أن تمطر غدًا مرة أخرى. الأفضل أن تأخذي مظلة."],["Frau Braun","Danke für den Tipp. Hoffentlich scheint am Wochenende die Sonne.","Thanks for the tip. Hopefully the sun will shine at the weekend.","شكرًا على النصيحة. آمل أن تشرق الشمس في عطلة نهاية الأسبوع."],["Herr Ali","Ja, das hoffe ich auch.","Yes, I hope so too.","نعم، آمل ذلك أيضًا."]],"multipleChoice":[[["What was the weather like yesterday?","كيف كان الطقس أمس؟"],["Es war sonnig.","Es hat geschneit.","Es hat den ganzen Tag geregnet.","Es war windig."],2],[["What will the weather be like tomorrow?","كيف سيكون الطقس غدًا؟"],["Es soll schneien.","Es soll regnen.","Es soll sonnig sein.","Es soll heiß werden."],1],[["What does Mr Ali advise?","بماذا ينصح السيد Ali؟"],["einen Regenschirm mitnehmen","zu Hause bleiben","eine Jacke kaufen","früher losfahren"],0]],"reorder":[[["Was","für","ein","schönes","Wetter"],"What lovely weather!","يا له من طقس جميل!"],[["Wie","wird","das","Wetter","morgen"],"What will the weather be like tomorrow?","كيف سيكون الطقس غدًا؟"],[["Nimm","einen","Regenschirm","mit"],"Take an umbrella.","خذ مظلة معك."]],"say":[["Was für ein schönes Wetter!","Was für ein schönes Wetter"],["Wie wird das Wetter morgen?","Wie wird das Wetter morgen"],["Hoffentlich scheint die Sonne.","Hoffentlich scheint die Sonne"]]};</script>
   <script src="common.js"></script>
-  <script>window.PAGE_TEXT = {"en":{"soon":"This lesson is coming soon."},"ar":{"soon":"هذا الدرس قادم قريبًا."}}; applyMeta(window.PAGE_TEXT);</script>
+  <script src="conversation.js" defer></script>
+  <script type="module" src="progress.js"></script>
   <script src="../main.js" defer></script>
 </head>
 <body>
@@ -36,8 +37,44 @@
 
   <main class="wrap lesson">
     <section>
-      <p class="note" data-i18n="soon">This lesson is coming soon.</p>
-      <div class="lessonnav"><a href="../levels/a2.html#conversation" data-i18n="to_level">Back</a></div>
+      <h2 data-i18n="h_phr">Key phrases</h2>
+      <div class="tablewrap">
+        <table class="pron">
+          <thead><tr><th data-i18n="th_de">German</th><th data-i18n="th_mean">Meaning</th></tr></thead>
+          <tbody id="rows"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section>
+      <h2 data-i18n="h_model">Model dialogue</h2>
+      <p data-i18n="model_hint">Listen to the dialogue, then show the text and its translation.</p>
+      <div id="dialogue"></div>
+    </section>
+
+    <section>
+      <h2 data-i18n="h_mc">Choose the reply</h2>
+      <div id="mc"></div>
+    </section>
+
+    <section>
+      <h2 data-i18n="h_ro">Put the words in order</h2>
+      <div id="ro"></div>
+    </section>
+
+    <section id="saysec">
+      <h2 data-i18n="h_say">Say it</h2>
+      <p data-i18n="say_hint">Listen, then press the microphone and say the phrase aloud.</p>
+      <div id="say"></div>
+    </section>
+
+    <section>
+      <div class="score" id="score"></div>
+      <p class="fb" id="saveStatus"></p>
+      <div class="lessonnav">
+        <a href="../levels/a2.html#conversation" data-i18n="to_level">Back</a>
+        <a class="btn dark" href="a2-conversation-10.html" data-i18n="next">Next lesson</a>
+      </div>
     </section>
   </main>
 

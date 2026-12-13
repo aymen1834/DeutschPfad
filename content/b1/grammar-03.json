@@ -1,0 +1,171 @@
+{
+ "explanation": [
+  [
+   "A relative clause gives more information about a noun. It starts with a relative pronoun and the verb goes to the end: Das ist der Mann, der neben mir wohnt.",
+   "الجملة الموصولة تعطي معلومات إضافية عن اسم. تبدأ بضمير موصول ويذهب الفعل إلى النهاية: Das ist der Mann, der neben mir wohnt."
+  ],
+  [
+   "The pronoun takes the gender and number of the noun it refers to, and the case it has inside the relative clause. Nominative: der, die, das, die. Accusative: den, die, das, die. Dative: dem, der, dem, denen.",
+   "يأخذ الضمير جنس الاسم الذي يعود عليه وعدده، وحالته داخل الجملة الموصولة. Nominativ: der وdie وdas وdie. Akkusativ: den وdie وdas وdie. Dativ: dem وder وdem وdenen."
+  ],
+  [
+   "Always put a comma before the relative pronoun. Compare: Der Mann, der neben mir wohnt, ist nett (subject: der). Der Mann, den ich gestern gesehen habe, ist mein Lehrer (object: den).",
+   "ضع فاصلة دائمًا قبل الضمير الموصول. قارن: Der Mann, der neben mir wohnt, ist nett (فاعل: der). Der Mann, den ich gestern gesehen habe, ist mein Lehrer (مفعول: den).",
+   "note"
+  ]
+ ],
+ "examples": [
+  [
+   "der (Nominativ)",
+   "masculine, subject",
+   "مذكر، فاعل",
+   "Das ist der Mann, der neben mir wohnt."
+  ],
+  [
+   "den (Akkusativ)",
+   "masculine, object",
+   "مذكر، مفعول",
+   "Der Mann, den ich gesehen habe, ist mein Lehrer."
+  ],
+  [
+   "die",
+   "feminine / plural",
+   "مؤنث / جمع",
+   "Die Frau, die dort steht, ist meine Mutter."
+  ],
+  [
+   "das",
+   "neuter",
+   "محايد",
+   "Das Buch, das ich lese, ist spannend."
+  ],
+  [
+   "dem (Dativ)",
+   "masculine / neuter, dative",
+   "مذكر / محايد، جر",
+   "Der Freund, dem ich helfe, wohnt hier."
+  ],
+  [
+   "der (Dativ)",
+   "feminine, dative",
+   "مؤنث، جر",
+   "Die Frau, der ich danke, ist meine Nachbarin."
+  ],
+  [
+   "denen (Dativ Plural)",
+   "plural, dative",
+   "جمع، جر",
+   "Die Kinder, denen ich helfe, sind klein."
+  ]
+ ],
+ "multipleChoice": [
+  [
+   [
+    "Choose the correct word: Das ist der Mann, ___ neben mir wohnt.",
+    "اختر الكلمة الصحيحة: Das ist der Mann, ___ neben mir wohnt."
+   ],
+   [
+    "den",
+    "dem",
+    "der",
+    "die"
+   ],
+   2
+  ],
+  [
+   [
+    "Choose the correct word: Der Mann, ___ ich gestern gesehen habe, ist mein Lehrer.",
+    "اختر الكلمة الصحيحة: Der Mann, ___ ich gestern gesehen habe, ist mein Lehrer."
+   ],
+   [
+    "der",
+    "den",
+    "dem",
+    "das"
+   ],
+   1
+  ],
+  [
+   [
+    "Choose the correct word: Das Buch, ___ ich lese, ist spannend.",
+    "اختر الكلمة الصحيحة: Das Buch, ___ ich lese, ist spannend."
+   ],
+   [
+    "das",
+    "der",
+    "dem",
+    "den"
+   ],
+   0
+  ],
+  [
+   [
+    "Choose the correct word: Die Frau, ___ ich danke, ist meine Nachbarin.",
+    "اختر الكلمة الصحيحة: Die Frau, ___ ich danke, ist meine Nachbarin."
+   ],
+   [
+    "die",
+    "den",
+    "dem",
+    "der"
+   ],
+   3
+  ],
+  [
+   [
+    "Choose the correct word: Die Kinder, ___ ich helfe, sind klein.",
+    "اختر الكلمة الصحيحة: Die Kinder, ___ ich helfe, sind klein."
+   ],
+   [
+    "die",
+    "den",
+    "denen",
+    "der"
+   ],
+   2
+  ]
+ ],
+ "reorder": [
+  [
+   [
+    "Das",
+    "ist",
+    "der",
+    "Mann",
+    "der",
+    "neben",
+    "mir",
+    "wohnt"
+   ],
+   "That is the man who lives next to me.",
+   "هذا هو الرجل الذي يسكن بجانبي."
+  ],
+  [
+   [
+    "Das",
+    "Buch",
+    "das",
+    "ich",
+    "lese",
+    "ist",
+    "spannend"
+   ],
+   "The book that I am reading is exciting.",
+   "الكتاب الذي أقرؤه مشوّق."
+  ],
+  [
+   [
+    "Die",
+    "Frau",
+    "die",
+    "dort",
+    "steht",
+    "ist",
+    "meine",
+    "Mutter"
+   ],
+   "The woman who is standing there is my mother.",
+   "المرأة التي تقف هناك هي أمي."
+  ]
+ ]
+}

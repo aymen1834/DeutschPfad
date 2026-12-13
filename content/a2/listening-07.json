@@ -1,0 +1,160 @@
+{
+ "voices": {
+  "Kellnerin": "f",
+  "Gast": "m"
+ },
+ "vocab": [
+  [
+   "die Speisekarte",
+   "the menu",
+   "قائمة الطعام"
+  ],
+  [
+   "das Hauptgericht",
+   "the main course",
+   "الطبق الرئيسي"
+  ],
+  [
+   "die Vorspeise",
+   "the starter",
+   "المقبلات"
+  ],
+  [
+   "das Dessert",
+   "the dessert",
+   "الحلوى"
+  ],
+  [
+   "das Schnitzel",
+   "the schnitzel",
+   "الشنيتزل"
+  ],
+  [
+   "der Salat",
+   "the salad",
+   "السلطة"
+  ],
+  [
+   "vegetarisch",
+   "vegetarian",
+   "نباتي"
+  ],
+  [
+   "bestellen",
+   "to order",
+   "يطلب"
+  ],
+  [
+   "die Rechnung",
+   "the bill",
+   "الحساب"
+  ],
+  [
+   "das Trinkgeld",
+   "the tip",
+   "البقشيش"
+  ],
+  [
+   "empfehlen",
+   "to recommend",
+   "يوصي / ينصح"
+  ]
+ ],
+ "dialogue": [
+  [
+   "Kellnerin",
+   "Guten Abend! Hier ist die Speisekarte. Was darf es sein?",
+   "Good evening! Here is the menu. What can I get you?",
+   "مساء الخير! هذه قائمة الطعام. ماذا تريد؟"
+  ],
+  [
+   "Gast",
+   "Was können Sie empfehlen?",
+   "What can you recommend?",
+   "ماذا تنصحون؟"
+  ],
+  [
+   "Kellnerin",
+   "Das Schnitzel mit Salat ist sehr gut.",
+   "The schnitzel with salad is very good.",
+   "الشنيتزل مع السلطة لذيذ جدًا."
+  ],
+  [
+   "Gast",
+   "Ich bin Vegetarier. Haben Sie etwas ohne Fleisch?",
+   "I am a vegetarian. Do you have something without meat?",
+   "أنا نباتي. هل لديكم شيء بلا لحم؟"
+  ],
+  [
+   "Kellnerin",
+   "Ja, die Gemüsepfanne mit Reis.",
+   "Yes, the vegetable pan with rice.",
+   "نعم، طبق الخضار المقلية مع الأرز."
+  ],
+  [
+   "Gast",
+   "Die nehme ich. Und zum Nachtisch ein Eis, bitte.",
+   "I will take that. And an ice cream for dessert, please.",
+   "سآخذه. وللحلوى آيس كريم من فضلك."
+  ]
+ ],
+ "dictation": [
+  [
+   "Was können Sie empfehlen?",
+   "Was können Sie empfehlen"
+  ],
+  [
+   "Ich bin Vegetarier.",
+   "Ich bin Vegetarier"
+  ],
+  [
+   "Ich nehme die Gemüsepfanne.",
+   "Ich nehme die Gemüsepfanne"
+  ],
+  [
+   "Die Rechnung, bitte.",
+   "Die Rechnung bitte"
+  ]
+ ],
+ "multipleChoice": [
+  [
+   [
+    "What does the waitress recommend?",
+    "ماذا توصي النادلة؟"
+   ],
+   [
+    "die Gemüsepfanne",
+    "das Schnitzel",
+    "das Eis",
+    "die Suppe"
+   ],
+   1
+  ],
+  [
+   [
+    "Why does the guest not take it?",
+    "لماذا لا يأخذه الضيف؟"
+   ],
+   [
+    "Er isst kein Fleisch.",
+    "Es ist zu teuer.",
+    "Er hat keinen Hunger.",
+    "Es ist kalt."
+   ],
+   0
+  ],
+  [
+   [
+    "What does he order for dessert?",
+    "ماذا يطلب للحلوى؟"
+   ],
+   [
+    "einen Kuchen",
+    "einen Salat",
+    "nichts",
+    "ein Eis"
+   ],
+   3
+  ]
+ ]
+}

@@ -1,0 +1,161 @@
+{
+ "explanation": [
+  [
+   "The Präteritum is the simple past. It is used mostly in writing (stories, news) and, in speech, with sein, haben and the modal verbs: ich war, ich hatte, ich konnte. For other verbs people usually speak in the Perfekt.",
+   "الـ Präteritum هو الماضي البسيط. يُستعمل غالبًا في الكتابة (القصص والأخبار)، وفي الكلام مع sein وhaben والأفعال المساعدة: ich war وich hatte وich konnte. أما بقية الأفعال فيُستعمل معها Perfekt غالبًا عند الكلام."
+  ],
+  [
+   "Regular verbs: stem + -te: machen → machte, lernen → lernte, arbeiten → arbeitete. Irregular verbs change the stem: gehen → ging, kommen → kam, sehen → sah, schreiben → schrieb. For ich and er/sie/es the irregular verbs have no ending: ich ging, er ging, du gingst, wir gingen.",
+   "الأفعال المنتظمة: الجذر + ‑te: machen ← machte، lernen ← lernte، arbeiten ← arbeitete. والأفعال الشاذة يتغير جذرها: gehen ← ging، kommen ← kam، sehen ← sah، schreiben ← schrieb. ومع ich وer/sie/es لا تأخذ الأفعال الشاذة نهاية: ich ging، er ging، du gingst، wir gingen."
+  ],
+  [
+   "Learn the three forms of irregular verbs: gehen – ging – gegangen, essen – aß – gegessen. The modal verbs lose their umlaut: können → konnte, müssen → musste, wollen → wollte, dürfen → durfte.",
+   "تعلّم الصيغ الثلاث للأفعال الشاذة: gehen – ging – gegangen، essen – aß – gegessen. والأفعال المساعدة تفقد علامة Umlaut: können ← konnte، müssen ← musste، wollen ← wollte، dürfen ← durfte.",
+   "note"
+  ]
+ ],
+ "examples": [
+  [
+   "sein → war",
+   "to be",
+   "يكون",
+   "Gestern war ich müde."
+  ],
+  [
+   "haben → hatte",
+   "to have",
+   "يملك",
+   "Wir hatten keine Zeit."
+  ],
+  [
+   "machen → machte",
+   "to do",
+   "يفعل",
+   "Er machte seine Hausaufgaben."
+  ],
+  [
+   "gehen → ging",
+   "to go",
+   "يذهب",
+   "Sie ging nach Hause."
+  ],
+  [
+   "kommen → kam",
+   "to come",
+   "يأتي",
+   "Der Zug kam spät."
+  ],
+  [
+   "können → konnte",
+   "can",
+   "يستطيع",
+   "Ich konnte nicht schlafen."
+  ],
+  [
+   "müssen → musste",
+   "must",
+   "يجب عليه",
+   "Er musste früh aufstehen."
+  ]
+ ],
+ "multipleChoice": [
+  [
+   [
+    "Choose the correct word: Gestern ___ ich müde.",
+    "اختر الكلمة الصحيحة: Gestern ___ ich müde."
+   ],
+   [
+    "war",
+    "bin",
+    "wäre",
+    "waren"
+   ],
+   0
+  ],
+  [
+   [
+    "Choose the correct word: Wir ___ keine Zeit.",
+    "اختر الكلمة الصحيحة: Wir ___ keine Zeit."
+   ],
+   [
+    "hatte",
+    "haben",
+    "hattet",
+    "hatten"
+   ],
+   3
+  ],
+  [
+   [
+    "Choose the correct word: Sie ___ nach Hause. (gehen)",
+    "اختر الكلمة الصحيحة: Sie ___ nach Hause. (gehen)"
+   ],
+   [
+    "gehte",
+    "gang",
+    "ging",
+    "gingte"
+   ],
+   2
+  ],
+  [
+   [
+    "Choose the correct word: Er ___ früh aufstehen. (müssen)",
+    "اختر الكلمة الصحيحة: Er ___ früh aufstehen. (müssen)"
+   ],
+   [
+    "müsste",
+    "musste",
+    "mussten",
+    "musst"
+   ],
+   1
+  ],
+  [
+   [
+    "Choose the correct word: Der Zug ___ spät. (kommen)",
+    "اختر الكلمة الصحيحة: Der Zug ___ spät. (kommen)"
+   ],
+   [
+    "kam",
+    "kommte",
+    "kamm",
+    "kamen"
+   ],
+   0
+  ]
+ ],
+ "reorder": [
+  [
+   [
+    "Gestern",
+    "war",
+    "ich",
+    "sehr",
+    "müde"
+   ],
+   "Yesterday I was very tired.",
+   "أمس كنت متعبًا جدًا."
+  ],
+  [
+   [
+    "Wir",
+    "hatten",
+    "keine",
+    "Zeit"
+   ],
+   "We had no time.",
+   "لم يكن لدينا وقت."
+  ],
+  [
+   [
+    "Er",
+    "musste",
+    "früh",
+    "aufstehen"
+   ],
+   "He had to get up early.",
+   "كان عليه أن يستيقظ مبكرًا."
+  ]
+ ]
+}

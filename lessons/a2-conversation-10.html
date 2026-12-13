@@ -5,9 +5,10 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Planning a weekend – DeutschPfad</title>
   <link rel="stylesheet" href="../style.css">
-  <script>window.LESSON = {"meta":{"level":"a2","section":"conversation","n":10,"total":10,"titleEn":"Planning a weekend","titleAr":"التخطيط لعطلة نهاية الأسبوع"}};</script>
+  <script>window.LESSON = {"meta":{"level":"a2","section":"conversation","n":10,"total":10,"titleEn":"Planning a weekend","titleAr":"التخطيط لعطلة نهاية الأسبوع"},"voices":{"Jana":"f","Omar":"m"},"phrases":[["Was machen wir am Wochenende?","What shall we do at the weekend?","ماذا سنفعل في عطلة نهاية الأسبوع؟"],["Wie wäre es mit …?","How about …?","ما رأيك في …؟"],["Wir könnten … machen.","We could do …","يمكننا أن نفعل …"],["Ich schlage vor, dass …","I suggest that …","أقترح أن …"],["Einverstanden!","Agreed!","موافق!"],["Das klingt gut.","That sounds good.","يبدو ذلك جيدًا."],["Wir treffen uns um … Uhr.","We meet at … o’clock.","نلتقي في الساعة …"]],"dialogue":[["Jana","Was machen wir am Wochenende, Omar?","What shall we do at the weekend, Omar?","ماذا سنفعل في عطلة نهاية الأسبوع يا Omar؟"],["Omar","Wie wäre es mit einem Ausflug ans Meer?","How about a trip to the sea?","ما رأيك في رحلة إلى البحر؟"],["Jana","Das klingt gut. Wir könnten am Samstag früh losfahren.","That sounds good. We could set off early on Saturday.","يبدو ذلك جيدًا. يمكننا الانطلاق مبكرًا يوم السبت."],["Omar","Einverstanden. Ich schlage vor, dass wir ein Picknick mitnehmen.","Agreed. I suggest that we take a picnic.","موافق. أقترح أن نأخذ معنا طعامًا لنزهة."],["Jana","Super Idee! Ich kaufe Obst und Brot.","Great idea! I will buy fruit and bread.","فكرة رائعة! سأشتري فاكهة وخبزًا."],["Omar","Dann treffen wir uns um acht Uhr am Bahnhof.","Then we meet at eight o’clock at the station.","إذن نلتقي في الثامنة في المحطة."]],"multipleChoice":[[["How do you suggest an activity?","كيف تقترح نشاطًا؟"],["Was kostet ein Ausflug?","Wo ist der Ausflug?","Ich habe keinen Ausflug.","Wie wäre es mit einem Ausflug?"],3],[["How do you say that you agree?","كيف تقول إنك موافق؟"],["Auf keinen Fall!","Ich weiß nicht.","Einverstanden!","Leider nicht."],2],[["When and where do they meet?","متى وأين يلتقيان؟"],["um sieben Uhr am Strand","um acht Uhr am Bahnhof","um zehn Uhr zu Hause","um neun Uhr am Meer"],1]],"reorder":[[["Wie","wäre","es","mit","einem","Ausflug"],"How about a trip?","ما رأيك في رحلة؟"],[["Wir","könnten","am","Samstag","losfahren"],"We could set off on Saturday.","يمكننا الانطلاق يوم السبت."],[["Wir","treffen","uns","um","acht","Uhr"],"We meet at eight o’clock.","نلتقي في الثامنة."]],"say":[["Wie wäre es mit einem Ausflug?","Wie wäre es mit einem Ausflug"],["Das klingt gut.","Das klingt gut"],["Einverstanden!","Einverstanden"]]};</script>
   <script src="common.js"></script>
-  <script>window.PAGE_TEXT = {"en":{"soon":"This lesson is coming soon."},"ar":{"soon":"هذا الدرس قادم قريبًا."}}; applyMeta(window.PAGE_TEXT);</script>
+  <script src="conversation.js" defer></script>
+  <script type="module" src="progress.js"></script>
   <script src="../main.js" defer></script>
 </head>
 <body>
@@ -36,8 +37,43 @@
 
   <main class="wrap lesson">
     <section>
-      <p class="note" data-i18n="soon">This lesson is coming soon.</p>
-      <div class="lessonnav"><a href="../levels/a2.html#conversation" data-i18n="to_level">Back</a></div>
+      <h2 data-i18n="h_phr">Key phrases</h2>
+      <div class="tablewrap">
+        <table class="pron">
+          <thead><tr><th data-i18n="th_de">German</th><th data-i18n="th_mean">Meaning</th></tr></thead>
+          <tbody id="rows"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section>
+      <h2 data-i18n="h_model">Model dialogue</h2>
+      <p data-i18n="model_hint">Listen to the dialogue, then show the text and its translation.</p>
+      <div id="dialogue"></div>
+    </section>
+
+    <section>
+      <h2 data-i18n="h_mc">Choose the reply</h2>
+      <div id="mc"></div>
+    </section>
+
+    <section>
+      <h2 data-i18n="h_ro">Put the words in order</h2>
+      <div id="ro"></div>
+    </section>
+
+    <section id="saysec">
+      <h2 data-i18n="h_say">Say it</h2>
+      <p data-i18n="say_hint">Listen, then press the microphone and say the phrase aloud.</p>
+      <div id="say"></div>
+    </section>
+
+    <section>
+      <div class="score" id="score"></div>
+      <p class="fb" id="saveStatus"></p>
+      <div class="lessonnav">
+        <a href="../levels/a2.html#conversation" data-i18n="to_level">Back</a>
+      </div>
     </section>
   </main>
 

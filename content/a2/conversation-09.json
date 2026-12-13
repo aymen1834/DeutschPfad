@@ -1,0 +1,170 @@
+{
+ "voices": {
+  "Frau Braun": "f",
+  "Herr Ali": "m"
+ },
+ "phrases": [
+  [
+   "Was für ein schönes Wetter!",
+   "What lovely weather!",
+   "يا له من طقس جميل!"
+  ],
+  [
+   "Es ist sehr heiß / kalt.",
+   "It is very hot / cold.",
+   "الجو حار جدًا / بارد جدًا."
+  ],
+  [
+   "Es regnet in Strömen.",
+   "It is pouring.",
+   "تمطر بغزارة."
+  ],
+  [
+   "Wie wird das Wetter morgen?",
+   "What will the weather be like tomorrow?",
+   "كيف سيكون الطقس غدًا؟"
+  ],
+  [
+   "Morgen soll es schneien.",
+   "It is supposed to snow tomorrow.",
+   "يُتوقع أن يتساقط الثلج غدًا."
+  ],
+  [
+   "Nimm einen Regenschirm mit!",
+   "Take an umbrella!",
+   "خذ مظلة معك!"
+  ],
+  [
+   "Hoffentlich scheint die Sonne.",
+   "Hopefully the sun will shine.",
+   "آمل أن تشرق الشمس."
+  ]
+ ],
+ "dialogue": [
+  [
+   "Frau Braun",
+   "Guten Morgen, Herr Ali! Was für ein schönes Wetter heute!",
+   "Good morning, Mr Ali! What lovely weather today!",
+   "صباح الخير سيد Ali! يا له من طقس جميل اليوم!"
+  ],
+  [
+   "Herr Ali",
+   "Ja, endlich Sonne! Gestern hat es den ganzen Tag geregnet.",
+   "Yes, finally sun! Yesterday it rained all day.",
+   "نعم، أخيرًا شمس! أمس أمطرت طوال اليوم."
+  ],
+  [
+   "Frau Braun",
+   "Wie wird das Wetter morgen?",
+   "What will the weather be like tomorrow?",
+   "كيف سيكون الطقس غدًا؟"
+  ],
+  [
+   "Herr Ali",
+   "Morgen soll es wieder regnen. Nehmen Sie lieber einen Regenschirm mit.",
+   "Tomorrow it is supposed to rain again. You had better take an umbrella.",
+   "يُتوقع أن تمطر غدًا مرة أخرى. الأفضل أن تأخذي مظلة."
+  ],
+  [
+   "Frau Braun",
+   "Danke für den Tipp. Hoffentlich scheint am Wochenende die Sonne.",
+   "Thanks for the tip. Hopefully the sun will shine at the weekend.",
+   "شكرًا على النصيحة. آمل أن تشرق الشمس في عطلة نهاية الأسبوع."
+  ],
+  [
+   "Herr Ali",
+   "Ja, das hoffe ich auch.",
+   "Yes, I hope so too.",
+   "نعم، آمل ذلك أيضًا."
+  ]
+ ],
+ "multipleChoice": [
+  [
+   [
+    "What was the weather like yesterday?",
+    "كيف كان الطقس أمس؟"
+   ],
+   [
+    "Es war sonnig.",
+    "Es hat geschneit.",
+    "Es hat den ganzen Tag geregnet.",
+    "Es war windig."
+   ],
+   2
+  ],
+  [
+   [
+    "What will the weather be like tomorrow?",
+    "كيف سيكون الطقس غدًا؟"
+   ],
+   [
+    "Es soll schneien.",
+    "Es soll regnen.",
+    "Es soll sonnig sein.",
+    "Es soll heiß werden."
+   ],
+   1
+  ],
+  [
+   [
+    "What does Mr Ali advise?",
+    "بماذا ينصح السيد Ali؟"
+   ],
+   [
+    "einen Regenschirm mitnehmen",
+    "zu Hause bleiben",
+    "eine Jacke kaufen",
+    "früher losfahren"
+   ],
+   0
+  ]
+ ],
+ "reorder": [
+  [
+   [
+    "Was",
+    "für",
+    "ein",
+    "schönes",
+    "Wetter"
+   ],
+   "What lovely weather!",
+   "يا له من طقس جميل!"
+  ],
+  [
+   [
+    "Wie",
+    "wird",
+    "das",
+    "Wetter",
+    "morgen"
+   ],
+   "What will the weather be like tomorrow?",
+   "كيف سيكون الطقس غدًا؟"
+  ],
+  [
+   [
+    "Nimm",
+    "einen",
+    "Regenschirm",
+    "mit"
+   ],
+   "Take an umbrella.",
+   "خذ مظلة معك."
+  ]
+ ],
+ "say": [
+  [
+   "Was für ein schönes Wetter!",
+   "Was für ein schönes Wetter"
+  ],
+  [
+   "Wie wird das Wetter morgen?",
+   "Wie wird das Wetter morgen"
+  ],
+  [
+   "Hoffentlich scheint die Sonne.",
+   "Hoffentlich scheint die Sonne"
+  ]
+ ]
+}

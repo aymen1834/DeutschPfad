@@ -5,9 +5,10 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Making a phone call – DeutschPfad</title>
   <link rel="stylesheet" href="../style.css">
-  <script>window.LESSON = {"meta":{"level":"a2","section":"conversation","n":1,"total":10,"titleEn":"Making a phone call","titleAr":"إجراء مكالمة هاتفية"}};</script>
+  <script>window.LESSON = {"meta":{"level":"a2","section":"conversation","n":1,"total":10,"titleEn":"Making a phone call","titleAr":"إجراء مكالمة هاتفية"},"voices":{"Frau Schmidt":"f","Herr Nour":"m"},"phrases":[["Ich rufe wegen … an.","I am calling about …","أتصل بخصوص …"],["Könnten Sie mich bitte verbinden?","Could you put me through, please?","هل يمكنك تحويلي من فضلك؟"],["Bleiben Sie bitte am Apparat.","Please hold the line.","ابقَ على الخط من فضلك."],["Leider ist besetzt.","Unfortunately the line is busy.","للأسف الخط مشغول."],["Können Sie später noch einmal anrufen?","Can you call again later?","هل يمكنك الاتصال لاحقًا؟"],["Ich habe mich verwählt.","I dialled the wrong number.","أخطأت في الرقم."],["Wie ist Ihre Telefonnummer?","What is your phone number?","ما رقم هاتفك؟"]],"dialogue":[["Frau Schmidt","Firma Berger, Schmidt am Apparat.","Berger company, Schmidt speaking.","شركة Berger، Schmidt على الخط."],["Herr Nour","Guten Tag. Ich rufe wegen der Wohnung an.","Good day. I am calling about the flat.","مرحبًا. أتصل بخصوص الشقة."],["Frau Schmidt","Da müssen Sie mit Frau Lang sprechen. Bleiben Sie bitte am Apparat.","You need to speak to Ms Lang. Please hold the line.","يجب أن تتحدث إلى السيدة Lang. ابقَ على الخط من فضلك."],["Frau Schmidt","Leider ist besetzt. Können Sie später noch einmal anrufen?","Unfortunately it is busy. Can you call again later?","للأسف الخط مشغول. هل يمكنك الاتصال لاحقًا؟"],["Herr Nour","Ja, ich rufe in einer halben Stunde noch einmal an.","Yes, I will call again in half an hour.","نعم، سأتصل مرة أخرى بعد نصف ساعة."],["Frau Schmidt","Gut. Auf Wiederhören!","Good. Goodbye!","حسنًا. إلى اللقاء!"]],"multipleChoice":[[["How do you say what you are calling about?","كيف تقول عمّ تتصل؟"],["Ich wohne in der Wohnung.","Wo ist die Wohnung?","Ich rufe wegen der Wohnung an.","Ich habe die Wohnung gekauft."],2],[["Which sentence means “Please hold the line”?","أي جملة تعني «ابقَ على الخط»؟"],["Rufen Sie später an.","Bleiben Sie bitte am Apparat.","Ich habe mich verwählt.","Auf Wiederhören!"],1],[["How do you say that you dialled the wrong number?","كيف تقول إنك أخطأت في الرقم؟"],["Ich habe mich verwählt.","Ich habe Zeit.","Es ist besetzt.","Ich rufe an."],0]],"reorder":[[["Ich","rufe","wegen","der","Wohnung","an"],"I am calling about the flat.","أتصل بخصوص الشقة."],[["Bleiben","Sie","bitte","am","Apparat"],"Please hold the line.","ابقَ على الخط من فضلك."],[["Können","Sie","später","noch","einmal","anrufen"],"Can you call again later?","هل يمكنك الاتصال لاحقًا؟"]],"say":[["Ich rufe wegen der Wohnung an.","Ich rufe wegen der Wohnung an"],["Bleiben Sie bitte am Apparat.","Bleiben Sie bitte am Apparat"],["Ich habe mich verwählt.","Ich habe mich verwählt"]]};</script>
   <script src="common.js"></script>
-  <script>window.PAGE_TEXT = {"en":{"soon":"This lesson is coming soon."},"ar":{"soon":"هذا الدرس قادم قريبًا."}}; applyMeta(window.PAGE_TEXT);</script>
+  <script src="conversation.js" defer></script>
+  <script type="module" src="progress.js"></script>
   <script src="../main.js" defer></script>
 </head>
 <body>
@@ -36,8 +37,44 @@
 
   <main class="wrap lesson">
     <section>
-      <p class="note" data-i18n="soon">This lesson is coming soon.</p>
-      <div class="lessonnav"><a href="../levels/a2.html#conversation" data-i18n="to_level">Back</a></div>
+      <h2 data-i18n="h_phr">Key phrases</h2>
+      <div class="tablewrap">
+        <table class="pron">
+          <thead><tr><th data-i18n="th_de">German</th><th data-i18n="th_mean">Meaning</th></tr></thead>
+          <tbody id="rows"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section>
+      <h2 data-i18n="h_model">Model dialogue</h2>
+      <p data-i18n="model_hint">Listen to the dialogue, then show the text and its translation.</p>
+      <div id="dialogue"></div>
+    </section>
+
+    <section>
+      <h2 data-i18n="h_mc">Choose the reply</h2>
+      <div id="mc"></div>
+    </section>
+
+    <section>
+      <h2 data-i18n="h_ro">Put the words in order</h2>
+      <div id="ro"></div>
+    </section>
+
+    <section id="saysec">
+      <h2 data-i18n="h_say">Say it</h2>
+      <p data-i18n="say_hint">Listen, then press the microphone and say the phrase aloud.</p>
+      <div id="say"></div>
+    </section>
+
+    <section>
+      <div class="score" id="score"></div>
+      <p class="fb" id="saveStatus"></p>
+      <div class="lessonnav">
+        <a href="../levels/a2.html#conversation" data-i18n="to_level">Back</a>
+        <a class="btn dark" href="a2-conversation-2.html" data-i18n="next">Next lesson</a>
+      </div>
     </section>
   </main>
 

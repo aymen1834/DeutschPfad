@@ -1,0 +1,172 @@
+{
+ "voices": {
+  "Hanna": "f",
+  "Ben": "m"
+ },
+ "phrases": [
+  [
+   "Zuerst …, dann …",
+   "First …, then …",
+   "أولًا …، ثم …"
+  ],
+  [
+   "Danach …",
+   "After that …",
+   "بعد ذلك …"
+  ],
+  [
+   "Am Nachmittag …",
+   "In the afternoon …",
+   "بعد الظهر …"
+  ],
+  [
+   "Am Abend …",
+   "In the evening …",
+   "في المساء …"
+  ],
+  [
+   "Ich bin um … aufgestanden.",
+   "I got up at …",
+   "استيقظتُ في الساعة …"
+  ],
+  [
+   "Ich habe viel gearbeitet.",
+   "I worked a lot.",
+   "عملتُ كثيرًا."
+  ],
+  [
+   "Und wie war dein Tag?",
+   "And how was your day?",
+   "وكيف كان يومك؟"
+  ]
+ ],
+ "dialogue": [
+  [
+   "Hanna",
+   "Wie war dein Tag, Ben?",
+   "How was your day, Ben?",
+   "كيف كان يومك يا Ben؟"
+  ],
+  [
+   "Ben",
+   "Ziemlich lang. Ich bin um sechs aufgestanden und habe gefrühstückt.",
+   "Quite long. I got up at six and had breakfast.",
+   "طويلًا نوعًا ما. استيقظت في السادسة وتناولت الفطور."
+  ],
+  [
+   "Hanna",
+   "Und danach?",
+   "And after that?",
+   "وبعد ذلك؟"
+  ],
+  [
+   "Ben",
+   "Danach bin ich zur Arbeit gefahren. Am Nachmittag hatte ich ein Meeting.",
+   "After that I went to work. In the afternoon I had a meeting.",
+   "بعدها ذهبت إلى العمل. وبعد الظهر كان لدي اجتماع."
+  ],
+  [
+   "Hanna",
+   "Und am Abend?",
+   "And in the evening?",
+   "وفي المساء؟"
+  ],
+  [
+   "Ben",
+   "Am Abend habe ich gekocht und ein bisschen ferngesehen.",
+   "In the evening I cooked and watched a bit of TV.",
+   "في المساء طبخت وشاهدت التلفاز قليلًا."
+  ]
+ ],
+ "multipleChoice": [
+  [
+   [
+    "How do you ask about someone’s day?",
+    "كيف تسأل عن يوم شخص ما؟"
+   ],
+   [
+    "Wie spät ist es?",
+    "Wie war dein Tag?",
+    "Wo wohnst du?",
+    "Was kostet das?"
+   ],
+   1
+  ],
+  [
+   [
+    "What did Ben do in the afternoon?",
+    "ماذا فعل Ben بعد الظهر؟"
+   ],
+   [
+    "Er hatte ein Meeting.",
+    "Er hat gekocht.",
+    "Er ist spazieren gegangen.",
+    "Er hat geschlafen."
+   ],
+   0
+  ],
+  [
+   [
+    "Which word means “after that”?",
+    "أي كلمة تعني «بعد ذلك»؟"
+   ],
+   [
+    "zuerst",
+    "gestern",
+    "vorher",
+    "danach"
+   ],
+   3
+  ]
+ ],
+ "reorder": [
+  [
+   [
+    "Ich",
+    "bin",
+    "um",
+    "sechs",
+    "aufgestanden"
+   ],
+   "I got up at six.",
+   "استيقظتُ في السادسة."
+  ],
+  [
+   [
+    "Danach",
+    "bin",
+    "ich",
+    "zur",
+    "Arbeit",
+    "gefahren"
+   ],
+   "After that I went to work.",
+   "بعد ذلك ذهبتُ إلى العمل."
+  ],
+  [
+   [
+    "Am",
+    "Abend",
+    "habe",
+    "ich",
+    "gekocht"
+   ],
+   "In the evening I cooked.",
+   "في المساء طبختُ."
+  ]
+ ],
+ "say": [
+  [
+   "Wie war dein Tag?",
+   "Wie war dein Tag"
+  ],
+  [
+   "Ich bin um sechs aufgestanden.",
+   "Ich bin um sechs aufgestanden"
+  ],
+  [
+   "Am Abend habe ich gekocht.",
+   "Am Abend habe ich gekocht"
+  ]
+ ]
+}

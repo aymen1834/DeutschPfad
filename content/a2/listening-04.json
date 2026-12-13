@@ -1,0 +1,166 @@
+{
+ "voices": {
+  "Kundin": "f",
+  "Verkäufer": "m"
+ },
+ "vocab": [
+  [
+   "die Kleidung",
+   "the clothes",
+   "الملابس"
+  ],
+  [
+   "das Hemd",
+   "the shirt",
+   "القميص"
+  ],
+  [
+   "die Jacke",
+   "the jacket",
+   "السترة"
+  ],
+  [
+   "der Pullover",
+   "the pullover",
+   "البلوفر"
+  ],
+  [
+   "die Schuhe",
+   "the shoes",
+   "الحذاء"
+  ],
+  [
+   "die Größe",
+   "the size",
+   "المقاس"
+  ],
+  [
+   "die Farbe",
+   "the colour",
+   "اللون"
+  ],
+  [
+   "anprobieren",
+   "to try on",
+   "يجرّب (الملابس)"
+  ],
+  [
+   "passen",
+   "to fit",
+   "يناسب"
+  ],
+  [
+   "zu groß / zu klein",
+   "too big / too small",
+   "كبير جدًا / صغير جدًا"
+  ],
+  [
+   "die Umkleidekabine",
+   "the fitting room",
+   "غرفة القياس"
+  ]
+ ],
+ "dialogue": [
+  [
+   "Kundin",
+   "Entschuldigung, ich suche eine Jacke.",
+   "Excuse me, I am looking for a jacket.",
+   "عفوًا، أبحث عن سترة."
+  ],
+  [
+   "Verkäufer",
+   "Welche Größe haben Sie?",
+   "Which size do you have?",
+   "ما مقاسك؟"
+  ],
+  [
+   "Kundin",
+   "Größe achtunddreißig. Haben Sie die Jacke auch in Blau?",
+   "Size thirty-eight. Do you also have the jacket in blue?",
+   "المقاس ثمانية وثلاثون. هل لديكم السترة باللون الأزرق أيضًا؟"
+  ],
+  [
+   "Verkäufer",
+   "Ja, hier. Möchten Sie sie anprobieren?",
+   "Yes, here. Would you like to try it on?",
+   "نعم، تفضلي. هل تودين تجربتها؟"
+  ],
+  [
+   "Kundin",
+   "Gern. Die Jacke ist leider zu groß.",
+   "Gladly. Unfortunately the jacket is too big.",
+   "بكل سرور. للأسف السترة كبيرة جدًا."
+  ],
+  [
+   "Verkäufer",
+   "Dann nehmen Sie Größe sechsunddreißig. Die passt bestimmt.",
+   "Then take size thirty-six. That will surely fit.",
+   "إذن خذي المقاس ستة وثلاثين. هذا سيناسبك بالتأكيد."
+  ],
+  [
+   "Kundin",
+   "Perfekt, die passt gut. Ich nehme sie.",
+   "Perfect, this one fits well. I will take it.",
+   "ممتاز، هذه تناسبني. سآخذها."
+  ]
+ ],
+ "dictation": [
+  [
+   "Ich suche eine blaue Jacke.",
+   "Ich suche eine blaue Jacke"
+  ],
+  [
+   "Welche Größe haben Sie?",
+   "Welche Größe haben Sie"
+  ],
+  [
+   "Die Jacke ist zu groß.",
+   "Die Jacke ist zu groß"
+  ],
+  [
+   "Kann ich das anprobieren?",
+   "Kann ich das anprobieren"
+  ]
+ ],
+ "multipleChoice": [
+  [
+   [
+    "What does the customer look for?",
+    "عمّ تبحث الزبونة؟"
+   ],
+   [
+    "einen Pullover",
+    "Schuhe",
+    "eine Jacke",
+    "ein Hemd"
+   ],
+   2
+  ],
+  [
+   [
+    "Why does she not keep the first jacket?",
+    "لماذا لا تأخذ السترة الأولى؟"
+   ],
+   [
+    "Sie ist zu teuer.",
+    "Sie ist zu groß.",
+    "Sie ist zu klein.",
+    "Sie ist rot."
+   ],
+   1
+  ],
+  [
+   [
+    "Which size does she finally take?",
+    "ما المقاس الذي تأخذه في النهاية؟"
+   ],
+   [
+    "sechsunddreißig",
+    "achtunddreißig",
+    "vierzig",
+    "vierunddreißig"
+   ],
+   0
+  ]
+ ]
+}

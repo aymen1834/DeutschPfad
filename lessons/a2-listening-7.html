@@ -5,9 +5,10 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>At the restaurant – DeutschPfad</title>
   <link rel="stylesheet" href="../style.css">
-  <script>window.LESSON = {"meta":{"level":"a2","section":"listening","n":7,"total":10,"titleEn":"At the restaurant","titleAr":"في المطعم"}};</script>
+  <script>window.LESSON = {"meta":{"level":"a2","section":"listening","n":7,"total":10,"titleEn":"At the restaurant","titleAr":"في المطعم"},"voices":{"Kellnerin":"f","Gast":"m"},"vocab":[["die Speisekarte","the menu","قائمة الطعام"],["das Hauptgericht","the main course","الطبق الرئيسي"],["die Vorspeise","the starter","المقبلات"],["das Dessert","the dessert","الحلوى"],["das Schnitzel","the schnitzel","الشنيتزل"],["der Salat","the salad","السلطة"],["vegetarisch","vegetarian","نباتي"],["bestellen","to order","يطلب"],["die Rechnung","the bill","الحساب"],["das Trinkgeld","the tip","البقشيش"],["empfehlen","to recommend","يوصي / ينصح"]],"dialogue":[["Kellnerin","Guten Abend! Hier ist die Speisekarte. Was darf es sein?","Good evening! Here is the menu. What can I get you?","مساء الخير! هذه قائمة الطعام. ماذا تريد؟"],["Gast","Was können Sie empfehlen?","What can you recommend?","ماذا تنصحون؟"],["Kellnerin","Das Schnitzel mit Salat ist sehr gut.","The schnitzel with salad is very good.","الشنيتزل مع السلطة لذيذ جدًا."],["Gast","Ich bin Vegetarier. Haben Sie etwas ohne Fleisch?","I am a vegetarian. Do you have something without meat?","أنا نباتي. هل لديكم شيء بلا لحم؟"],["Kellnerin","Ja, die Gemüsepfanne mit Reis.","Yes, the vegetable pan with rice.","نعم، طبق الخضار المقلية مع الأرز."],["Gast","Die nehme ich. Und zum Nachtisch ein Eis, bitte.","I will take that. And an ice cream for dessert, please.","سآخذه. وللحلوى آيس كريم من فضلك."]],"dictation":[["Was können Sie empfehlen?","Was können Sie empfehlen"],["Ich bin Vegetarier.","Ich bin Vegetarier"],["Ich nehme die Gemüsepfanne.","Ich nehme die Gemüsepfanne"],["Die Rechnung, bitte.","Die Rechnung bitte"]],"multipleChoice":[[["What does the waitress recommend?","ماذا توصي النادلة؟"],["die Gemüsepfanne","das Schnitzel","das Eis","die Suppe"],1],[["Why does the guest not take it?","لماذا لا يأخذه الضيف؟"],["Er isst kein Fleisch.","Es ist zu teuer.","Er hat keinen Hunger.","Es ist kalt."],0],[["What does he order for dessert?","ماذا يطلب للحلوى؟"],["einen Kuchen","einen Salat","nichts","ein Eis"],3]]};</script>
   <script src="common.js"></script>
-  <script>window.PAGE_TEXT = {"en":{"soon":"This lesson is coming soon."},"ar":{"soon":"هذا الدرس قادم قريبًا."}}; applyMeta(window.PAGE_TEXT);</script>
+  <script src="listening.js" defer></script>
+  <script type="module" src="progress.js"></script>
   <script src="../main.js" defer></script>
 </head>
 <body>
@@ -36,8 +37,36 @@
 
   <main class="wrap lesson">
     <section>
-      <p class="note" data-i18n="soon">This lesson is coming soon.</p>
-      <div class="lessonnav"><a href="../levels/a2.html#listening" data-i18n="to_level">Back</a></div>
+      <h2 data-i18n="h_vocab">Vocabulary</h2>
+      <div class="tablewrap">
+        <table class="pron">
+          <thead><tr><th data-i18n="th_de">German</th><th data-i18n="th_mean">Meaning</th></tr></thead>
+          <tbody id="rows"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section>
+      <h2 data-i18n="h_listen">Listen to the dialogue</h2>
+      <p data-i18n="listen_hint">Listen first without reading. Then show the text to check what you understood.</p>
+      <div id="dialogue"></div>
+    </section>
+
+    <section>
+      <h2 data-i18n="h_dict">Dictation</h2>
+      <p data-i18n="dict_hint">Listen and type what you hear.</p>
+      <div id="dict"></div>
+    </section>
+
+    <section>
+      <h2 data-i18n="h_mc">Comprehension</h2>
+      <div id="mc"></div>
+      <div class="score" id="score"></div>
+      <p class="fb" id="saveStatus"></p>
+      <div class="lessonnav">
+        <a href="../levels/a2.html#listening" data-i18n="to_level">Back</a>
+        <a class="btn dark" href="a2-listening-8.html" data-i18n="next">Next lesson</a>
+      </div>
     </section>
   </main>
 

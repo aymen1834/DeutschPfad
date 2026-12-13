@@ -1,0 +1,160 @@
+{
+ "voices": {
+  "Mila": "f",
+  "Emre": "m"
+ },
+ "vocab": [
+  [
+   "die Freizeit",
+   "free time",
+   "وقت الفراغ"
+  ],
+  [
+   "das Hobby",
+   "the hobby",
+   "الهواية"
+  ],
+  [
+   "das Fahrrad",
+   "the bicycle",
+   "الدراجة"
+  ],
+  [
+   "wandern",
+   "to hike",
+   "يتنزه سيرًا"
+  ],
+  [
+   "kochen",
+   "to cook",
+   "يطبخ"
+  ],
+  [
+   "fotografieren",
+   "to take photos",
+   "يصوّر"
+  ],
+  [
+   "ins Kino gehen",
+   "to go to the cinema",
+   "يذهب إلى السينما"
+  ],
+  [
+   "am Wochenende",
+   "at the weekend",
+   "في عطلة نهاية الأسبوع"
+  ],
+  [
+   "oft",
+   "often",
+   "غالبًا"
+  ],
+  [
+   "manchmal",
+   "sometimes",
+   "أحيانًا"
+  ],
+  [
+   "nie",
+   "never",
+   "أبدًا"
+  ]
+ ],
+ "dialogue": [
+  [
+   "Mila",
+   "Was machst du in deiner Freizeit, Emre?",
+   "What do you do in your free time, Emre?",
+   "ماذا تفعل في وقت فراغك يا Emre؟"
+  ],
+  [
+   "Emre",
+   "Ich fotografiere gern und fahre oft Fahrrad.",
+   "I like taking photos and often cycle.",
+   "أحب التصوير وأركب الدراجة كثيرًا."
+  ],
+  [
+   "Mila",
+   "Und am Wochenende?",
+   "And at the weekend?",
+   "وفي عطلة نهاية الأسبوع؟"
+  ],
+  [
+   "Emre",
+   "Manchmal gehe ich mit Freunden ins Kino. Und du?",
+   "Sometimes I go to the cinema with friends. And you?",
+   "أحيانًا أذهب مع الأصدقاء إلى السينما. وأنتِ؟"
+  ],
+  [
+   "Mila",
+   "Ich koche gern und ich wandere im Sommer.",
+   "I like cooking and I hike in summer.",
+   "أحب الطبخ وأتنزه سيرًا في الصيف."
+  ],
+  [
+   "Emre",
+   "Wandern ist nichts für mich. Ich gehe nie wandern.",
+   "Hiking is not for me. I never go hiking.",
+   "المشي في الطبيعة ليس لي. لا أذهب إليه أبدًا."
+  ]
+ ],
+ "dictation": [
+  [
+   "Ich fotografiere gern.",
+   "Ich fotografiere gern"
+  ],
+  [
+   "Am Wochenende gehe ich ins Kino.",
+   "Am Wochenende gehe ich ins Kino"
+  ],
+  [
+   "Ich fahre oft Fahrrad.",
+   "Ich fahre oft Fahrrad"
+  ],
+  [
+   "Ich gehe nie wandern.",
+   "Ich gehe nie wandern"
+  ]
+ ],
+ "multipleChoice": [
+  [
+   [
+    "What does Emre do often?",
+    "ماذا يفعل Emre كثيرًا؟"
+   ],
+   [
+    "Fahrrad fahren",
+    "wandern",
+    "kochen",
+    "ins Kino gehen"
+   ],
+   0
+  ],
+  [
+   [
+    "What does Mila do in summer?",
+    "ماذا تفعل Mila في الصيف؟"
+   ],
+   [
+    "Sie fotografiert.",
+    "Sie geht ins Kino.",
+    "Sie fährt Ski.",
+    "Sie wandert."
+   ],
+   3
+  ],
+  [
+   [
+    "How often does Emre go hiking?",
+    "كم مرة يذهب Emre للتنزه سيرًا؟"
+   ],
+   [
+    "oft",
+    "manchmal",
+    "nie",
+    "jeden Tag"
+   ],
+   2
+  ]
+ ]
+}

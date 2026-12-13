@@ -1,0 +1,160 @@
+{
+ "voices": {
+  "Sabine": "f",
+  "Tarik": "m"
+ },
+ "vocab": [
+  [
+   "der Beruf",
+   "the profession",
+   "المهنة"
+  ],
+  [
+   "die Arbeit",
+   "the work",
+   "العمل"
+  ],
+  [
+   "der Lehrer / die Lehrerin",
+   "the teacher",
+   "المعلّم / المعلّمة"
+  ],
+  [
+   "der Ingenieur",
+   "the engineer",
+   "المهندس"
+  ],
+  [
+   "die Krankenschwester",
+   "the nurse",
+   "الممرضة"
+  ],
+  [
+   "der Verkäufer",
+   "the salesman",
+   "البائع"
+  ],
+  [
+   "das Büro",
+   "the office",
+   "المكتب"
+  ],
+  [
+   "der Kollege",
+   "the colleague",
+   "الزميل"
+  ],
+  [
+   "das Gehalt",
+   "the salary",
+   "الراتب"
+  ],
+  [
+   "die Stelle",
+   "the job",
+   "الوظيفة"
+  ],
+  [
+   "Teilzeit / Vollzeit",
+   "part-time / full-time",
+   "دوام جزئي / كامل"
+  ]
+ ],
+ "dialogue": [
+  [
+   "Sabine",
+   "Was bist du von Beruf, Tarik?",
+   "What do you do for a living, Tarik?",
+   "ما مهنتك يا Tarik؟"
+  ],
+  [
+   "Tarik",
+   "Ich bin Ingenieur. Ich arbeite in einer großen Firma.",
+   "I am an engineer. I work in a large company.",
+   "أنا مهندس. أعمل في شركة كبيرة."
+  ],
+  [
+   "Sabine",
+   "Gefällt dir die Arbeit?",
+   "Do you like the work?",
+   "هل يعجبك العمل؟"
+  ],
+  [
+   "Tarik",
+   "Ja, meine Kollegen sind nett. Aber ich arbeite oft sehr lang.",
+   "Yes, my colleagues are nice. But I often work very long hours.",
+   "نعم، زملائي لطفاء. لكنني أعمل ساعات طويلة غالبًا."
+  ],
+  [
+   "Sabine",
+   "Ich bin Lehrerin und arbeite nur halbtags.",
+   "I am a teacher and only work half days.",
+   "أنا معلمة وأعمل نصف دوام فقط."
+  ],
+  [
+   "Tarik",
+   "Das ist bestimmt angenehm.",
+   "That must be pleasant.",
+   "هذا مريح بلا شك."
+  ]
+ ],
+ "dictation": [
+  [
+   "Ich bin Ingenieur.",
+   "Ich bin Ingenieur"
+  ],
+  [
+   "Meine Kollegen sind nett.",
+   "Meine Kollegen sind nett"
+  ],
+  [
+   "Ich arbeite in einem Büro.",
+   "Ich arbeite in einem Büro"
+  ],
+  [
+   "Sie arbeitet halbtags.",
+   "Sie arbeitet halbtags"
+  ]
+ ],
+ "multipleChoice": [
+  [
+   [
+    "What is Tarik’s job?",
+    "ما مهنة Tarik؟"
+   ],
+   [
+    "Lehrer",
+    "Verkäufer",
+    "Arzt",
+    "Ingenieur"
+   ],
+   3
+  ],
+  [
+   [
+    "What does Tarik not like so much?",
+    "ما الذي لا يعجب Tarik كثيرًا؟"
+   ],
+   [
+    "Seine Kollegen sind unfreundlich.",
+    "Das Gehalt ist zu niedrig.",
+    "Er arbeitet oft sehr lang.",
+    "Die Firma ist zu klein."
+   ],
+   2
+  ],
+  [
+   [
+    "How does Sabine work?",
+    "كيف تعمل Sabine؟"
+   ],
+   [
+    "ganztags",
+    "halbtags",
+    "nachts",
+    "gar nicht"
+   ],
+   1
+  ]
+ ]
+}

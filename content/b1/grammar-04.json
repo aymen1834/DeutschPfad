@@ -1,0 +1,160 @@
+{
+ "explanation": [
+  [
+   "The passive puts the action in the centre, not the person who does it. Form: werden + past participle at the end: Das Haus wird gebaut (the house is being built).",
+   "المبني للمجهول يضع الفعل في المركز لا من يقوم به. الصيغة: werden + اسم المفعول في النهاية: Das Haus wird gebaut (يُبنى البيت)."
+  ],
+  [
+   "werden: ich werde, du wirst, er wird, wir werden, ihr werdet, sie werden. Active → passive: Der Koch kocht das Essen. → Das Essen wird (vom Koch) gekocht. The object of the active sentence becomes the subject.",
+   "تصريف werden: ich werde وdu wirst وer wird وwir werden وihr werdet وsie werden. من المعلوم إلى المجهول: Der Koch kocht das Essen. ← Das Essen wird (vom Koch) gekocht. مفعول الجملة المعلومة يصبح فاعلًا."
+  ],
+  [
+   "The agent is optional and is introduced by von + dative: Der Brief wird von meinem Bruder geschrieben. Do not confuse it with the future: Das Buch wird gelesen (passive) – Er wird lesen (future).",
+   "الفاعل اختياري ويُذكر بـ von + Dativ: Der Brief wird von meinem Bruder geschrieben. ولا تخلطه بالمستقبل: Das Buch wird gelesen (مبني للمجهول) – Er wird lesen (مستقبل).",
+   "note"
+  ]
+ ],
+ "examples": [
+  [
+   "wird gebaut",
+   "is being built",
+   "يُبنى",
+   "Das Haus wird gebaut."
+  ],
+  [
+   "wird gekocht",
+   "is being cooked",
+   "يُطبخ",
+   "Das Essen wird gekocht."
+  ],
+  [
+   "werden verkauft",
+   "are sold",
+   "تُباع",
+   "Hier werden Bücher verkauft."
+  ],
+  [
+   "wird gelesen",
+   "is read",
+   "يُقرأ",
+   "Das Buch wird von vielen Menschen gelesen."
+  ],
+  [
+   "wird gemacht",
+   "is done",
+   "يُنجَز",
+   "Die Arbeit wird heute gemacht."
+  ],
+  [
+   "wird repariert",
+   "is being repaired",
+   "يُصلَّح",
+   "Das Auto wird repariert."
+  ],
+  [
+   "von + Dativ",
+   "by (the agent)",
+   "بواسطة (الفاعل)",
+   "Der Brief wird von meinem Bruder geschrieben."
+  ]
+ ],
+ "multipleChoice": [
+  [
+   [
+    "Choose the correct word: Das Haus ___ gerade gebaut. (present)",
+    "اختر الكلمة الصحيحة: Das Haus ___ gerade gebaut. (present)"
+   ],
+   [
+    "wurde",
+    "werden",
+    "wirst",
+    "wird"
+   ],
+   3
+  ],
+  [
+   [
+    "Choose the correct word: Hier ___ Bücher verkauft.",
+    "اختر الكلمة الصحيحة: Hier ___ Bücher verkauft."
+   ],
+   [
+    "wird",
+    "wurde",
+    "werden",
+    "wirst"
+   ],
+   2
+  ],
+  [
+   [
+    "Choose the correct word: Das Essen wird ___.",
+    "اختر الكلمة الصحيحة: Das Essen wird ___."
+   ],
+   [
+    "kochen",
+    "gekocht",
+    "kocht",
+    "kochte"
+   ],
+   1
+  ],
+  [
+   [
+    "Choose the correct word: Der Brief wird ___ meinem Bruder geschrieben.",
+    "اختر الكلمة الصحيحة: Der Brief wird ___ meinem Bruder geschrieben."
+   ],
+   [
+    "von",
+    "mit",
+    "für",
+    "bei"
+   ],
+   0
+  ],
+  [
+   [
+    "Choose the correct sentence.",
+    "اختر الجملة الصحيحة."
+   ],
+   [
+    "Das Auto repariert.",
+    "Er repariert das Auto.",
+    "Das Auto reparierte.",
+    "Das Auto wird repariert."
+   ],
+   3
+  ]
+ ],
+ "reorder": [
+  [
+   [
+    "Das",
+    "Haus",
+    "wird",
+    "gebaut"
+   ],
+   "The house is being built.",
+   "يُبنى البيت."
+  ],
+  [
+   [
+    "Hier",
+    "werden",
+    "Bücher",
+    "verkauft"
+   ],
+   "Books are sold here.",
+   "تُباع الكتب هنا."
+  ],
+  [
+   [
+    "Das",
+    "Auto",
+    "wird",
+    "repariert"
+   ],
+   "The car is being repaired.",
+   "تُصلَّح السيارة."
+  ]
+ ]
+}

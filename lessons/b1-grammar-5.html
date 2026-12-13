@@ -5,9 +5,10 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Konjunktiv II: wishes and advice – DeutschPfad</title>
   <link rel="stylesheet" href="../style.css">
-  <script>window.LESSON = {"meta":{"level":"b1","section":"grammar","n":5,"total":10,"titleEn":"Konjunktiv II: wishes and advice","titleAr":"Konjunktiv II: التمني والنصيحة"}};</script>
+  <script>window.LESSON = {"meta":{"level":"b1","section":"grammar","n":5,"total":10,"titleEn":"Konjunktiv II: wishes and advice","titleAr":"Konjunktiv II: التمني والنصيحة"},"explanation":[["The Konjunktiv II expresses wishes, polite requests, advice and unreal situations. For most verbs use würde + infinitive: Ich würde gern reisen. Würdest du mir helfen?","يعبّر Konjunktiv II عن الأمنيات والطلبات المهذبة والنصائح والأحوال غير الواقعية. مع معظم الأفعال نستعمل würde + المصدر: Ich würde gern reisen. Würdest du mir helfen؟"],["Some verbs have their own forms: sein → wäre, haben → hätte, können → könnte, müssen → müsste, wollen → wollte, dürfen → dürfte. Ich wäre gern reich. Ich hätte gern mehr Zeit.","بعض الأفعال لها صيغ خاصة: sein ← wäre، haben ← hätte، können ← könnte، müssen ← müsste، wollen ← wollte، dürfen ← dürfte. Ich wäre gern reich. Ich hätte gern mehr Zeit."],["Advice: Du solltest mehr schlafen. An deiner Stelle würde ich zum Arzt gehen. Unreal condition: Wenn ich Zeit hätte, würde ich reisen (but I do not have time). Könnten Sie mir helfen? is more polite than Können Sie mir helfen?","النصيحة: Du solltest mehr schlafen. An deiner Stelle würde ich zum Arzt gehen. الشرط غير الواقعي: Wenn ich Zeit hätte, würde ich reisen (لكن ليس لدي وقت). وسؤال Könnten Sie mir helfen؟ أكثر تهذيبًا من Können Sie mir helfen؟","note"]],"examples":[["würde + Infinitiv","would + infinitive","كنتُ سأفعل","Ich würde gern reisen."],["wäre","would be","سيكون","Ich wäre gern reich."],["hätte","would have","سيكون لديه","Ich hätte gern mehr Zeit."],["könnte","could (polite)","يمكنه (مهذب)","Könnten Sie mir helfen?"],["solltest","should (advice)","ينبغي (نصيحة)","Du solltest mehr schlafen."],["An deiner Stelle …","If I were you …","لو كنت مكانك …","An deiner Stelle würde ich zum Arzt gehen."],["Wenn … hätte, würde …","unreal condition","شرط غير واقعي","Wenn ich Zeit hätte, würde ich reisen."]],"multipleChoice":[[["Choose the correct word: Ich ___ gern mehr Zeit.","اختر الكلمة الصحيحة: Ich ___ gern mehr Zeit."],["hätte","habe","hatte","haben"],0],[["Choose the correct word: Ich ___ gern reich.","اختر الكلمة الصحيحة: Ich ___ gern reich."],["bin","war","wurde","wäre"],3],[["Choose the correct word: ___ Sie mir bitte helfen? (more polite)","اختر الكلمة الصحيحة: ___ Sie mir bitte helfen? (more polite)"],["Können","Konnten","Könnten","Kann"],2],[["Choose the correct word: Wenn ich Zeit hätte, ___ ich reisen.","اختر الكلمة الصحيحة: Wenn ich Zeit hätte, ___ ich reisen."],["werde","würde","wurde","wird"],1],[["Choose the correct word: Du ___ mehr schlafen. (advice)","اختر الكلمة الصحيحة: Du ___ mehr schlafen. (advice)"],["solltest","sollst","solltet","sollten"],0]],"reorder":[[["Ich","würde","gern","reisen"],"I would like to travel.","أود أن أسافر."],[["Wenn","ich","Zeit","hätte","würde","ich","reisen"],"If I had time I would travel.","لو كان لدي وقت لسافرت."],[["An","deiner","Stelle","würde","ich","zum","Arzt","gehen"],"If I were you I would go to the doctor.","لو كنت مكانك لذهبت إلى الطبيب."]]};</script>
   <script src="common.js"></script>
-  <script>window.PAGE_TEXT = {"en":{"soon":"This lesson is coming soon."},"ar":{"soon":"هذا الدرس قادم قريبًا."}}; applyMeta(window.PAGE_TEXT);</script>
+  <script src="grammar.js" defer></script>
+  <script type="module" src="progress.js"></script>
   <script src="../main.js" defer></script>
 </head>
 <body>
@@ -36,8 +37,32 @@
 
   <main class="wrap lesson">
     <section>
-      <p class="note" data-i18n="soon">This lesson is coming soon.</p>
-      <div class="lessonnav"><a href="../levels/b1.html#grammar" data-i18n="to_level">Back</a></div>
+      <h2 data-i18n="h_explain">Explanation</h2>
+      <div id="explain"></div>
+    </section>
+
+    <section>
+      <h2 data-i18n="h_examples">Examples</h2>
+      <div class="tablewrap">
+        <table class="pron">
+          <thead><tr><th data-i18n="th_de">German</th><th data-i18n="th_mean">Meaning</th><th data-i18n="th_ex">Example</th></tr></thead>
+          <tbody id="rows"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section>
+      <h2 data-i18n="h_exercises">Exercises</h2>
+      <h3 data-i18n="h_mc">Choose the correct answer</h3>
+      <div id="mc"></div>
+      <h3 data-i18n="h_ro">Put the words in order</h3>
+      <div id="ro"></div>
+      <div class="score" id="score"></div>
+      <p class="fb" id="saveStatus"></p>
+      <div class="lessonnav">
+        <a href="../levels/b1.html#grammar" data-i18n="to_level">Back</a>
+        <a class="btn dark" href="b1-grammar-6.html" data-i18n="next">Next lesson</a>
+      </div>
     </section>
   </main>
 

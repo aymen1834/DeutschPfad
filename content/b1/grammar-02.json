@@ -1,0 +1,162 @@
+{
+ "explanation": [
+  [
+   "Wenn, als and ob introduce subordinate clauses, so the conjugated verb goes to the end of the clause.",
+   "تفتتح wenn وals وob جملًا فرعية، لذلك يذهب الفعل المصرَّف إلى نهاية الجملة."
+  ],
+  [
+   "Als is used for one single event in the past: Als ich ein Kind war, wohnte ich in Oran. Wenn is used for repeated events (immer wenn …) and for conditions: Wenn ich Zeit habe, lese ich. Wenn es morgen regnet, bleibe ich zu Hause.",
+   "نستعمل als لحدث واحد وقع في الماضي: Als ich ein Kind war, wohnte ich in Oran. ونستعمل wenn للأحداث المتكررة (immer wenn …) وللشروط: Wenn ich Zeit habe, lese ich. Wenn es morgen regnet, bleibe ich zu Hause."
+  ],
+  [
+   "Ob means “whether” and introduces an indirect yes/no question: Ich weiß nicht, ob er kommt. (Direct question: Kommt er?)",
+   "تعني ob «ما إذا» وتفتتح سؤالًا غير مباشر إجابته نعم أو لا: Ich weiß nicht, ob er kommt. (السؤال المباشر: Kommt er؟)",
+   "note"
+  ]
+ ],
+ "examples": [
+  [
+   "als",
+   "when (one event in the past)",
+   "عندما (حدث واحد في الماضي)",
+   "Als ich ein Kind war, wohnte ich in Oran."
+  ],
+  [
+   "wenn",
+   "whenever / if (repeated, condition)",
+   "كلما / إذا",
+   "Wenn ich Zeit habe, lese ich."
+  ],
+  [
+   "immer wenn",
+   "every time that",
+   "في كل مرة",
+   "Immer wenn es regnete, blieb ich zu Hause."
+  ],
+  [
+   "wenn (Bedingung)",
+   "if",
+   "إذا",
+   "Wenn es morgen regnet, bleibe ich zu Hause."
+  ],
+  [
+   "ob",
+   "whether",
+   "ما إذا",
+   "Ich weiß nicht, ob er kommt."
+  ],
+  [
+   "ob (indirekte Frage)",
+   "indirect yes/no question",
+   "سؤال غير مباشر",
+   "Sie fragt, ob ich Zeit habe."
+  ]
+ ],
+ "multipleChoice": [
+  [
+   [
+    "Choose the correct word: ___ ich ein Kind war, wohnte ich in Oran.",
+    "اختر الكلمة الصحيحة: ___ ich ein Kind war, wohnte ich in Oran."
+   ],
+   [
+    "Wenn",
+    "Als",
+    "Ob",
+    "Wann"
+   ],
+   1
+  ],
+  [
+   [
+    "Choose the correct word: ___ ich Zeit habe, lese ich ein Buch.",
+    "اختر الكلمة الصحيحة: ___ ich Zeit habe, lese ich ein Buch."
+   ],
+   [
+    "Wenn",
+    "Als",
+    "Ob",
+    "Weil"
+   ],
+   0
+  ],
+  [
+   [
+    "Choose the correct word: Ich weiß nicht, ___ er morgen kommt.",
+    "اختر الكلمة الصحيحة: Ich weiß nicht, ___ er morgen kommt."
+   ],
+   [
+    "als",
+    "wenn",
+    "weil",
+    "ob"
+   ],
+   3
+  ],
+  [
+   [
+    "Choose the correct word: Immer, ___ es regnete, blieb ich zu Hause.",
+    "اختر الكلمة الصحيحة: Immer, ___ es regnete, blieb ich zu Hause."
+   ],
+   [
+    "als",
+    "ob",
+    "wenn",
+    "dass"
+   ],
+   2
+  ],
+  [
+   [
+    "Choose the correct word: Sie fragt, ___ ich Zeit habe.",
+    "اختر الكلمة الصحيحة: Sie fragt, ___ ich Zeit habe."
+   ],
+   [
+    "wenn",
+    "ob",
+    "als",
+    "weil"
+   ],
+   1
+  ]
+ ],
+ "reorder": [
+  [
+   [
+    "Als",
+    "ich",
+    "klein",
+    "war",
+    "wohnte",
+    "ich",
+    "in",
+    "Oran"
+   ],
+   "When I was small I lived in Oran.",
+   "عندما كنت صغيرًا سكنت في وهران."
+  ],
+  [
+   [
+    "Wenn",
+    "ich",
+    "Zeit",
+    "habe",
+    "lese",
+    "ich"
+   ],
+   "When I have time I read.",
+   "عندما يكون لدي وقت أقرأ."
+  ],
+  [
+   [
+    "Ich",
+    "weiß",
+    "nicht",
+    "ob",
+    "er",
+    "kommt"
+   ],
+   "I do not know whether he is coming.",
+   "لا أعرف إن كان سيأتي."
+  ]
+ ]
+}
