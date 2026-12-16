@@ -1,0 +1,166 @@
+{
+ "voices": {
+  "Mitarbeiterin": "f",
+  "Kunde": "m"
+ },
+ "vocab": [
+  [
+   "der Kundenservice",
+   "customer service",
+   "خدمة العملاء"
+  ],
+  [
+   "die Reklamation",
+   "the complaint",
+   "الشكوى / الاعتراض"
+  ],
+  [
+   "die Bestellung",
+   "the order",
+   "الطلب"
+  ],
+  [
+   "die Lieferung",
+   "the delivery",
+   "التوصيل"
+  ],
+  [
+   "der Umtausch",
+   "the exchange",
+   "الاستبدال"
+  ],
+  [
+   "die Rückerstattung",
+   "the refund",
+   "استرداد المبلغ"
+  ],
+  [
+   "defekt",
+   "defective",
+   "معطل"
+  ],
+  [
+   "die Garantie",
+   "the warranty",
+   "الضمان"
+  ],
+  [
+   "der Beleg",
+   "the receipt",
+   "الإيصال"
+  ],
+  [
+   "sich beschweren",
+   "to complain",
+   "يشتكي"
+  ],
+  [
+   "die Bestellnummer",
+   "the order number",
+   "رقم الطلب"
+  ]
+ ],
+ "dialogue": [
+  [
+   "Mitarbeiterin",
+   "Kundenservice, guten Tag. Wie kann ich Ihnen helfen?",
+   "Customer service, good day. How can I help you?",
+   "خدمة العملاء، مرحبًا. كيف أستطيع مساعدتك؟"
+  ],
+  [
+   "Kunde",
+   "Guten Tag. Ich habe vor einer Woche einen Staubsauger bestellt, aber er funktioniert nicht.",
+   "Good day. I ordered a vacuum cleaner a week ago, but it does not work.",
+   "مرحبًا. طلبت مكنسة كهربائية قبل أسبوع لكنها لا تعمل."
+  ],
+  [
+   "Mitarbeiterin",
+   "Das tut mir sehr leid. Haben Sie die Bestellnummer?",
+   "I am very sorry. Do you have the order number?",
+   "أنا آسفة جدًا. هل لديك رقم الطلب؟"
+  ],
+  [
+   "Kunde",
+   "Ja, sie lautet vier, sieben, eins, eins.",
+   "Yes, it is four, seven, one, one.",
+   "نعم، هو أربعة، سبعة، واحد، واحد."
+  ],
+  [
+   "Mitarbeiterin",
+   "Danke. Das Gerät ist noch in der Garantie. Sie können es umtauschen oder Ihr Geld zurückbekommen.",
+   "Thanks. The device is still under warranty. You can exchange it or get your money back.",
+   "شكرًا. الجهاز ما زال تحت الضمان. يمكنك استبداله أو استرداد مالك."
+  ],
+  [
+   "Kunde",
+   "Ich möchte lieber mein Geld zurück.",
+   "I would rather have my money back.",
+   "أفضّل استرداد مالي."
+  ],
+  [
+   "Mitarbeiterin",
+   "Kein Problem. Das Geld ist in fünf Werktagen auf Ihrem Konto.",
+   "No problem. The money will be in your account within five working days.",
+   "لا مشكلة. سيصل المال إلى حسابك خلال خمسة أيام عمل."
+  ]
+ ],
+ "dictation": [
+  [
+   "Mein Staubsauger funktioniert nicht.",
+   "Mein Staubsauger funktioniert nicht"
+  ],
+  [
+   "Haben Sie die Bestellnummer?",
+   "Haben Sie die Bestellnummer"
+  ],
+  [
+   "Das Gerät ist noch in der Garantie.",
+   "Das Gerät ist noch in der Garantie"
+  ],
+  [
+   "Ich möchte mein Geld zurück.",
+   "Ich möchte mein Geld zurück"
+  ]
+ ],
+ "multipleChoice": [
+  [
+   [
+    "What is wrong with the product?",
+    "ما المشكلة في المنتج؟"
+   ],
+   [
+    "Er ist zu teuer.",
+    "Er ist zu groß.",
+    "Er funktioniert nicht.",
+    "Er wurde zu spät geliefert."
+   ],
+   2
+  ],
+  [
+   [
+    "What does the customer prefer?",
+    "ماذا يفضّل الزبون؟"
+   ],
+   [
+    "einen Umtausch",
+    "sein Geld zurück",
+    "einen Gutschein",
+    "eine Reparatur"
+   ],
+   1
+  ],
+  [
+   [
+    "When will the money be in his account?",
+    "متى سيصل المال إلى حسابه؟"
+   ],
+   [
+    "in fünf Werktagen",
+    "morgen",
+    "in einem Monat",
+    "in zwei Stunden"
+   ],
+   0
+  ]
+ ]
+}

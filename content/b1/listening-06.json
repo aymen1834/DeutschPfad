@@ -1,0 +1,160 @@
+{
+ "voices": {
+  "Lena": "f",
+  "Moritz": "m"
+ },
+ "vocab": [
+  [
+   "die Nachrichten",
+   "the news",
+   "الأخبار"
+  ],
+  [
+   "die Meldung",
+   "the report / news item",
+   "الخبر"
+  ],
+  [
+   "der Bericht",
+   "the report",
+   "التقرير"
+  ],
+  [
+   "die Regierung",
+   "the government",
+   "الحكومة"
+  ],
+  [
+   "die Wahl",
+   "the election",
+   "الانتخابات"
+  ],
+  [
+   "die Wirtschaft",
+   "the economy",
+   "الاقتصاد"
+  ],
+  [
+   "das Ereignis",
+   "the event",
+   "الحدث"
+  ],
+  [
+   "berichten",
+   "to report",
+   "يُبلغ / يروي"
+  ],
+  [
+   "die Schlagzeile",
+   "the headline",
+   "العنوان الرئيسي"
+  ],
+  [
+   "aktuell",
+   "current",
+   "راهن / حالي"
+  ],
+  [
+   "der Journalist",
+   "the journalist",
+   "الصحفي"
+  ]
+ ],
+ "dialogue": [
+  [
+   "Lena",
+   "Hast du heute schon die Nachrichten gesehen, Moritz?",
+   "Have you seen the news today, Moritz?",
+   "هل شاهدت الأخبار اليوم يا Moritz؟"
+  ],
+  [
+   "Moritz",
+   "Ja, die Hauptmeldung war ein Bericht über die Wirtschaft.",
+   "Yes, the main item was a report on the economy.",
+   "نعم، الخبر الرئيسي كان تقريرًا عن الاقتصاد."
+  ],
+  [
+   "Lena",
+   "Die Preise sind in den letzten Monaten stark gestiegen, oder?",
+   "Prices have risen sharply in recent months, haven’t they?",
+   "الأسعار ارتفعت بشدة في الأشهر الأخيرة، أليس كذلك؟"
+  ],
+  [
+   "Moritz",
+   "Genau. Die Regierung will neue Maßnahmen beschließen.",
+   "Exactly. The government wants to decide on new measures.",
+   "بالضبط. تريد الحكومة إقرار إجراءات جديدة."
+  ],
+  [
+   "Lena",
+   "Hoffentlich helfen sie den Menschen.",
+   "Hopefully they will help people.",
+   "آمل أن تساعد الناس."
+  ],
+  [
+   "Moritz",
+   "Ich bin skeptisch. Aber wir werden sehen, was passiert.",
+   "I am sceptical. But we will see what happens.",
+   "أنا متشكك. لكننا سنرى ما سيحدث."
+  ]
+ ],
+ "dictation": [
+  [
+   "Ich habe die Nachrichten gesehen.",
+   "Ich habe die Nachrichten gesehen"
+  ],
+  [
+   "Die Preise sind stark gestiegen.",
+   "Die Preise sind stark gestiegen"
+  ],
+  [
+   "Die Regierung will neue Maßnahmen beschließen.",
+   "Die Regierung will neue Maßnahmen beschließen"
+  ],
+  [
+   "Wir werden sehen, was passiert.",
+   "Wir werden sehen was passiert"
+  ]
+ ],
+ "multipleChoice": [
+  [
+   [
+    "What was the main news item about?",
+    "عمّ كان الخبر الرئيسي؟"
+   ],
+   [
+    "das Wetter",
+    "den Sport",
+    "die Wirtschaft",
+    "die Kultur"
+   ],
+   2
+  ],
+  [
+   [
+    "What has happened to prices?",
+    "ماذا حدث للأسعار؟"
+   ],
+   [
+    "Sie sind gesunken.",
+    "Sie sind stark gestiegen.",
+    "Sie sind gleich geblieben.",
+    "Sie sind verschwunden."
+   ],
+   1
+  ],
+  [
+   [
+    "What does Moritz think?",
+    "ما رأي Moritz؟"
+   ],
+   [
+    "Er ist skeptisch.",
+    "Er ist begeistert.",
+    "Er ist wütend.",
+    "Er ist sicher."
+   ],
+   0
+  ]
+ ]
+}

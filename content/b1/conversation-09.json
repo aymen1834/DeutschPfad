@@ -1,0 +1,179 @@
+{
+ "voices": {
+  "Enkelin": "f",
+  "Opa": "m"
+ },
+ "phrases": [
+  [
+   "Es war einmal …",
+   "Once upon a time …",
+   "كان يا ما كان …"
+  ],
+  [
+   "Eines Tages …",
+   "One day …",
+   "ذات يوم …"
+  ],
+  [
+   "Plötzlich …",
+   "Suddenly …",
+   "فجأة …"
+  ],
+  [
+   "Zum Glück …",
+   "Luckily …",
+   "من حسن الحظ …"
+  ],
+  [
+   "Am Ende …",
+   "In the end …",
+   "في النهاية …"
+  ],
+  [
+   "Und was passierte dann?",
+   "And what happened then?",
+   "وماذا حدث بعد ذلك؟"
+  ],
+  [
+   "Das war eine lustige Geschichte!",
+   "That was a funny story!",
+   "كانت قصة طريفة!"
+  ]
+ ],
+ "dialogue": [
+  [
+   "Enkelin",
+   "Opa, erzähl mir bitte eine Geschichte aus deiner Jugend!",
+   "Grandpa, please tell me a story from your youth!",
+   "يا جدي، احكِ لي قصة من شبابك من فضلك!"
+  ],
+  [
+   "Opa",
+   "Gern. Eines Tages wollte ich mit dem Fahrrad zum Meer fahren.",
+   "Gladly. One day I wanted to cycle to the sea.",
+   "بكل سرور. ذات يوم أردت الذهاب بالدراجة إلى البحر."
+  ],
+  [
+   "Enkelin",
+   "Und was passierte dann?",
+   "And what happened then?",
+   "وماذا حدث بعد ذلك؟"
+  ],
+  [
+   "Opa",
+   "Plötzlich platzte ein Reifen, und ich stand mitten im Wald.",
+   "Suddenly a tyre burst and I was standing in the middle of the forest.",
+   "فجأة انفجر إطار وأصبحت واقفًا وسط الغابة."
+  ],
+  [
+   "Enkelin",
+   "Oje! Wie bist du nach Hause gekommen?",
+   "Oh dear! How did you get home?",
+   "يا إلهي! كيف عدت إلى البيت؟"
+  ],
+  [
+   "Opa",
+   "Zum Glück kam ein Bauer mit seinem Traktor vorbei und nahm mich mit.",
+   "Luckily a farmer came by with his tractor and took me along.",
+   "من حسن الحظ مرّ مزارع بجراره وأخذني معه."
+  ],
+  [
+   "Enkelin",
+   "Das war eine tolle Geschichte!",
+   "That was a great story!",
+   "كانت قصة رائعة!"
+  ]
+ ],
+ "multipleChoice": [
+  [
+   [
+    "What did Grandpa want to do?",
+    "ماذا أراد الجد أن يفعل؟"
+   ],
+   [
+    "ins Kino gehen",
+    "eine Reise nach Berlin machen",
+    "mit dem Fahrrad zum Meer fahren",
+    "ein Buch lesen"
+   ],
+   2
+  ],
+  [
+   [
+    "What happened suddenly?",
+    "ماذا حدث فجأة؟"
+   ],
+   [
+    "Es regnete.",
+    "Ein Reifen platzte.",
+    "Das Fahrrad wurde gestohlen.",
+    "Er fiel in den Fluss."
+   ],
+   1
+  ],
+  [
+   [
+    "How did he get home?",
+    "كيف عاد إلى البيت؟"
+   ],
+   [
+    "Ein Bauer nahm ihn mit.",
+    "Er ging zu Fuß.",
+    "Er fuhr Bus.",
+    "Er rief ein Taxi."
+   ],
+   0
+  ]
+ ],
+ "reorder": [
+  [
+   [
+    "Eines",
+    "Tages",
+    "wollte",
+    "ich",
+    "zum",
+    "Meer",
+    "fahren"
+   ],
+   "One day I wanted to go to the sea.",
+   "ذات يوم أردت الذهاب إلى البحر."
+  ],
+  [
+   [
+    "Plötzlich",
+    "platzte",
+    "ein",
+    "Reifen"
+   ],
+   "Suddenly a tyre burst.",
+   "فجأة انفجر إطار."
+  ],
+  [
+   [
+    "Zum",
+    "Glück",
+    "kam",
+    "ein",
+    "Bauer",
+    "vorbei"
+   ],
+   "Luckily a farmer came by.",
+   "من حسن الحظ مرّ مزارع."
+  ]
+ ],
+ "say": [
+  [
+   "Eines Tages wollte ich zum Meer fahren.",
+   "Eines Tages wollte ich zum Meer fahren"
+  ],
+  [
+   "Plötzlich platzte ein Reifen.",
+   "Plötzlich platzte ein Reifen"
+  ],
+  [
+   "Das war eine tolle Geschichte!",
+   "Das war eine tolle Geschichte"
+  ]
+ ]
+}

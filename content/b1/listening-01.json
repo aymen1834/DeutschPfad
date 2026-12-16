@@ -1,0 +1,166 @@
+{
+ "voices": {
+  "Frau Köhler": "f",
+  "Herr Yilmaz": "m"
+ },
+ "vocab": [
+  [
+   "das Vorstellungsgespräch",
+   "the job interview",
+   "مقابلة العمل"
+  ],
+  [
+   "die Bewerbung",
+   "the application",
+   "طلب التوظيف"
+  ],
+  [
+   "der Lebenslauf",
+   "the CV",
+   "السيرة الذاتية"
+  ],
+  [
+   "die Erfahrung",
+   "the experience",
+   "الخبرة"
+  ],
+  [
+   "die Stärke / die Schwäche",
+   "strength / weakness",
+   "نقطة قوة / نقطة ضعف"
+  ],
+  [
+   "das Gehalt",
+   "the salary",
+   "الراتب"
+  ],
+  [
+   "die Stelle",
+   "the position",
+   "الوظيفة"
+  ],
+  [
+   "sich bewerben (um)",
+   "to apply (for)",
+   "يتقدم (لوظيفة)"
+  ],
+  [
+   "zuverlässig",
+   "reliable",
+   "موثوق"
+  ],
+  [
+   "teamfähig",
+   "good at teamwork",
+   "قادر على العمل ضمن فريق"
+  ],
+  [
+   "die Probezeit",
+   "the probation period",
+   "فترة التجربة"
+  ]
+ ],
+ "dialogue": [
+  [
+   "Frau Köhler",
+   "Guten Tag, Herr Yilmaz. Schön, dass Sie gekommen sind. Erzählen Sie mir bitte etwas über sich.",
+   "Good day, Mr Yilmaz. Nice that you came. Please tell me something about yourself.",
+   "مرحبًا سيد Yilmaz. سعيدة بقدومك. حدّثني من فضلك عن نفسك."
+  ],
+  [
+   "Herr Yilmaz",
+   "Ich habe Informatik studiert und arbeite seit drei Jahren als Softwareentwickler.",
+   "I studied computer science and have worked as a software developer for three years.",
+   "درست علوم الحاسوب وأعمل مطورًا للبرمجيات منذ ثلاث سنوات."
+  ],
+  [
+   "Frau Köhler",
+   "Warum möchten Sie die Stelle wechseln?",
+   "Why do you want to change jobs?",
+   "لماذا تريد تغيير وظيفتك؟"
+  ],
+  [
+   "Herr Yilmaz",
+   "Ich möchte mehr Verantwortung übernehmen und neue Technologien kennenlernen.",
+   "I want to take on more responsibility and get to know new technologies.",
+   "أريد أن أتحمل مسؤولية أكبر وأتعرف على تقنيات جديدة."
+  ],
+  [
+   "Frau Köhler",
+   "Was sind Ihre Stärken?",
+   "What are your strengths?",
+   "ما نقاط قوتك؟"
+  ],
+  [
+   "Herr Yilmaz",
+   "Ich bin sehr zuverlässig und arbeite gern im Team. Meine Schwäche ist, dass ich manchmal zu perfektionistisch bin.",
+   "I am very reliable and like working in a team. My weakness is that I am sometimes too much of a perfectionist.",
+   "أنا موثوق جدًا وأحب العمل ضمن فريق. نقطة ضعفي أنني أحيانًا مدقق أكثر من اللازم."
+  ],
+  [
+   "Frau Köhler",
+   "Vielen Dank. Wir melden uns nächste Woche bei Ihnen.",
+   "Thank you very much. We will get back to you next week.",
+   "شكرًا جزيلًا. سنتواصل معك الأسبوع القادم."
+  ]
+ ],
+ "dictation": [
+  [
+   "Ich habe Informatik studiert.",
+   "Ich habe Informatik studiert"
+  ],
+  [
+   "Ich möchte mehr Verantwortung übernehmen.",
+   "Ich möchte mehr Verantwortung übernehmen"
+  ],
+  [
+   "Ich arbeite gern im Team.",
+   "Ich arbeite gern im Team"
+  ],
+  [
+   "Wir melden uns nächste Woche bei Ihnen.",
+   "Wir melden uns nächste Woche bei Ihnen"
+  ]
+ ],
+ "multipleChoice": [
+  [
+   [
+    "What is Mr Yilmaz’s current job?",
+    "ما وظيفة السيد Yilmaz الحالية؟"
+   ],
+   [
+    "Lehrer",
+    "Softwareentwickler",
+    "Ingenieur",
+    "Verkäufer"
+   ],
+   1
+  ],
+  [
+   [
+    "Why does he want to change jobs?",
+    "لماذا يريد تغيير وظيفته؟"
+   ],
+   [
+    "Er möchte mehr Verantwortung übernehmen.",
+    "Das Gehalt ist zu niedrig.",
+    "Er mag seine Kollegen nicht.",
+    "Die Firma zieht um."
+   ],
+   0
+  ],
+  [
+   [
+    "What is his weakness?",
+    "ما نقطة ضعفه؟"
+   ],
+   [
+    "Er kommt zu spät.",
+    "Er arbeitet nicht gern im Team.",
+    "Er spricht kein Englisch.",
+    "Er ist manchmal zu perfektionistisch."
+   ],
+   3
+  ]
+ ]
+}

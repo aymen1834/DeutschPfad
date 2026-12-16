@@ -5,9 +5,10 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Talking about plans and dreams – DeutschPfad</title>
   <link rel="stylesheet" href="../style.css">
-  <script>window.LESSON = {"meta":{"level":"b1","section":"conversation","n":5,"total":10,"titleEn":"Talking about plans and dreams","titleAr":"الحديث عن الخطط والأحلام"}};</script>
+  <script>window.LESSON = {"meta":{"level":"b1","section":"conversation","n":5,"total":10,"titleEn":"Talking about plans and dreams","titleAr":"الحديث عن الخطط والأحلام"},"voices":{"Samira":"f","Yannick":"m"},"phrases":[["Ich träume davon, …","I dream of …","أحلم بـ …"],["In Zukunft möchte ich …","In the future I would like to …","في المستقبل أود أن …"],["Mein Ziel ist es, … zu …","My goal is to …","هدفي هو أن …"],["Ich habe vor, … zu …","I intend to …","أنوي أن …"],["Wenn alles klappt, …","If everything works out, …","إذا سار كل شيء على ما يرام …"],["Eines Tages werde ich …","One day I will …","في يوم ما سوف …"],["Das wäre ein Traum!","That would be a dream!","سيكون ذلك حلمًا!"]],"dialogue":[["Yannick","Was sind deine Pläne für die Zukunft, Samira?","What are your plans for the future, Samira?","ما خططك للمستقبل يا Samira؟"],["Samira","Ich möchte nach dem Studium in Deutschland arbeiten. Mein Ziel ist es, Softwareentwicklerin zu werden.","After my studies I want to work in Germany. My goal is to become a software developer.","أريد العمل في ألمانيا بعد الدراسة. هدفي أن أصبح مطورة برمجيات."],["Yannick","Und was träumst du außerdem?","And what do you dream of besides?","وبماذا تحلمين أيضًا؟"],["Samira","Ich träume davon, eines Tages eine eigene Firma zu gründen.","I dream of founding my own company one day.","أحلم بتأسيس شركتي الخاصة يومًا ما."],["Yannick","Das klingt mutig! Hast du schon etwas geplant?","That sounds brave! Have you planned anything yet?","يبدو ذلك شجاعًا! هل خططتِ لشيء؟"],["Samira","Ich habe vor, zuerst ein paar Jahre Erfahrung zu sammeln. Wenn alles klappt, fange ich in zehn Jahren an.","I intend to gather a few years of experience first. If everything works out, I will start in ten years.","أنوي أن أكتسب خبرة بضع سنوات أولًا. إذا سار كل شيء جيدًا سأبدأ بعد عشر سنوات."]],"multipleChoice":[[["How do you say what your goal is?","كيف تقول ما هدفك؟"],["Mein Auto ist rot, …","Meine Tasche ist schwer, …","Mein Ziel ist es, …","Mein Tag war lang, …"],2],[["What is Samira’s dream?","ما حلم Samira؟"],["ein Haus kaufen","eine eigene Firma gründen","ein Buch schreiben","nach Amerika ziehen"],1],[["What does she plan to do first?","ماذا تخطط أن تفعل أولًا؟"],["Erfahrung sammeln","sofort gründen","aufhören zu arbeiten","reisen"],0]],"reorder":[[["Mein","Ziel","ist","es","Softwareentwicklerin","zu","werden"],"My goal is to become a software developer.","هدفي أن أصبح مطورة برمجيات."],[["Ich","träume","davon","eine","eigene","Firma","zu","gründen"],"I dream of founding my own company.","أحلم بتأسيس شركتي الخاصة."],[["Wenn","alles","klappt","fange","ich","in","zehn","Jahren","an"],"If everything works out I will start in ten years.","إذا سار كل شيء جيدًا سأبدأ بعد عشر سنوات."]],"say":[["Mein Ziel ist es, Ingenieurin zu werden.","Mein Ziel ist es Ingenieurin zu werden"],["Ich träume davon, zu reisen.","Ich träume davon zu reisen"],["Das wäre ein Traum!","Das wäre ein Traum"]]};</script>
   <script src="common.js"></script>
-  <script>window.PAGE_TEXT = {"en":{"soon":"This lesson is coming soon."},"ar":{"soon":"هذا الدرس قادم قريبًا."}}; applyMeta(window.PAGE_TEXT);</script>
+  <script src="conversation.js" defer></script>
+  <script type="module" src="progress.js"></script>
   <script src="../main.js" defer></script>
 </head>
 <body>
@@ -36,8 +37,44 @@
 
   <main class="wrap lesson">
     <section>
-      <p class="note" data-i18n="soon">This lesson is coming soon.</p>
-      <div class="lessonnav"><a href="../levels/b1.html#conversation" data-i18n="to_level">Back</a></div>
+      <h2 data-i18n="h_phr">Key phrases</h2>
+      <div class="tablewrap">
+        <table class="pron">
+          <thead><tr><th data-i18n="th_de">German</th><th data-i18n="th_mean">Meaning</th></tr></thead>
+          <tbody id="rows"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section>
+      <h2 data-i18n="h_model">Model dialogue</h2>
+      <p data-i18n="model_hint">Listen to the dialogue, then show the text and its translation.</p>
+      <div id="dialogue"></div>
+    </section>
+
+    <section>
+      <h2 data-i18n="h_mc">Choose the reply</h2>
+      <div id="mc"></div>
+    </section>
+
+    <section>
+      <h2 data-i18n="h_ro">Put the words in order</h2>
+      <div id="ro"></div>
+    </section>
+
+    <section id="saysec">
+      <h2 data-i18n="h_say">Say it</h2>
+      <p data-i18n="say_hint">Listen, then press the microphone and say the phrase aloud.</p>
+      <div id="say"></div>
+    </section>
+
+    <section>
+      <div class="score" id="score"></div>
+      <p class="fb" id="saveStatus"></p>
+      <div class="lessonnav">
+        <a href="../levels/b1.html#conversation" data-i18n="to_level">Back</a>
+        <a class="btn dark" href="b1-conversation-6.html" data-i18n="next">Next lesson</a>
+      </div>
     </section>
   </main>
 

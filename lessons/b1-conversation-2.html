@@ -5,9 +5,10 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Giving your opinion – DeutschPfad</title>
   <link rel="stylesheet" href="../style.css">
-  <script>window.LESSON = {"meta":{"level":"b1","section":"conversation","n":2,"total":10,"titleEn":"Giving your opinion","titleAr":"إبداء الرأي"}};</script>
+  <script>window.LESSON = {"meta":{"level":"b1","section":"conversation","n":2,"total":10,"titleEn":"Giving your opinion","titleAr":"إبداء الرأي"},"voices":{"Clara":"f","Max":"m"},"phrases":[["Meiner Meinung nach …","In my opinion …","في رأيي …"],["Ich finde, dass …","I think that …","أرى أنّ …"],["Ich bin der Ansicht, dass …","I am of the opinion that …","أنا أرى أنّ …"],["Ich glaube, dass …","I believe that …","أعتقد أنّ …"],["Das stimmt (nicht).","That is (not) true.","هذا صحيح (غير صحيح)."],["Was meinst du dazu?","What do you think about it?","ما رأيك في ذلك؟"],["Einerseits …, andererseits …","On the one hand …, on the other hand …","من جهة …، ومن جهة أخرى …"]],"dialogue":[["Clara","Was meinst du zu Homeoffice, Max?","What do you think about working from home, Max?","ما رأيك في العمل من البيت يا Max؟"],["Max","Meiner Meinung nach hat es viele Vorteile. Man spart die Fahrzeit.","In my opinion it has many advantages. You save the travel time.","في رأيي له مزايا كثيرة. يوفّر وقت التنقل."],["Clara","Das stimmt. Aber ich finde, dass man den Kontakt zu den Kollegen verliert.","That is true. But I think you lose contact with colleagues.","هذا صحيح. لكنني أرى أنك تفقد التواصل مع الزملاء."],["Max","Einerseits ja, andererseits kann man ruhiger arbeiten.","On the one hand yes, on the other hand you can work more quietly.","من جهة نعم، ومن جهة أخرى يمكنك العمل بهدوء أكبر."],["Clara","Ich glaube, eine Mischung wäre ideal: zwei Tage zu Hause, drei im Büro.","I believe a mixture would be ideal: two days at home, three in the office.","أعتقد أن المزج بينهما مثالي: يومان في البيت وثلاثة في المكتب."],["Max","Da bin ich ganz deiner Meinung.","I completely agree with you.","أنا أوافقك تمامًا."]],"multipleChoice":[[["How do you introduce your opinion?","كيف تقدّم رأيك؟"],["Leider nicht …","Vielleicht morgen …","Auf Wiedersehen …","Meiner Meinung nach …"],3],[["How do you ask for someone’s opinion?","كيف تسأل عن رأي شخص؟"],["Wo wohnst du?","Wie spät ist es?","Was meinst du dazu?","Wer ist das?"],2],[["How do you say that you completely agree?","كيف تقول إنك موافق تمامًا؟"],["Das stimmt überhaupt nicht.","Da bin ich ganz deiner Meinung.","Ich weiß es nicht.","Ich bin dagegen."],1]],"reorder":[[["Meiner","Meinung","nach","hat","es","viele","Vorteile"],"In my opinion it has many advantages.","في رأيي له مزايا كثيرة."],[["Was","meinst","du","dazu"],"What do you think about it?","ما رأيك في ذلك؟"],[["Ich","finde","dass","man","Zeit","spart"],"I think that you save time.","أرى أنه يوفّر الوقت."]],"say":[["Meiner Meinung nach ist das richtig.","Meiner Meinung nach ist das richtig"],["Was meinst du dazu?","Was meinst du dazu"],["Da bin ich ganz deiner Meinung.","Da bin ich ganz deiner Meinung"]]};</script>
   <script src="common.js"></script>
-  <script>window.PAGE_TEXT = {"en":{"soon":"This lesson is coming soon."},"ar":{"soon":"هذا الدرس قادم قريبًا."}}; applyMeta(window.PAGE_TEXT);</script>
+  <script src="conversation.js" defer></script>
+  <script type="module" src="progress.js"></script>
   <script src="../main.js" defer></script>
 </head>
 <body>
@@ -36,8 +37,44 @@
 
   <main class="wrap lesson">
     <section>
-      <p class="note" data-i18n="soon">This lesson is coming soon.</p>
-      <div class="lessonnav"><a href="../levels/b1.html#conversation" data-i18n="to_level">Back</a></div>
+      <h2 data-i18n="h_phr">Key phrases</h2>
+      <div class="tablewrap">
+        <table class="pron">
+          <thead><tr><th data-i18n="th_de">German</th><th data-i18n="th_mean">Meaning</th></tr></thead>
+          <tbody id="rows"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section>
+      <h2 data-i18n="h_model">Model dialogue</h2>
+      <p data-i18n="model_hint">Listen to the dialogue, then show the text and its translation.</p>
+      <div id="dialogue"></div>
+    </section>
+
+    <section>
+      <h2 data-i18n="h_mc">Choose the reply</h2>
+      <div id="mc"></div>
+    </section>
+
+    <section>
+      <h2 data-i18n="h_ro">Put the words in order</h2>
+      <div id="ro"></div>
+    </section>
+
+    <section id="saysec">
+      <h2 data-i18n="h_say">Say it</h2>
+      <p data-i18n="say_hint">Listen, then press the microphone and say the phrase aloud.</p>
+      <div id="say"></div>
+    </section>
+
+    <section>
+      <div class="score" id="score"></div>
+      <p class="fb" id="saveStatus"></p>
+      <div class="lessonnav">
+        <a href="../levels/b1.html#conversation" data-i18n="to_level">Back</a>
+        <a class="btn dark" href="b1-conversation-3.html" data-i18n="next">Next lesson</a>
+      </div>
     </section>
   </main>
 

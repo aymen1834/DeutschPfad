@@ -1,0 +1,172 @@
+{
+ "voices": {
+  "Nora": "f",
+  "Hamza": "m"
+ },
+ "vocab": [
+  [
+   "der Umzug",
+   "the move",
+   "الانتقال"
+  ],
+  [
+   "der Karton",
+   "the cardboard box",
+   "الصندوق الكرتوني"
+  ],
+  [
+   "der Möbelwagen",
+   "the removal van",
+   "شاحنة الأثاث"
+  ],
+  [
+   "die Miete",
+   "the rent",
+   "الإيجار"
+  ],
+  [
+   "die Kaution",
+   "the deposit",
+   "مبلغ التأمين"
+  ],
+  [
+   "der Mietvertrag",
+   "the rental contract",
+   "عقد الإيجار"
+  ],
+  [
+   "der Vermieter",
+   "the landlord",
+   "المؤجّر"
+  ],
+  [
+   "einziehen",
+   "to move in",
+   "ينتقل إلى مسكن"
+  ],
+  [
+   "ausziehen",
+   "to move out",
+   "ينتقل من مسكن"
+  ],
+  [
+   "renovieren",
+   "to renovate",
+   "يجدّد"
+  ],
+  [
+   "die Nachbarn",
+   "the neighbours",
+   "الجيران"
+  ]
+ ],
+ "dialogue": [
+  [
+   "Nora",
+   "Ich habe gehört, du ziehst um, Hamza.",
+   "I heard you are moving, Hamza.",
+   "سمعت أنك ستنتقل يا Hamza."
+  ],
+  [
+   "Hamza",
+   "Ja, am ersten Mai ziehe ich in eine größere Wohnung.",
+   "Yes, on the first of May I am moving into a bigger flat.",
+   "نعم، في الأول من مايو أنتقل إلى شقة أكبر."
+  ],
+  [
+   "Nora",
+   "Hast du schon alles gepackt?",
+   "Have you packed everything yet?",
+   "هل حزمت كل شيء؟"
+  ],
+  [
+   "Hamza",
+   "Noch nicht. Ich habe erst zehn Kartons gefüllt. Am Samstag kommt ein Freund und hilft mir.",
+   "Not yet. I have only filled ten boxes. On Saturday a friend is coming to help me.",
+   "ليس بعد. ملأت عشرة صناديق فقط. يوم السبت يأتي صديق ليساعدني."
+  ],
+  [
+   "Nora",
+   "Brauchst du einen Möbelwagen?",
+   "Do you need a removal van?",
+   "هل تحتاج إلى شاحنة أثاث؟"
+  ],
+  [
+   "Hamza",
+   "Ja, ich habe schon einen gemietet. Er kostet achtzig Euro für den Tag.",
+   "Yes, I have already hired one. It costs eighty euros for the day.",
+   "نعم، استأجرت واحدة. تكلّف ثمانين يورو لليوم."
+  ],
+  [
+   "Nora",
+   "Und die alte Wohnung?",
+   "And the old flat?",
+   "وماذا عن الشقة القديمة؟"
+  ],
+  [
+   "Hamza",
+   "Die muss ich noch renovieren, sonst bekomme ich die Kaution nicht zurück.",
+   "I still have to renovate it, otherwise I will not get the deposit back.",
+   "يجب أن أجدّدها بعد، وإلا لن أسترد مبلغ التأمين."
+  ]
+ ],
+ "dictation": [
+  [
+   "Ich ziehe am ersten Mai um.",
+   "Ich ziehe am ersten Mai um"
+  ],
+  [
+   "Ich habe zehn Kartons gepackt.",
+   "Ich habe zehn Kartons gepackt"
+  ],
+  [
+   "Ich habe einen Möbelwagen gemietet.",
+   "Ich habe einen Möbelwagen gemietet"
+  ],
+  [
+   "Ich bekomme die Kaution zurück.",
+   "Ich bekomme die Kaution zurück"
+  ]
+ ],
+ "multipleChoice": [
+  [
+   [
+    "When is Hamza moving?",
+    "متى سينتقل Hamza؟"
+   ],
+   [
+    "am ersten Juni",
+    "am ersten Mai",
+    "am Samstag",
+    "nächsten Monat"
+   ],
+   1
+  ],
+  [
+   [
+    "What does he hire for the move?",
+    "ماذا يستأجر للانتقال؟"
+   ],
+   [
+    "einen Möbelwagen",
+    "ein Auto",
+    "einen Bus",
+    "ein Zimmer"
+   ],
+   0
+  ],
+  [
+   [
+    "Why must he renovate the old flat?",
+    "لماذا يجب أن يجدّد الشقة القديمة؟"
+   ],
+   [
+    "Sonst zahlt er mehr Miete.",
+    "Der Vermieter will es.",
+    "Die Nachbarn beschweren sich.",
+    "Sonst bekommt er die Kaution nicht zurück."
+   ],
+   3
+  ]
+ ]
+}

@@ -1,0 +1,173 @@
+{
+ "voices": {
+  "Clara": "f",
+  "Max": "m"
+ },
+ "phrases": [
+  [
+   "Meiner Meinung nach …",
+   "In my opinion …",
+   "في رأيي …"
+  ],
+  [
+   "Ich finde, dass …",
+   "I think that …",
+   "أرى أنّ …"
+  ],
+  [
+   "Ich bin der Ansicht, dass …",
+   "I am of the opinion that …",
+   "أنا أرى أنّ …"
+  ],
+  [
+   "Ich glaube, dass …",
+   "I believe that …",
+   "أعتقد أنّ …"
+  ],
+  [
+   "Das stimmt (nicht).",
+   "That is (not) true.",
+   "هذا صحيح (غير صحيح)."
+  ],
+  [
+   "Was meinst du dazu?",
+   "What do you think about it?",
+   "ما رأيك في ذلك؟"
+  ],
+  [
+   "Einerseits …, andererseits …",
+   "On the one hand …, on the other hand …",
+   "من جهة …، ومن جهة أخرى …"
+  ]
+ ],
+ "dialogue": [
+  [
+   "Clara",
+   "Was meinst du zu Homeoffice, Max?",
+   "What do you think about working from home, Max?",
+   "ما رأيك في العمل من البيت يا Max؟"
+  ],
+  [
+   "Max",
+   "Meiner Meinung nach hat es viele Vorteile. Man spart die Fahrzeit.",
+   "In my opinion it has many advantages. You save the travel time.",
+   "في رأيي له مزايا كثيرة. يوفّر وقت التنقل."
+  ],
+  [
+   "Clara",
+   "Das stimmt. Aber ich finde, dass man den Kontakt zu den Kollegen verliert.",
+   "That is true. But I think you lose contact with colleagues.",
+   "هذا صحيح. لكنني أرى أنك تفقد التواصل مع الزملاء."
+  ],
+  [
+   "Max",
+   "Einerseits ja, andererseits kann man ruhiger arbeiten.",
+   "On the one hand yes, on the other hand you can work more quietly.",
+   "من جهة نعم، ومن جهة أخرى يمكنك العمل بهدوء أكبر."
+  ],
+  [
+   "Clara",
+   "Ich glaube, eine Mischung wäre ideal: zwei Tage zu Hause, drei im Büro.",
+   "I believe a mixture would be ideal: two days at home, three in the office.",
+   "أعتقد أن المزج بينهما مثالي: يومان في البيت وثلاثة في المكتب."
+  ],
+  [
+   "Max",
+   "Da bin ich ganz deiner Meinung.",
+   "I completely agree with you.",
+   "أنا أوافقك تمامًا."
+  ]
+ ],
+ "multipleChoice": [
+  [
+   [
+    "How do you introduce your opinion?",
+    "كيف تقدّم رأيك؟"
+   ],
+   [
+    "Leider nicht …",
+    "Vielleicht morgen …",
+    "Auf Wiedersehen …",
+    "Meiner Meinung nach …"
+   ],
+   3
+  ],
+  [
+   [
+    "How do you ask for someone’s opinion?",
+    "كيف تسأل عن رأي شخص؟"
+   ],
+   [
+    "Wo wohnst du?",
+    "Wie spät ist es?",
+    "Was meinst du dazu?",
+    "Wer ist das?"
+   ],
+   2
+  ],
+  [
+   [
+    "How do you say that you completely agree?",
+    "كيف تقول إنك موافق تمامًا؟"
+   ],
+   [
+    "Das stimmt überhaupt nicht.",
+    "Da bin ich ganz deiner Meinung.",
+    "Ich weiß es nicht.",
+    "Ich bin dagegen."
+   ],
+   1
+  ]
+ ],
+ "reorder": [
+  [
+   [
+    "Meiner",
+    "Meinung",
+    "nach",
+    "hat",
+    "es",
+    "viele",
+    "Vorteile"
+   ],
+   "In my opinion it has many advantages.",
+   "في رأيي له مزايا كثيرة."
+  ],
+  [
+   [
+    "Was",
+    "meinst",
+    "du",
+    "dazu"
+   ],
+   "What do you think about it?",
+   "ما رأيك في ذلك؟"
+  ],
+  [
+   [
+    "Ich",
+    "finde",
+    "dass",
+    "man",
+    "Zeit",
+    "spart"
+   ],
+   "I think that you save time.",
+   "أرى أنه يوفّر الوقت."
+  ]
+ ],
+ "say": [
+  [
+   "Meiner Meinung nach ist das richtig.",
+   "Meiner Meinung nach ist das richtig"
+  ],
+  [
+   "Was meinst du dazu?",
+   "Was meinst du dazu"
+  ],
+  [
+   "Da bin ich ganz deiner Meinung.",
+   "Da bin ich ganz deiner Meinung"
+  ]
+ ]
+}

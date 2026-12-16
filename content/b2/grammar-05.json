@@ -1,0 +1,167 @@
+{
+ "explanation": [
+  [
+   "Nominalisation turns verbs and adjectives into nouns. It is typical of formal and academic German: entscheiden → die Entscheidung, lösen → die Lösung, schwierig → die Schwierigkeit.",
+   "التسمية (Nominalisierung) تحوّل الأفعال والصفات إلى أسماء. وهي نموذجية للألمانية الرسمية والأكاديمية: entscheiden ← die Entscheidung، lösen ← die Lösung، schwierig ← die Schwierigkeit."
+  ],
+  [
+   "Common patterns: verb stem + -ung (feminine): die Planung, die Lösung; infinitive as a neuter noun: das Lesen, das Lernen; adjective + -keit / -heit: die Schwierigkeit, die Freiheit; verb stem alone: der Besuch, der Anfang.",
+   "أنماط شائعة: جذر الفعل + ‑ung (مؤنث): die Planung وdie Lösung؛ المصدر كاسم محايد: das Lesen وdas Lernen؛ الصفة + ‑keit / ‑heit: die Schwierigkeit وdie Freiheit؛ الجذر وحده: der Besuch وder Anfang."
+  ],
+  [
+   "Compare verbal and nominal style: Weil die Preise gestiegen sind, … → Wegen der gestiegenen Preise …; Nachdem er angekommen war, … → Nach seiner Ankunft …. The nominal style is more compact, the verbal style is easier to read.",
+   "قارن الأسلوب الفعلي بالاسمي: Weil die Preise gestiegen sind, … ← Wegen der gestiegenen Preise …؛ Nachdem er angekommen war, … ← Nach seiner Ankunft …. الأسلوب الاسمي أكثر إيجازًا، والفعلي أسهل قراءة.",
+   "note"
+  ]
+ ],
+ "examples": [
+  [
+   "entscheiden → die Entscheidung",
+   "to decide → decision",
+   "يقرر ← قرار",
+   "Die Entscheidung fiel schwer."
+  ],
+  [
+   "lösen → die Lösung",
+   "to solve → solution",
+   "يحل ← حل",
+   "Wir suchen eine Lösung."
+  ],
+  [
+   "lernen → das Lernen",
+   "to learn → learning",
+   "يتعلم ← التعلم",
+   "Das Lernen macht Spaß."
+  ],
+  [
+   "schwierig → die Schwierigkeit",
+   "difficult → difficulty",
+   "صعب ← صعوبة",
+   "Die Schwierigkeit liegt in der Grammatik."
+  ],
+  [
+   "frei → die Freiheit",
+   "free → freedom",
+   "حر ← حرية",
+   "Freiheit ist wichtig."
+  ],
+  [
+   "besuchen → der Besuch",
+   "to visit → visit",
+   "يزور ← زيارة",
+   "Der Besuch war schön."
+  ],
+  [
+   "Verbalstil → Nominalstil",
+   "verbal → nominal style",
+   "أسلوب فعلي ← اسمي",
+   "Nachdem er angekommen war … → Nach seiner Ankunft …"
+  ]
+ ],
+ "multipleChoice": [
+  [
+   [
+    "Choose the correct word: entscheiden → die ___",
+    "اختر الكلمة الصحيحة: entscheiden → die ___"
+   ],
+   [
+    "Entscheidheit",
+    "Entscheidkeit",
+    "Entscheidlich",
+    "Entscheidung"
+   ],
+   3
+  ],
+  [
+   [
+    "Choose the correct word: schwierig → die ___",
+    "اختر الكلمة الصحيحة: schwierig → die ___"
+   ],
+   [
+    "Schwierigung",
+    "Schwierigheit",
+    "Schwierigkeit",
+    "Schwierigen"
+   ],
+   2
+  ],
+  [
+   [
+    "Choose the correct word: frei → die ___",
+    "اختر الكلمة الصحيحة: frei → die ___"
+   ],
+   [
+    "Freikeit",
+    "Freiheit",
+    "Freiung",
+    "Freien"
+   ],
+   1
+  ],
+  [
+   [
+    "Choose the correct word: lösen → die ___",
+    "اختر الكلمة الصحيحة: lösen → die ___"
+   ],
+   [
+    "Lösung",
+    "Löseheit",
+    "Lösekeit",
+    "Löslich"
+   ],
+   0
+  ],
+  [
+   [
+    "Choose the correct word: Weil die Preise gestiegen sind → ___ der gestiegenen Preise",
+    "اختر الكلمة الصحيحة: Weil die Preise gestiegen sind → ___ der gestiegenen Preise"
+   ],
+   [
+    "Obwohl",
+    "Damit",
+    "Nachdem",
+    "Wegen"
+   ],
+   3
+  ]
+ ],
+ "reorder": [
+  [
+   [
+    "Wegen",
+    "der",
+    "gestiegenen",
+    "Preise",
+    "bleiben",
+    "wir",
+    "zu",
+    "Hause"
+   ],
+   "Because of the higher prices we stay at home.",
+   "بسبب ارتفاع الأسعار نبقى في البيت."
+  ],
+  [
+   [
+    "Die",
+    "Entscheidung",
+    "fiel",
+    "uns",
+    "schwer"
+   ],
+   "The decision was hard for us.",
+   "كان القرار صعبًا علينا."
+  ],
+  [
+   [
+    "Nach",
+    "seiner",
+    "Ankunft",
+    "rief",
+    "er",
+    "an"
+   ],
+   "After his arrival he called.",
+   "بعد وصوله اتصل."
+  ]
+ ]
+}

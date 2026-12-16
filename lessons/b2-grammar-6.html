@@ -5,9 +5,10 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Complex connectors: indem, sodass, damit – DeutschPfad</title>
   <link rel="stylesheet" href="../style.css">
-  <script>window.LESSON = {"meta":{"level":"b2","section":"grammar","n":6,"total":10,"titleEn":"Complex connectors: indem, sodass, damit","titleAr":"أدوات ربط معقدة: indem وsodass وdamit"}};</script>
+  <script>window.LESSON = {"meta":{"level":"b2","section":"grammar","n":6,"total":10,"titleEn":"Complex connectors: indem, sodass, damit","titleAr":"أدوات ربط معقدة: indem وsodass وdamit"},"explanation":[["Indem (by …ing) describes the means or method: Er lernt Deutsch, indem er viel liest. The conjugated verb goes to the end of the clause.","تصف indem (بواسطة) الوسيلة أو الطريقة: Er lernt Deutsch, indem er viel liest. ويذهب الفعل المصرَّف إلى نهاية الجملة."],["Sodass (so that, with the result that) expresses a result: Es regnete stark, sodass die Straße überflutet war. Damit (so that, in order that) expresses a purpose and is used when the subjects differ: Ich spreche langsam, damit du mich verstehst.","تعبّر sodass (بحيث) عن نتيجة: Es regnete stark, sodass die Straße überflutet war. وتعبّر damit (كي) عن الغرض وتُستعمل عند اختلاف الفاعل: Ich spreche langsam, damit du mich verstehst."],["Damit or um … zu? With the same subject use um … zu: Ich lerne, um die Prüfung zu bestehen. With different subjects use damit: Ich erkläre es, damit du die Prüfung bestehst.","damit أم um … zu؟ مع الفاعل نفسه نستعمل um … zu: Ich lerne, um die Prüfung zu bestehen. ومع اختلاف الفاعل نستعمل damit: Ich erkläre es, damit du die Prüfung bestehst.","note"]],"examples":[["indem","by …ing (means)","بواسطة (الوسيلة)","Er lernt Deutsch, indem er viel liest."],["sodass","so that (result)","بحيث (نتيجة)","Es regnete stark, sodass die Straße überflutet war."],["damit","so that (purpose)","كي (غرض)","Ich spreche langsam, damit du mich verstehst."],["um … zu …","in order to (same subject)","من أجل (الفاعل نفسه)","Ich lerne, um die Prüfung zu bestehen."],["indem (2)","by doing","بواسطة","Man spart Energie, indem man das Licht ausschaltet."],["sodass (2)","with the result that","بحيث","Er sprach leise, sodass niemand ihn hörte."]],"multipleChoice":[[["Choose the correct word: Er lernt Deutsch, ___ er viel liest.","اختر الكلمة الصحيحة: Er lernt Deutsch, ___ er viel liest."],["indem","damit","sodass","obwohl"],0],[["Choose the correct word: Ich spreche langsam, ___ du mich verstehst.","اختر الكلمة الصحيحة: Ich spreche langsam, ___ du mich verstehst."],["indem","sodass","obwohl","damit"],3],[["Choose the correct word: Es regnete stark, ___ die Straße überflutet war.","اختر الكلمة الصحيحة: Es regnete stark, ___ die Straße überflutet war."],["damit","indem","sodass","obwohl"],2],[["Choose the correct word: Ich lerne, ___ die Prüfung zu bestehen. (same subject)","اختر الكلمة الصحيحة: Ich lerne, ___ die Prüfung zu bestehen. (same subject)"],["damit","um","indem","sodass"],1],[["Choose the correct word: Man spart Energie, ___ man das Licht ausschaltet.","اختر الكلمة الصحيحة: Man spart Energie, ___ man das Licht ausschaltet."],["indem","damit","sodass","dass"],0]],"reorder":[[["Er","lernt","Deutsch","indem","er","viel","liest"],"He learns German by reading a lot.","يتعلم الألمانية بالقراءة الكثيرة."],[["Ich","spreche","langsam","damit","du","mich","verstehst"],"I speak slowly so that you understand me.","أتحدث ببطء كي تفهمني."],[["Es","regnete","stark","sodass","die","Straße","überflutet","war"],"It rained so heavily that the street was flooded.","أمطرت بغزارة بحيث غرق الشارع."]]};</script>
   <script src="common.js"></script>
-  <script>window.PAGE_TEXT = {"en":{"soon":"This lesson is coming soon."},"ar":{"soon":"هذا الدرس قادم قريبًا."}}; applyMeta(window.PAGE_TEXT);</script>
+  <script src="grammar.js" defer></script>
+  <script type="module" src="progress.js"></script>
   <script src="../main.js" defer></script>
 </head>
 <body>
@@ -36,8 +37,32 @@
 
   <main class="wrap lesson">
     <section>
-      <p class="note" data-i18n="soon">This lesson is coming soon.</p>
-      <div class="lessonnav"><a href="../levels/b2.html#grammar" data-i18n="to_level">Back</a></div>
+      <h2 data-i18n="h_explain">Explanation</h2>
+      <div id="explain"></div>
+    </section>
+
+    <section>
+      <h2 data-i18n="h_examples">Examples</h2>
+      <div class="tablewrap">
+        <table class="pron">
+          <thead><tr><th data-i18n="th_de">German</th><th data-i18n="th_mean">Meaning</th><th data-i18n="th_ex">Example</th></tr></thead>
+          <tbody id="rows"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section>
+      <h2 data-i18n="h_exercises">Exercises</h2>
+      <h3 data-i18n="h_mc">Choose the correct answer</h3>
+      <div id="mc"></div>
+      <h3 data-i18n="h_ro">Put the words in order</h3>
+      <div id="ro"></div>
+      <div class="score" id="score"></div>
+      <p class="fb" id="saveStatus"></p>
+      <div class="lessonnav">
+        <a href="../levels/b2.html#grammar" data-i18n="to_level">Back</a>
+        <a class="btn dark" href="b2-grammar-7.html" data-i18n="next">Next lesson</a>
+      </div>
     </section>
   </main>
 

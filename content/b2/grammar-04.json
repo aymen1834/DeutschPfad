@@ -1,0 +1,165 @@
+{
+ "explanation": [
+  [
+   "Participles can be used like adjectives before a noun. The Partizip I (infinitive + -d) has an active, ongoing meaning: der schlafende Hund (the dog that is sleeping), das lachende Kind. The Partizip II has a passive or completed meaning: das gekochte Ei, die gelesene Zeitung.",
+   "يمكن استعمال المشتقات كالصفات قبل الاسم. Partizip I (المصدر + ‑d) له معنى فاعلي مستمر: der schlafende Hund (الكلب الذي ينام)، das lachende Kind. وPartizip II له معنى مبني للمجهول أو منتهٍ: das gekochte Ei، die gelesene Zeitung."
+  ],
+  [
+   "Like all adjectives they take endings: der laufende Motor, ein geschlossenes Fenster, die gestiegenen Preise. Partizip II of transitive verbs is passive; Partizip II of verbs with sein (gestiegen, gekommen) is active and completed.",
+   "وتأخذ نهايات كسائر الصفات: der laufende Motor وein geschlossenes Fenster وdie gestiegenen Preise. وPartizip II للأفعال المتعدية مبني للمجهول، وللأفعال التي تأخذ sein (gestiegen وgekommen) فاعلي ومنتهٍ."
+  ],
+  [
+   "Participles replace relative clauses and are typical of formal, written German: Das Kind, das schläft, … → Das schlafende Kind …; Die Preise, die gestiegen sind, … → Die gestiegenen Preise …",
+   "تحلّ المشتقات محل الجمل الموصولة وهي نموذجية للألمانية الرسمية المكتوبة: Das Kind, das schläft, … ← Das schlafende Kind …؛ Die Preise, die gestiegen sind, … ← Die gestiegenen Preise …",
+   "note"
+  ]
+ ],
+ "examples": [
+  [
+   "schlafend (Partizip I)",
+   "sleeping",
+   "نائم",
+   "Der schlafende Hund liegt im Garten."
+  ],
+  [
+   "lachend",
+   "laughing",
+   "ضاحك",
+   "Das lachende Kind spielt im Park."
+  ],
+  [
+   "gekocht (Partizip II)",
+   "cooked",
+   "مطبوخ",
+   "Ich esse ein gekochtes Ei."
+  ],
+  [
+   "gelesen",
+   "read",
+   "مقروء",
+   "Die gelesene Zeitung liegt dort."
+  ],
+  [
+   "gestiegen (mit sein)",
+   "risen (active, completed)",
+   "ارتفع (فاعلي)",
+   "Die gestiegenen Preise sind ein Problem."
+  ],
+  [
+   "geschlossen",
+   "closed",
+   "مغلق",
+   "Das geschlossene Fenster ist kalt."
+  ],
+  [
+   "Relativsatz → Partizip",
+   "relative clause → participle",
+   "جملة موصولة ← مشتق",
+   "das Kind, das schläft → das schlafende Kind"
+  ]
+ ],
+ "multipleChoice": [
+  [
+   [
+    "Choose the correct word: Der ___ Hund liegt im Garten. (schlafen, Partizip I)",
+    "اختر الكلمة الصحيحة: Der ___ Hund liegt im Garten. (schlafen, Partizip I)"
+   ],
+   [
+    "geschlafene",
+    "schlafene",
+    "schlafende",
+    "schlafte"
+   ],
+   2
+  ],
+  [
+   [
+    "Choose the correct word: Ich esse ein ___ Ei. (kochen, Partizip II)",
+    "اختر الكلمة الصحيحة: Ich esse ein ___ Ei. (kochen, Partizip II)"
+   ],
+   [
+    "kochendes",
+    "gekochtes",
+    "gekochten",
+    "kochtes"
+   ],
+   1
+  ],
+  [
+   [
+    "Choose the correct word: Die ___ Zeitung liegt dort. (lesen, Partizip II)",
+    "اختر الكلمة الصحيحة: Die ___ Zeitung liegt dort. (lesen, Partizip II)"
+   ],
+   [
+    "gelesene",
+    "lesende",
+    "gelesende",
+    "lesene"
+   ],
+   0
+  ],
+  [
+   [
+    "Choose the correct word: Das ___ Kind spielt. (lachen, Partizip I)",
+    "اختر الكلمة الصحيحة: Das ___ Kind spielt. (lachen, Partizip I)"
+   ],
+   [
+    "gelachte",
+    "gelachene",
+    "lachte",
+    "lachende"
+   ],
+   3
+  ],
+  [
+   [
+    "Choose the correct word: Das Kind, das schläft = das ___ Kind.",
+    "اختر الكلمة الصحيحة: Das Kind, das schläft = das ___ Kind."
+   ],
+   [
+    "geschlafene",
+    "schlief",
+    "schlafende",
+    "schlafte"
+   ],
+   2
+  ]
+ ],
+ "reorder": [
+  [
+   [
+    "Der",
+    "schlafende",
+    "Hund",
+    "liegt",
+    "im",
+    "Garten"
+   ],
+   "The sleeping dog is lying in the garden.",
+   "الكلب النائم مستلقٍ في الحديقة."
+  ],
+  [
+   [
+    "Ich",
+    "esse",
+    "ein",
+    "gekochtes",
+    "Ei"
+   ],
+   "I am eating a boiled egg.",
+   "آكل بيضة مسلوقة."
+  ],
+  [
+   [
+    "Das",
+    "lachende",
+    "Kind",
+    "spielt",
+    "im",
+    "Park"
+   ],
+   "The laughing child is playing in the park.",
+   "الطفل الضاحك يلعب في الحديقة."
+  ]
+ ]
+}

@@ -5,9 +5,10 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Word order in complex sentences – DeutschPfad</title>
   <link rel="stylesheet" href="../style.css">
-  <script>window.LESSON = {"meta":{"level":"b2","section":"grammar","n":9,"total":10,"titleEn":"Word order in complex sentences","titleAr":"ترتيب الكلمات في الجمل المعقدة"}};</script>
+  <script>window.LESSON = {"meta":{"level":"b2","section":"grammar","n":9,"total":10,"titleEn":"Word order in complex sentences","titleAr":"ترتيب الكلمات في الجمل المعقدة"},"explanation":[["In complex sentences the position of the verb depends on the type of clause: main clause – verb in position 2; subordinate clause – verb at the end; if a subordinate clause comes first, the main clause begins with its verb (inversion).","في الجمل المركبة يتحدد موضع الفعل بنوع الجملة: الجملة الرئيسية – الفعل في الموضع الثاني؛ الجملة الفرعية – الفعل في النهاية؛ وإذا جاءت الفرعية أولًا بدأت الرئيسية بفعلها (قلب الترتيب)."],["In the middle field the neutral order is time – cause – manner – place (te-ka-mo-lo): Ich fahre morgen wegen der Arbeit mit dem Zug nach Berlin. Pronouns come before nouns: Ich gebe es dem Mann.","في الحقل الأوسط الترتيب المحايد هو: زمان – سبب – طريقة – مكان: Ich fahre morgen wegen der Arbeit mit dem Zug nach Berlin. والضمائر تسبق الأسماء: Ich gebe es dem Mann."],["Two verbs stand at the end of a subordinate clause: …, dass er gestern gearbeitet hat. With a modal verb in the perfect the auxiliary stands before the double infinitive: …, weil er nicht hat kommen können.","يقف فعلان في نهاية الجملة الفرعية: …, dass er gestern gearbeitet hat. ومع فعل مساعد في الماضي التام يقف الفعل المساعد قبل المصدرين: …, weil er nicht hat kommen können.","note"]],"examples":[["Hauptsatz","main clause: verb in position 2","جملة رئيسية: الفعل ثانيًا","Ich bleibe zu Hause."],["Nebensatz","subordinate clause: verb at the end","جملة فرعية: الفعل في النهاية","…, weil ich krank bin."],["Nebensatz zuerst","subordinate clause first: inversion","الفرعية أولًا: قلب الترتيب","Weil ich krank bin, bleibe ich zu Hause."],["temporal – kausal – modal – lokal","time – cause – manner – place","زمان – سبب – طريقة – مكان","Ich fahre morgen wegen der Arbeit mit dem Zug nach Berlin."],["Pronomen vor Nomen","pronouns before nouns","الضمائر قبل الأسماء","Ich gebe es dem Mann."],["zwei Verben am Ende","two verbs at the end","فعلان في النهاية","Er sagt, dass er gestern gearbeitet hat."],["Ersatzinfinitiv","modal verb in the perfect","فعل مساعد في الماضي التام","…, weil er nicht hat kommen können."]],"multipleChoice":[[["Choose the correct sentence.","اختر الجملة الصحيحة."],["Weil ich krank bin, ich bleibe zu Hause.","Weil ich bin krank, bleibe ich zu Hause.","Weil bin ich krank, bleibe ich zu Hause.","Weil ich krank bin, bleibe ich zu Hause."],3],[["Choose the sentence in the neutral order (time – cause – manner – place).","اختر الجملة بالترتيب المحايد (زمان – سبب – طريقة – مكان)."],["Ich fahre nach Berlin mit dem Zug wegen der Arbeit morgen.","Ich fahre mit dem Zug morgen nach Berlin wegen der Arbeit.","Ich fahre morgen wegen der Arbeit mit dem Zug nach Berlin.","Ich fahre wegen der Arbeit nach Berlin morgen mit dem Zug."],2],[["Choose the correct sentence.","اختر الجملة الصحيحة."],["Ich gebe dem Mann es.","Ich gebe es dem Mann.","Ich es gebe dem Mann.","Ich gebe dem es Mann."],1],[["Choose the correct word: Er sagt, dass er gestern ___.","اختر الكلمة الصحيحة: Er sagt, dass er gestern ___."],["gearbeitet hat","hat gearbeitet","gearbeitet","hat gestern"],0],[["Choose the correct word: Er kam nicht, weil er nicht ___.","اختر الكلمة الصحيحة: Er kam nicht, weil er nicht ___."],["kommen können hat","kommen hat können","hat können kommen","hat kommen können"],3]],"reorder":[[["Weil","ich","krank","bin","bleibe","ich","zu","Hause"],"Because I am ill I stay at home.","لأنني مريض أبقى في البيت."],[["Ich","fahre","morgen","mit","dem","Zug","nach","Berlin"],"I am going to Berlin by train tomorrow.","سأسافر غدًا بالقطار إلى برلين."],[["Er","sagt","dass","er","gestern","gearbeitet","hat"],"He says that he worked yesterday.","يقول إنه عمل أمس."]]};</script>
   <script src="common.js"></script>
-  <script>window.PAGE_TEXT = {"en":{"soon":"This lesson is coming soon."},"ar":{"soon":"هذا الدرس قادم قريبًا."}}; applyMeta(window.PAGE_TEXT);</script>
+  <script src="grammar.js" defer></script>
+  <script type="module" src="progress.js"></script>
   <script src="../main.js" defer></script>
 </head>
 <body>
@@ -36,8 +37,32 @@
 
   <main class="wrap lesson">
     <section>
-      <p class="note" data-i18n="soon">This lesson is coming soon.</p>
-      <div class="lessonnav"><a href="../levels/b2.html#grammar" data-i18n="to_level">Back</a></div>
+      <h2 data-i18n="h_explain">Explanation</h2>
+      <div id="explain"></div>
+    </section>
+
+    <section>
+      <h2 data-i18n="h_examples">Examples</h2>
+      <div class="tablewrap">
+        <table class="pron">
+          <thead><tr><th data-i18n="th_de">German</th><th data-i18n="th_mean">Meaning</th><th data-i18n="th_ex">Example</th></tr></thead>
+          <tbody id="rows"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section>
+      <h2 data-i18n="h_exercises">Exercises</h2>
+      <h3 data-i18n="h_mc">Choose the correct answer</h3>
+      <div id="mc"></div>
+      <h3 data-i18n="h_ro">Put the words in order</h3>
+      <div id="ro"></div>
+      <div class="score" id="score"></div>
+      <p class="fb" id="saveStatus"></p>
+      <div class="lessonnav">
+        <a href="../levels/b2.html#grammar" data-i18n="to_level">Back</a>
+        <a class="btn dark" href="b2-grammar-10.html" data-i18n="next">Next lesson</a>
+      </div>
     </section>
   </main>
 

@@ -5,9 +5,10 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Discussing a film or a book – DeutschPfad</title>
   <link rel="stylesheet" href="../style.css">
-  <script>window.LESSON = {"meta":{"level":"b1","section":"conversation","n":6,"total":10,"titleEn":"Discussing a film or a book","titleAr":"مناقشة فيلم أو كتاب"}};</script>
+  <script>window.LESSON = {"meta":{"level":"b1","section":"conversation","n":6,"total":10,"titleEn":"Discussing a film or a book","titleAr":"مناقشة فيلم أو كتاب"},"voices":{"Lara":"f","Daniel":"m"},"phrases":[["Hast du den Film schon gesehen?","Have you seen the film yet?","هل شاهدت الفيلم؟"],["Worum geht es in dem Buch?","What is the book about?","عمّ يتحدث الكتاب؟"],["Die Handlung ist spannend.","The plot is exciting.","الحبكة مشوّقة."],["Die Hauptfigur ist …","The main character is …","الشخصية الرئيسية هي …"],["Mir hat besonders gefallen, dass …","What I particularly liked was that …","أعجبني بشكل خاص أنّ …"],["Das Ende war überraschend.","The ending was surprising.","كانت النهاية مفاجئة."],["Ich kann es nur empfehlen.","I can only recommend it.","لا أستطيع إلا أن أنصح به."]],"dialogue":[["Lara","Hast du den neuen Film schon gesehen, Daniel?","Have you seen the new film yet, Daniel?","هل شاهدت الفيلم الجديد يا Daniel؟"],["Daniel","Ja, gestern Abend. Er handelt von einer Familie, die ihre Heimat verlassen muss.","Yes, yesterday evening. It is about a family that has to leave its homeland.","نعم، أمس مساءً. يدور حول عائلة يجب أن تترك وطنها."],["Lara","Wie fandest du ihn?","How did you find it?","كيف وجدته؟"],["Daniel","Die Handlung ist sehr spannend, und mir hat besonders gefallen, dass die Hauptfigur so mutig ist.","The plot is very exciting and what I particularly liked was that the main character is so brave.","الحبكة مشوّقة جدًا، وأعجبني بشكل خاص أن الشخصية الرئيسية شجاعة جدًا."],["Lara","Und das Ende?","And the ending?","وماذا عن النهاية؟"],["Daniel","Das Ende war überraschend. Ich kann den Film nur empfehlen.","The ending was surprising. I can only recommend the film.","كانت النهاية مفاجئة. أنصح بالفيلم بشدة."],["Lara","Dann schaue ich ihn mir am Wochenende an.","Then I will watch it at the weekend.","إذن سأشاهده في عطلة نهاية الأسبوع."]],"multipleChoice":[[["What is the film about?","عمّ يدور الفيلم؟"],["ein Fußballspiel","eine Reise zum Mond","einen Koch","eine Familie, die ihre Heimat verlassen muss"],3],[["What did Daniel particularly like?","ما الذي أعجب Daniel بشكل خاص؟"],["Die Musik ist laut.","Der Film ist kurz.","Die Hauptfigur ist mutig.","Der Film ist lustig."],2],[["How do you recommend something?","كيف توصي بشيء؟"],["Ich kann es nicht lesen.","Ich kann es nur empfehlen.","Ich habe es verloren.","Ich weiß nicht, wo es ist."],1]],"reorder":[[["Hast","du","den","Film","schon","gesehen"],"Have you seen the film yet?","هل شاهدت الفيلم؟"],[["Die","Handlung","ist","sehr","spannend"],"The plot is very exciting.","الحبكة مشوّقة جدًا."],[["Das","Ende","war","überraschend"],"The ending was surprising.","كانت النهاية مفاجئة."]],"say":[["Hast du den Film schon gesehen?","Hast du den Film schon gesehen"],["Die Handlung ist sehr spannend.","Die Handlung ist sehr spannend"],["Ich kann es nur empfehlen.","Ich kann es nur empfehlen"]]};</script>
   <script src="common.js"></script>
-  <script>window.PAGE_TEXT = {"en":{"soon":"This lesson is coming soon."},"ar":{"soon":"هذا الدرس قادم قريبًا."}}; applyMeta(window.PAGE_TEXT);</script>
+  <script src="conversation.js" defer></script>
+  <script type="module" src="progress.js"></script>
   <script src="../main.js" defer></script>
 </head>
 <body>
@@ -36,8 +37,44 @@
 
   <main class="wrap lesson">
     <section>
-      <p class="note" data-i18n="soon">This lesson is coming soon.</p>
-      <div class="lessonnav"><a href="../levels/b1.html#conversation" data-i18n="to_level">Back</a></div>
+      <h2 data-i18n="h_phr">Key phrases</h2>
+      <div class="tablewrap">
+        <table class="pron">
+          <thead><tr><th data-i18n="th_de">German</th><th data-i18n="th_mean">Meaning</th></tr></thead>
+          <tbody id="rows"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section>
+      <h2 data-i18n="h_model">Model dialogue</h2>
+      <p data-i18n="model_hint">Listen to the dialogue, then show the text and its translation.</p>
+      <div id="dialogue"></div>
+    </section>
+
+    <section>
+      <h2 data-i18n="h_mc">Choose the reply</h2>
+      <div id="mc"></div>
+    </section>
+
+    <section>
+      <h2 data-i18n="h_ro">Put the words in order</h2>
+      <div id="ro"></div>
+    </section>
+
+    <section id="saysec">
+      <h2 data-i18n="h_say">Say it</h2>
+      <p data-i18n="say_hint">Listen, then press the microphone and say the phrase aloud.</p>
+      <div id="say"></div>
+    </section>
+
+    <section>
+      <div class="score" id="score"></div>
+      <p class="fb" id="saveStatus"></p>
+      <div class="lessonnav">
+        <a href="../levels/b1.html#conversation" data-i18n="to_level">Back</a>
+        <a class="btn dark" href="b1-conversation-7.html" data-i18n="next">Next lesson</a>
+      </div>
     </section>
   </main>
 

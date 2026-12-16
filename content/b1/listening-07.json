@@ -1,0 +1,160 @@
+{
+ "voices": {
+  "Amira": "f",
+  "Paul": "m"
+ },
+ "vocab": [
+  [
+   "die Kultur",
+   "the culture",
+   "الثقافة"
+  ],
+  [
+   "die Tradition",
+   "the tradition",
+   "التقليد"
+  ],
+  [
+   "das Fest",
+   "the festival / celebration",
+   "الاحتفال / العيد"
+  ],
+  [
+   "der Brauch",
+   "the custom",
+   "العادة"
+  ],
+  [
+   "feiern",
+   "to celebrate",
+   "يحتفل"
+  ],
+  [
+   "Weihnachten",
+   "Christmas",
+   "عيد الميلاد"
+  ],
+  [
+   "der Ramadan",
+   "Ramadan",
+   "رمضان"
+  ],
+  [
+   "die Hochzeit",
+   "the wedding",
+   "الزفاف"
+  ],
+  [
+   "typisch",
+   "typical",
+   "نموذجي / مميز"
+  ],
+  [
+   "die Gastfreundschaft",
+   "hospitality",
+   "الضيافة"
+  ],
+  [
+   "der Karneval",
+   "the carnival",
+   "الكرنفال"
+  ]
+ ],
+ "dialogue": [
+  [
+   "Paul",
+   "Wie feiert ihr in Algerien eigentlich Hochzeiten, Amira?",
+   "How do you actually celebrate weddings in Algeria, Amira?",
+   "كيف تحتفلون بالأعراس في الجزائر يا Amira؟"
+  ],
+  [
+   "Amira",
+   "Meistens mit einer großen Feier, zu der die ganze Familie kommt.",
+   "Mostly with a big celebration to which the whole family comes.",
+   "غالبًا باحتفال كبير تأتي إليه العائلة كلها."
+  ],
+  [
+   "Paul",
+   "Und was ist typisch für eine Hochzeit bei euch?",
+   "And what is typical of a wedding with you?",
+   "وما المميز في الزفاف عندكم؟"
+  ],
+  [
+   "Amira",
+   "Es gibt viel Musik, traditionelle Kleidung und natürlich viel Essen.",
+   "There is lots of music, traditional clothing and of course lots of food.",
+   "هناك موسيقى كثيرة وملابس تقليدية وبالطبع طعام كثير."
+  ],
+  [
+   "Paul",
+   "In Deutschland ist es etwas ruhiger. Oft gibt es nur ein Essen und einen Tanz.",
+   "In Germany it is somewhat quieter. Often there is only a meal and a dance.",
+   "في ألمانيا الأمر أهدأ قليلًا. غالبًا تكون هناك وجبة ورقصة فقط."
+  ],
+  [
+   "Amira",
+   "Gastfreundschaft ist bei uns sehr wichtig. Jeder Gast soll sich wohlfühlen.",
+   "Hospitality is very important with us. Every guest should feel at home.",
+   "الضيافة مهمة جدًا عندنا. يجب أن يشعر كل ضيف بالراحة."
+  ]
+ ],
+ "dictation": [
+  [
+   "Die ganze Familie kommt zur Feier.",
+   "Die ganze Familie kommt zur Feier"
+  ],
+  [
+   "Es gibt viel Musik und viel Essen.",
+   "Es gibt viel Musik und viel Essen"
+  ],
+  [
+   "Gastfreundschaft ist sehr wichtig.",
+   "Gastfreundschaft ist sehr wichtig"
+  ],
+  [
+   "In Deutschland ist es etwas ruhiger.",
+   "In Deutschland ist es etwas ruhiger"
+  ]
+ ],
+ "multipleChoice": [
+  [
+   [
+    "Who comes to a wedding in Algeria?",
+    "من يأتي إلى الزفاف في الجزائر؟"
+   ],
+   [
+    "nur die Eltern",
+    "nur Freunde",
+    "niemand",
+    "die ganze Familie"
+   ],
+   3
+  ],
+  [
+   [
+    "What is typical of the wedding?",
+    "ما المميز في الزفاف؟"
+   ],
+   [
+    "nur ein Essen",
+    "ein langer Vortrag",
+    "Musik, traditionelle Kleidung und Essen",
+    "viel Stille"
+   ],
+   2
+  ],
+  [
+   [
+    "How are German weddings described?",
+    "كيف وُصفت الأعراس الألمانية؟"
+   ],
+   [
+    "viel lauter",
+    "etwas ruhiger",
+    "viel größer",
+    "viel länger"
+   ],
+   1
+  ]
+ ]
+}

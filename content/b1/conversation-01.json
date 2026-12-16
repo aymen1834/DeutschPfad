@@ -1,0 +1,180 @@
+{
+ "voices": {
+  "Personalchefin": "f",
+  "Bewerber": "m"
+ },
+ "phrases": [
+  [
+   "Ich möchte mich um die Stelle als … bewerben.",
+   "I would like to apply for the position of …",
+   "أود التقدم لوظيفة …"
+  ],
+  [
+   "Ich verfüge über Erfahrung in …",
+   "I have experience in …",
+   "لدي خبرة في …"
+  ],
+  [
+   "Meine Stärken sind …",
+   "My strengths are …",
+   "نقاط قوتي هي …"
+  ],
+  [
+   "Ich bin sofort verfügbar.",
+   "I am available immediately.",
+   "أنا متاح فورًا."
+  ],
+  [
+   "Welche Aufgaben hätte ich?",
+   "What tasks would I have?",
+   "ما المهام التي سأقوم بها؟"
+  ],
+  [
+   "Wie sind die Arbeitszeiten?",
+   "What are the working hours?",
+   "ما ساعات العمل؟"
+  ],
+  [
+   "Ich freue mich auf Ihre Antwort.",
+   "I look forward to your reply.",
+   "أتطلع إلى ردكم."
+  ]
+ ],
+ "dialogue": [
+  [
+   "Personalchefin",
+   "Guten Tag, nehmen Sie bitte Platz. Sie möchten sich bei uns bewerben?",
+   "Good day, please take a seat. You would like to apply to us?",
+   "مرحبًا، تفضّل بالجلوس. هل تريد التقدم لدينا؟"
+  ],
+  [
+   "Bewerber",
+   "Ja, ich möchte mich um die Stelle als Projektmanager bewerben.",
+   "Yes, I would like to apply for the position of project manager.",
+   "نعم، أود التقدم لوظيفة مدير مشاريع."
+  ],
+  [
+   "Personalchefin",
+   "Welche Erfahrung bringen Sie mit?",
+   "What experience do you bring?",
+   "ما الخبرة التي تتمتع بها؟"
+  ],
+  [
+   "Bewerber",
+   "Ich verfüge über fünf Jahre Erfahrung in der Leitung von Teams.",
+   "I have five years of experience in leading teams.",
+   "لدي خمس سنوات من الخبرة في قيادة الفرق."
+  ],
+  [
+   "Personalchefin",
+   "Wann könnten Sie bei uns anfangen?",
+   "When could you start with us?",
+   "متى يمكنك أن تبدأ العمل لدينا؟"
+  ],
+  [
+   "Bewerber",
+   "Ich bin ab dem ersten Juli verfügbar. Welche Aufgaben hätte ich?",
+   "I am available from the first of July. What tasks would I have?",
+   "أنا متاح اعتبارًا من الأول من يوليو. ما المهام التي سأقوم بها؟"
+  ],
+  [
+   "Personalchefin",
+   "Sie würden Projekte planen und das Team koordinieren.",
+   "You would plan projects and coordinate the team.",
+   "ستخطط للمشاريع وتنسّق الفريق."
+  ]
+ ],
+ "multipleChoice": [
+  [
+   [
+    "How do you say that you want to apply for a job?",
+    "كيف تقول إنك تريد التقدم لوظيفة؟"
+   ],
+   [
+    "Ich möchte die Stelle verlassen.",
+    "Ich möchte die Stelle kündigen.",
+    "Ich möchte mich um die Stelle bewerben.",
+    "Ich möchte die Stelle verkaufen."
+   ],
+   2
+  ],
+  [
+   [
+    "How do you ask about the tasks?",
+    "كيف تسأل عن المهام؟"
+   ],
+   [
+    "Wo wohnen Sie?",
+    "Welche Aufgaben hätte ich?",
+    "Wie alt sind Sie?",
+    "Was kostet das?"
+   ],
+   1
+  ],
+  [
+   [
+    "How do you say that you can start immediately?",
+    "كيف تقول إنك تستطيع البدء فورًا؟"
+   ],
+   [
+    "Ich bin sofort verfügbar.",
+    "Ich bin sofort müde.",
+    "Ich habe keine Zeit.",
+    "Ich bin krank."
+   ],
+   0
+  ]
+ ],
+ "reorder": [
+  [
+   [
+    "Ich",
+    "möchte",
+    "mich",
+    "um",
+    "die",
+    "Stelle",
+    "bewerben"
+   ],
+   "I would like to apply for the position.",
+   "أود التقدم للوظيفة."
+  ],
+  [
+   [
+    "Welche",
+    "Aufgaben",
+    "hätte",
+    "ich"
+   ],
+   "What tasks would I have?",
+   "ما المهام التي سأقوم بها؟"
+  ],
+  [
+   [
+    "Ich",
+    "bin",
+    "ab",
+    "dem",
+    "ersten",
+    "Juli",
+    "verfügbar"
+   ],
+   "I am available from the first of July.",
+   "أنا متاح اعتبارًا من الأول من يوليو."
+  ]
+ ],
+ "say": [
+  [
+   "Ich möchte mich um die Stelle bewerben.",
+   "Ich möchte mich um die Stelle bewerben"
+  ],
+  [
+   "Welche Aufgaben hätte ich?",
+   "Welche Aufgaben hätte ich"
+  ],
+  [
+   "Ich bin sofort verfügbar.",
+   "Ich bin sofort verfügbar"
+  ]
+ ]
+}

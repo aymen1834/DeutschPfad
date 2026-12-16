@@ -5,9 +5,10 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Moving house – DeutschPfad</title>
   <link rel="stylesheet" href="../style.css">
-  <script>window.LESSON = {"meta":{"level":"b1","section":"listening","n":5,"total":10,"titleEn":"Moving house","titleAr":"الانتقال إلى منزل جديد"}};</script>
+  <script>window.LESSON = {"meta":{"level":"b1","section":"listening","n":5,"total":10,"titleEn":"Moving house","titleAr":"الانتقال إلى منزل جديد"},"voices":{"Nora":"f","Hamza":"m"},"vocab":[["der Umzug","the move","الانتقال"],["der Karton","the cardboard box","الصندوق الكرتوني"],["der Möbelwagen","the removal van","شاحنة الأثاث"],["die Miete","the rent","الإيجار"],["die Kaution","the deposit","مبلغ التأمين"],["der Mietvertrag","the rental contract","عقد الإيجار"],["der Vermieter","the landlord","المؤجّر"],["einziehen","to move in","ينتقل إلى مسكن"],["ausziehen","to move out","ينتقل من مسكن"],["renovieren","to renovate","يجدّد"],["die Nachbarn","the neighbours","الجيران"]],"dialogue":[["Nora","Ich habe gehört, du ziehst um, Hamza.","I heard you are moving, Hamza.","سمعت أنك ستنتقل يا Hamza."],["Hamza","Ja, am ersten Mai ziehe ich in eine größere Wohnung.","Yes, on the first of May I am moving into a bigger flat.","نعم، في الأول من مايو أنتقل إلى شقة أكبر."],["Nora","Hast du schon alles gepackt?","Have you packed everything yet?","هل حزمت كل شيء؟"],["Hamza","Noch nicht. Ich habe erst zehn Kartons gefüllt. Am Samstag kommt ein Freund und hilft mir.","Not yet. I have only filled ten boxes. On Saturday a friend is coming to help me.","ليس بعد. ملأت عشرة صناديق فقط. يوم السبت يأتي صديق ليساعدني."],["Nora","Brauchst du einen Möbelwagen?","Do you need a removal van?","هل تحتاج إلى شاحنة أثاث؟"],["Hamza","Ja, ich habe schon einen gemietet. Er kostet achtzig Euro für den Tag.","Yes, I have already hired one. It costs eighty euros for the day.","نعم، استأجرت واحدة. تكلّف ثمانين يورو لليوم."],["Nora","Und die alte Wohnung?","And the old flat?","وماذا عن الشقة القديمة؟"],["Hamza","Die muss ich noch renovieren, sonst bekomme ich die Kaution nicht zurück.","I still have to renovate it, otherwise I will not get the deposit back.","يجب أن أجدّدها بعد، وإلا لن أسترد مبلغ التأمين."]],"dictation":[["Ich ziehe am ersten Mai um.","Ich ziehe am ersten Mai um"],["Ich habe zehn Kartons gepackt.","Ich habe zehn Kartons gepackt"],["Ich habe einen Möbelwagen gemietet.","Ich habe einen Möbelwagen gemietet"],["Ich bekomme die Kaution zurück.","Ich bekomme die Kaution zurück"]],"multipleChoice":[[["When is Hamza moving?","متى سينتقل Hamza؟"],["am ersten Juni","am ersten Mai","am Samstag","nächsten Monat"],1],[["What does he hire for the move?","ماذا يستأجر للانتقال؟"],["einen Möbelwagen","ein Auto","einen Bus","ein Zimmer"],0],[["Why must he renovate the old flat?","لماذا يجب أن يجدّد الشقة القديمة؟"],["Sonst zahlt er mehr Miete.","Der Vermieter will es.","Die Nachbarn beschweren sich.","Sonst bekommt er die Kaution nicht zurück."],3]]};</script>
   <script src="common.js"></script>
-  <script>window.PAGE_TEXT = {"en":{"soon":"This lesson is coming soon."},"ar":{"soon":"هذا الدرس قادم قريبًا."}}; applyMeta(window.PAGE_TEXT);</script>
+  <script src="listening.js" defer></script>
+  <script type="module" src="progress.js"></script>
   <script src="../main.js" defer></script>
 </head>
 <body>
@@ -36,8 +37,36 @@
 
   <main class="wrap lesson">
     <section>
-      <p class="note" data-i18n="soon">This lesson is coming soon.</p>
-      <div class="lessonnav"><a href="../levels/b1.html#listening" data-i18n="to_level">Back</a></div>
+      <h2 data-i18n="h_vocab">Vocabulary</h2>
+      <div class="tablewrap">
+        <table class="pron">
+          <thead><tr><th data-i18n="th_de">German</th><th data-i18n="th_mean">Meaning</th></tr></thead>
+          <tbody id="rows"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section>
+      <h2 data-i18n="h_listen">Listen to the dialogue</h2>
+      <p data-i18n="listen_hint">Listen first without reading. Then show the text to check what you understood.</p>
+      <div id="dialogue"></div>
+    </section>
+
+    <section>
+      <h2 data-i18n="h_dict">Dictation</h2>
+      <p data-i18n="dict_hint">Listen and type what you hear.</p>
+      <div id="dict"></div>
+    </section>
+
+    <section>
+      <h2 data-i18n="h_mc">Comprehension</h2>
+      <div id="mc"></div>
+      <div class="score" id="score"></div>
+      <p class="fb" id="saveStatus"></p>
+      <div class="lessonnav">
+        <a href="../levels/b1.html#listening" data-i18n="to_level">Back</a>
+        <a class="btn dark" href="b1-listening-6.html" data-i18n="next">Next lesson</a>
+      </div>
     </section>
   </main>
 

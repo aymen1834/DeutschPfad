@@ -1,0 +1,171 @@
+{
+ "voices": {
+  "Gast": "m",
+  "Rezeption": "f"
+ },
+ "phrases": [
+  [
+   "Ich möchte mich beschweren.",
+   "I would like to complain.",
+   "أود تقديم شكوى."
+  ],
+  [
+   "Das Zimmer ist nicht sauber.",
+   "The room is not clean.",
+   "الغرفة ليست نظيفة."
+  ],
+  [
+   "Die Heizung funktioniert nicht.",
+   "The heating does not work.",
+   "التدفئة لا تعمل."
+  ],
+  [
+   "Das ist inakzeptabel.",
+   "That is unacceptable.",
+   "هذا غير مقبول."
+  ],
+  [
+   "Ich erwarte eine Lösung.",
+   "I expect a solution.",
+   "أتوقع حلًا."
+  ],
+  [
+   "Wir entschuldigen uns für die Unannehmlichkeiten.",
+   "We apologise for the inconvenience.",
+   "نعتذر عن الإزعاج."
+  ],
+  [
+   "Können Sie das bitte reparieren?",
+   "Can you repair that, please?",
+   "هل يمكنك إصلاح ذلك من فضلك؟"
+  ]
+ ],
+ "dialogue": [
+  [
+   "Gast",
+   "Guten Abend. Ich möchte mich über mein Zimmer beschweren.",
+   "Good evening. I would like to complain about my room.",
+   "مساء الخير. أود تقديم شكوى بخصوص غرفتي."
+  ],
+  [
+   "Rezeption",
+   "Das tut mir leid. Was ist das Problem?",
+   "I am sorry. What is the problem?",
+   "أنا آسفة. ما المشكلة؟"
+  ],
+  [
+   "Gast",
+   "Die Heizung funktioniert nicht, und es ist sehr kalt.",
+   "The heating does not work and it is very cold.",
+   "التدفئة لا تعمل والجو بارد جدًا."
+  ],
+  [
+   "Rezeption",
+   "Wir entschuldigen uns für die Unannehmlichkeiten. Ich schicke sofort einen Techniker.",
+   "We apologise for the inconvenience. I will send a technician immediately.",
+   "نعتذر عن الإزعاج. سأرسل فنيًا فورًا."
+  ],
+  [
+   "Gast",
+   "Und wenn er das Problem nicht lösen kann?",
+   "And if he cannot solve the problem?",
+   "وإذا لم يستطع حل المشكلة؟"
+  ],
+  [
+   "Rezeption",
+   "Dann geben wir Ihnen ein anderes Zimmer.",
+   "Then we will give you another room.",
+   "عندها نعطيك غرفة أخرى."
+  ]
+ ],
+ "multipleChoice": [
+  [
+   [
+    "How do you start a complaint?",
+    "كيف تبدأ شكوى؟"
+   ],
+   [
+    "Ich möchte mich beschweren.",
+    "Ich möchte bezahlen.",
+    "Ich möchte schlafen.",
+    "Ich möchte essen."
+   ],
+   0
+  ],
+  [
+   [
+    "What is the problem in the room?",
+    "ما المشكلة في الغرفة؟"
+   ],
+   [
+    "Das Fenster ist kaputt.",
+    "Es ist zu laut.",
+    "Das Bett fehlt.",
+    "Die Heizung funktioniert nicht."
+   ],
+   3
+  ],
+  [
+   [
+    "What does the receptionist offer if the repair fails?",
+    "ماذا تعرض موظفة الاستقبال إذا فشل الإصلاح؟"
+   ],
+   [
+    "einen Gutschein",
+    "eine Decke",
+    "ein anderes Zimmer",
+    "nichts"
+   ],
+   2
+  ]
+ ],
+ "reorder": [
+  [
+   [
+    "Ich",
+    "möchte",
+    "mich",
+    "über",
+    "mein",
+    "Zimmer",
+    "beschweren"
+   ],
+   "I would like to complain about my room.",
+   "أود تقديم شكوى بخصوص غرفتي."
+  ],
+  [
+   [
+    "Die",
+    "Heizung",
+    "funktioniert",
+    "nicht"
+   ],
+   "The heating does not work.",
+   "التدفئة لا تعمل."
+  ],
+  [
+   [
+    "Ich",
+    "erwarte",
+    "eine",
+    "Lösung"
+   ],
+   "I expect a solution.",
+   "أتوقع حلًا."
+  ]
+ ],
+ "say": [
+  [
+   "Ich möchte mich beschweren.",
+   "Ich möchte mich beschweren"
+  ],
+  [
+   "Die Heizung funktioniert nicht.",
+   "Die Heizung funktioniert nicht"
+  ],
+  [
+   "Das ist inakzeptabel.",
+   "Das ist inakzeptabel"
+  ]
+ ]
+}

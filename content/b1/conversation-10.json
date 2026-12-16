@@ -1,0 +1,169 @@
+{
+ "voices": {
+  "Anrufbeantworter": "f",
+  "Anrufer": "m"
+ },
+ "phrases": [
+  [
+   "Hier ist …",
+   "This is …",
+   "معك …"
+  ],
+  [
+   "Ich rufe an, weil …",
+   "I am calling because …",
+   "أتصل لأنّ …"
+  ],
+  [
+   "Bitte rufen Sie mich zurück.",
+   "Please call me back.",
+   "يرجى معاودة الاتصال بي."
+  ],
+  [
+   "Sie erreichen mich unter …",
+   "You can reach me at …",
+   "يمكنك الوصول إليّ على …"
+  ],
+  [
+   "Ich habe eine Frage zu …",
+   "I have a question about …",
+   "لدي سؤال بخصوص …"
+  ],
+  [
+   "Vielen Dank und einen schönen Tag!",
+   "Thank you and have a nice day!",
+   "شكرًا ويوم سعيد!"
+  ],
+  [
+   "Nach dem Signalton …",
+   "After the tone …",
+   "بعد سماع الإشارة …"
+  ]
+ ],
+ "dialogue": [
+  [
+   "Anrufbeantworter",
+   "Sie sind verbunden mit der Praxis Dr. Berger. Wir sind gerade nicht erreichbar. Bitte sprechen Sie nach dem Signalton.",
+   "You are connected to Dr Berger’s practice. We are not available at the moment. Please speak after the tone.",
+   "أنت على اتصال بعيادة الدكتور Berger. لسنا متاحين حاليًا. تحدّث من فضلك بعد سماع الإشارة."
+  ],
+  [
+   "Anrufer",
+   "Guten Tag, hier ist Karim Benali. Ich rufe an, weil ich einen Termin vereinbaren möchte.",
+   "Good day, this is Karim Benali. I am calling because I would like to arrange an appointment.",
+   "مرحبًا، معك Karim Benali. أتصل لأنني أريد تحديد موعد."
+  ],
+  [
+   "Anrufer",
+   "Ich habe seit einigen Tagen Rückenschmerzen.",
+   "I have had back pain for a few days.",
+   "أعاني من ألم في الظهر منذ بضعة أيام."
+  ],
+  [
+   "Anrufer",
+   "Bitte rufen Sie mich zurück. Sie erreichen mich unter null eins fünf eins, zwei drei vier fünf sechs.",
+   "Please call me back. You can reach me at zero one five one, two three four five six.",
+   "يرجى معاودة الاتصال بي. يمكنك الوصول إليّ على 0151 23456."
+  ],
+  [
+   "Anrufer",
+   "Vielen Dank und einen schönen Tag!",
+   "Thank you very much and have a nice day!",
+   "شكرًا جزيلًا ويوم سعيد!"
+  ]
+ ],
+ "multipleChoice": [
+  [
+   [
+    "Why does Karim call?",
+    "لماذا يتصل Karim؟"
+   ],
+   [
+    "Er möchte ein Rezept abholen.",
+    "Er möchte sich beschweren.",
+    "Er möchte einen Brief schicken.",
+    "Er möchte einen Termin vereinbaren."
+   ],
+   3
+  ],
+  [
+   [
+    "What is his problem?",
+    "ما مشكلته؟"
+   ],
+   [
+    "Kopfschmerzen",
+    "Fieber",
+    "Rückenschmerzen",
+    "Husten"
+   ],
+   2
+  ],
+  [
+   [
+    "How do you ask to be called back?",
+    "كيف تطلب معاودة الاتصال بك؟"
+   ],
+   [
+    "Ich habe mich verwählt.",
+    "Bitte rufen Sie mich zurück.",
+    "Bleiben Sie am Apparat.",
+    "Auf Wiederhören."
+   ],
+   1
+  ]
+ ],
+ "reorder": [
+  [
+   [
+    "Ich",
+    "rufe",
+    "an",
+    "weil",
+    "ich",
+    "einen",
+    "Termin",
+    "möchte"
+   ],
+   "I am calling because I would like an appointment.",
+   "أتصل لأنني أريد موعدًا."
+  ],
+  [
+   [
+    "Bitte",
+    "rufen",
+    "Sie",
+    "mich",
+    "zurück"
+   ],
+   "Please call me back.",
+   "يرجى معاودة الاتصال بي."
+  ],
+  [
+   [
+    "Sie",
+    "erreichen",
+    "mich",
+    "unter",
+    "dieser",
+    "Nummer"
+   ],
+   "You can reach me at this number.",
+   "يمكنك الوصول إليّ على هذا الرقم."
+  ]
+ ],
+ "say": [
+  [
+   "Hier ist Karim Benali.",
+   "Hier ist Karim Benali"
+  ],
+  [
+   "Ich rufe an, weil ich einen Termin möchte.",
+   "Ich rufe an weil ich einen Termin möchte"
+  ],
+  [
+   "Bitte rufen Sie mich zurück.",
+   "Bitte rufen Sie mich zurück"
+  ]
+ ]
+}

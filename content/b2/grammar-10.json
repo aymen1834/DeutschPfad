@@ -1,0 +1,169 @@
+{
+ "explanation": [
+  [
+   "Many formal expressions consist of a noun with a verb that has little meaning of its own: eine Entscheidung treffen (to make a decision), Rücksicht nehmen auf (to show consideration for), in Betracht ziehen (to consider). They are typical of written and official German.",
+   "كثير من التعابير الرسمية تتكون من اسم مع فعل قليل المعنى بذاته: eine Entscheidung treffen (يتخذ قرارًا)، Rücksicht nehmen auf (يراعي)، in Betracht ziehen (يأخذ في الاعتبار). وهي نموذجية للألمانية المكتوبة والرسمية."
+  ],
+  [
+   "The noun carries the meaning; the verb only shows tense and person: Er trifft eine Entscheidung. Many have a simple verb with the same meaning: eine Frage stellen = fragen, einen Vorschlag machen = vorschlagen.",
+   "الاسم يحمل المعنى، والفعل يبيّن الزمن والشخص فقط: Er trifft eine Entscheidung. ولكثير منها فعل بسيط بالمعنى نفسه: eine Frage stellen = fragen، einen Vorschlag machen = vorschlagen."
+  ],
+  [
+   "Learn them as fixed units, with article and preposition: Kritik üben an + Dativ, zur Verfügung stellen, in Kraft treten, in Frage stellen, zur Diskussion stehen.",
+   "تعلّمها وحداتٍ ثابتة مع الأداة وحرف الجر: Kritik üben an + Dativ وzur Verfügung stellen وin Kraft treten وin Frage stellen وzur Diskussion stehen.",
+   "note"
+  ]
+ ],
+ "examples": [
+  [
+   "eine Entscheidung treffen",
+   "to make a decision",
+   "يتخذ قرارًا",
+   "Wir müssen heute eine Entscheidung treffen."
+  ],
+  [
+   "eine Frage stellen",
+   "to ask a question",
+   "يطرح سؤالًا",
+   "Darf ich Ihnen eine Frage stellen?"
+  ],
+  [
+   "in Betracht ziehen",
+   "to take into consideration",
+   "يأخذ في الاعتبار",
+   "Wir ziehen Ihren Vorschlag in Betracht."
+  ],
+  [
+   "Rücksicht nehmen auf + Akk.",
+   "to show consideration for",
+   "يراعي",
+   "Er nimmt Rücksicht auf seine Kollegen."
+  ],
+  [
+   "zur Verfügung stellen",
+   "to make available",
+   "يضع تحت التصرف",
+   "Die Firma stellt ein Auto zur Verfügung."
+  ],
+  [
+   "in Kraft treten",
+   "to come into force",
+   "يدخل حيّز التنفيذ",
+   "Das Gesetz tritt am ersten Januar in Kraft."
+  ],
+  [
+   "Kritik üben an + Dat.",
+   "to criticise",
+   "ينتقد",
+   "Sie übt Kritik an der Regierung."
+  ]
+ ],
+ "multipleChoice": [
+  [
+   [
+    "Choose the correct word: Wir müssen heute eine Entscheidung ___.",
+    "اختر الكلمة الصحيحة: Wir müssen heute eine Entscheidung ___."
+   ],
+   [
+    "treffen",
+    "machen",
+    "geben",
+    "nehmen"
+   ],
+   0
+  ],
+  [
+   [
+    "Choose the correct word: Das Gesetz tritt am ersten Januar in ___.",
+    "اختر الكلمة الصحيحة: Das Gesetz tritt am ersten Januar in ___."
+   ],
+   [
+    "Macht",
+    "Gang",
+    "Wirkung",
+    "Kraft"
+   ],
+   3
+  ],
+  [
+   [
+    "Choose the correct word: Darf ich Ihnen eine Frage ___?",
+    "اختر الكلمة الصحيحة: Darf ich Ihnen eine Frage ___?"
+   ],
+   [
+    "legen",
+    "setzen",
+    "stellen",
+    "geben"
+   ],
+   2
+  ],
+  [
+   [
+    "Choose the correct word: Er nimmt ___ auf seine Kollegen.",
+    "اختر الكلمة الصحيحة: Er nimmt ___ auf seine Kollegen."
+   ],
+   [
+    "Rückblick",
+    "Rücksicht",
+    "Rücksage",
+    "Rückgang"
+   ],
+   1
+  ],
+  [
+   [
+    "Choose the correct word: Die Firma stellt ein Auto zur ___.",
+    "اختر الكلمة الصحيحة: Die Firma stellt ein Auto zur ___."
+   ],
+   [
+    "Verfügung",
+    "Verfassung",
+    "Verführung",
+    "Verfolgung"
+   ],
+   0
+  ]
+ ],
+ "reorder": [
+  [
+   [
+    "Wir",
+    "müssen",
+    "heute",
+    "eine",
+    "Entscheidung",
+    "treffen"
+   ],
+   "We have to make a decision today.",
+   "يجب أن نتخذ قرارًا اليوم."
+  ],
+  [
+   [
+    "Das",
+    "Gesetz",
+    "tritt",
+    "am",
+    "ersten",
+    "Januar",
+    "in",
+    "Kraft"
+   ],
+   "The law comes into force on the first of January.",
+   "يدخل القانون حيّز التنفيذ في الأول من يناير."
+  ],
+  [
+   [
+    "Die",
+    "Firma",
+    "stellt",
+    "ein",
+    "Auto",
+    "zur",
+    "Verfügung"
+   ],
+   "The company provides a car.",
+   "تضع الشركة سيارة تحت التصرف."
+  ]
+ ]
+}

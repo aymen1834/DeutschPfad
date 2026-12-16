@@ -5,9 +5,10 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Applying for a job – DeutschPfad</title>
   <link rel="stylesheet" href="../style.css">
-  <script>window.LESSON = {"meta":{"level":"b1","section":"conversation","n":1,"total":10,"titleEn":"Applying for a job","titleAr":"التقدم لوظيفة"}};</script>
+  <script>window.LESSON = {"meta":{"level":"b1","section":"conversation","n":1,"total":10,"titleEn":"Applying for a job","titleAr":"التقدم لوظيفة"},"voices":{"Personalchefin":"f","Bewerber":"m"},"phrases":[["Ich möchte mich um die Stelle als … bewerben.","I would like to apply for the position of …","أود التقدم لوظيفة …"],["Ich verfüge über Erfahrung in …","I have experience in …","لدي خبرة في …"],["Meine Stärken sind …","My strengths are …","نقاط قوتي هي …"],["Ich bin sofort verfügbar.","I am available immediately.","أنا متاح فورًا."],["Welche Aufgaben hätte ich?","What tasks would I have?","ما المهام التي سأقوم بها؟"],["Wie sind die Arbeitszeiten?","What are the working hours?","ما ساعات العمل؟"],["Ich freue mich auf Ihre Antwort.","I look forward to your reply.","أتطلع إلى ردكم."]],"dialogue":[["Personalchefin","Guten Tag, nehmen Sie bitte Platz. Sie möchten sich bei uns bewerben?","Good day, please take a seat. You would like to apply to us?","مرحبًا، تفضّل بالجلوس. هل تريد التقدم لدينا؟"],["Bewerber","Ja, ich möchte mich um die Stelle als Projektmanager bewerben.","Yes, I would like to apply for the position of project manager.","نعم، أود التقدم لوظيفة مدير مشاريع."],["Personalchefin","Welche Erfahrung bringen Sie mit?","What experience do you bring?","ما الخبرة التي تتمتع بها؟"],["Bewerber","Ich verfüge über fünf Jahre Erfahrung in der Leitung von Teams.","I have five years of experience in leading teams.","لدي خمس سنوات من الخبرة في قيادة الفرق."],["Personalchefin","Wann könnten Sie bei uns anfangen?","When could you start with us?","متى يمكنك أن تبدأ العمل لدينا؟"],["Bewerber","Ich bin ab dem ersten Juli verfügbar. Welche Aufgaben hätte ich?","I am available from the first of July. What tasks would I have?","أنا متاح اعتبارًا من الأول من يوليو. ما المهام التي سأقوم بها؟"],["Personalchefin","Sie würden Projekte planen und das Team koordinieren.","You would plan projects and coordinate the team.","ستخطط للمشاريع وتنسّق الفريق."]],"multipleChoice":[[["How do you say that you want to apply for a job?","كيف تقول إنك تريد التقدم لوظيفة؟"],["Ich möchte die Stelle verlassen.","Ich möchte die Stelle kündigen.","Ich möchte mich um die Stelle bewerben.","Ich möchte die Stelle verkaufen."],2],[["How do you ask about the tasks?","كيف تسأل عن المهام؟"],["Wo wohnen Sie?","Welche Aufgaben hätte ich?","Wie alt sind Sie?","Was kostet das?"],1],[["How do you say that you can start immediately?","كيف تقول إنك تستطيع البدء فورًا؟"],["Ich bin sofort verfügbar.","Ich bin sofort müde.","Ich habe keine Zeit.","Ich bin krank."],0]],"reorder":[[["Ich","möchte","mich","um","die","Stelle","bewerben"],"I would like to apply for the position.","أود التقدم للوظيفة."],[["Welche","Aufgaben","hätte","ich"],"What tasks would I have?","ما المهام التي سأقوم بها؟"],[["Ich","bin","ab","dem","ersten","Juli","verfügbar"],"I am available from the first of July.","أنا متاح اعتبارًا من الأول من يوليو."]],"say":[["Ich möchte mich um die Stelle bewerben.","Ich möchte mich um die Stelle bewerben"],["Welche Aufgaben hätte ich?","Welche Aufgaben hätte ich"],["Ich bin sofort verfügbar.","Ich bin sofort verfügbar"]]};</script>
   <script src="common.js"></script>
-  <script>window.PAGE_TEXT = {"en":{"soon":"This lesson is coming soon."},"ar":{"soon":"هذا الدرس قادم قريبًا."}}; applyMeta(window.PAGE_TEXT);</script>
+  <script src="conversation.js" defer></script>
+  <script type="module" src="progress.js"></script>
   <script src="../main.js" defer></script>
 </head>
 <body>
@@ -36,8 +37,44 @@
 
   <main class="wrap lesson">
     <section>
-      <p class="note" data-i18n="soon">This lesson is coming soon.</p>
-      <div class="lessonnav"><a href="../levels/b1.html#conversation" data-i18n="to_level">Back</a></div>
+      <h2 data-i18n="h_phr">Key phrases</h2>
+      <div class="tablewrap">
+        <table class="pron">
+          <thead><tr><th data-i18n="th_de">German</th><th data-i18n="th_mean">Meaning</th></tr></thead>
+          <tbody id="rows"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section>
+      <h2 data-i18n="h_model">Model dialogue</h2>
+      <p data-i18n="model_hint">Listen to the dialogue, then show the text and its translation.</p>
+      <div id="dialogue"></div>
+    </section>
+
+    <section>
+      <h2 data-i18n="h_mc">Choose the reply</h2>
+      <div id="mc"></div>
+    </section>
+
+    <section>
+      <h2 data-i18n="h_ro">Put the words in order</h2>
+      <div id="ro"></div>
+    </section>
+
+    <section id="saysec">
+      <h2 data-i18n="h_say">Say it</h2>
+      <p data-i18n="say_hint">Listen, then press the microphone and say the phrase aloud.</p>
+      <div id="say"></div>
+    </section>
+
+    <section>
+      <div class="score" id="score"></div>
+      <p class="fb" id="saveStatus"></p>
+      <div class="lessonnav">
+        <a href="../levels/b1.html#conversation" data-i18n="to_level">Back</a>
+        <a class="btn dark" href="b1-conversation-2.html" data-i18n="next">Next lesson</a>
+      </div>
     </section>
   </main>
 

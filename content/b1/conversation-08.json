@@ -1,0 +1,169 @@
+{
+ "voices": {
+  "Anna": "f",
+  "Ben": "m"
+ },
+ "phrases": [
+  [
+   "Da stimme ich dir zu.",
+   "I agree with you.",
+   "أوافقك على ذلك."
+  ],
+  [
+   "Das sehe ich genauso.",
+   "I see it the same way.",
+   "أرى الأمر نفسه."
+  ],
+  [
+   "Da hast du recht.",
+   "You are right.",
+   "معك حق."
+  ],
+  [
+   "Das sehe ich anders.",
+   "I see that differently.",
+   "أرى ذلك بشكل مختلف."
+  ],
+  [
+   "Da bin ich nicht sicher.",
+   "I am not sure about that.",
+   "لست متأكدًا من ذلك."
+  ],
+  [
+   "Das stimmt nur teilweise.",
+   "That is only partly true.",
+   "هذا صحيح جزئيًا فقط."
+  ],
+  [
+   "Ich bin dagegen.",
+   "I am against it.",
+   "أنا ضد ذلك."
+  ]
+ ],
+ "dialogue": [
+  [
+   "Anna",
+   "Ich finde, dass wir mehr Radwege in der Stadt brauchen.",
+   "I think we need more cycle paths in the city.",
+   "أرى أننا نحتاج إلى مزيد من مسارات الدراجات في المدينة."
+  ],
+  [
+   "Ben",
+   "Da stimme ich dir zu. Das ist gut für die Umwelt.",
+   "I agree with you. That is good for the environment.",
+   "أوافقك. هذا جيد للبيئة."
+  ],
+  [
+   "Anna",
+   "Und man spart Geld, weil man kein Auto braucht.",
+   "And you save money because you do not need a car.",
+   "ويوفّر المال لأنك لا تحتاج إلى سيارة."
+  ],
+  [
+   "Ben",
+   "Das stimmt nur teilweise. Im Winter und bei Regen fahren viele lieber mit dem Auto.",
+   "That is only partly true. In winter and when it rains many prefer to go by car.",
+   "هذا صحيح جزئيًا فقط. في الشتاء وعند المطر يفضّل كثيرون السيارة."
+  ],
+  [
+   "Anna",
+   "Da hast du recht. Aber mit einem Dach über dem Radweg wäre das kein Problem.",
+   "You are right there. But with a roof over the cycle path that would not be a problem.",
+   "معك حق. لكن مع سقف فوق مسار الدراجات لن تكون هذه مشكلة."
+  ],
+  [
+   "Ben",
+   "Das sehe ich anders. Das wäre zu teuer.",
+   "I see that differently. That would be too expensive.",
+   "أرى ذلك بشكل مختلف. سيكون ذلك غاليًا جدًا."
+  ]
+ ],
+ "multipleChoice": [
+  [
+   [
+    "How do you agree with someone?",
+    "كيف توافق شخصًا؟"
+   ],
+   [
+    "Das sehe ich anders.",
+    "Da stimme ich dir zu.",
+    "Ich bin dagegen.",
+    "Das stimmt nicht."
+   ],
+   1
+  ],
+  [
+   [
+    "How do you say that you disagree?",
+    "كيف تقول إنك لا توافق؟"
+   ],
+   [
+    "Das sehe ich anders.",
+    "Da hast du recht.",
+    "Das sehe ich genauso.",
+    "Ich bin deiner Meinung."
+   ],
+   0
+  ],
+  [
+   [
+    "What does Ben find too expensive?",
+    "ما الذي يراه Ben غاليًا جدًا؟"
+   ],
+   [
+    "ein Auto",
+    "ein Fahrrad",
+    "eine Busfahrkarte",
+    "ein Dach über dem Radweg"
+   ],
+   3
+  ]
+ ],
+ "reorder": [
+  [
+   [
+    "Da",
+    "stimme",
+    "ich",
+    "dir",
+    "zu"
+   ],
+   "I agree with you.",
+   "أوافقك على ذلك."
+  ],
+  [
+   [
+    "Das",
+    "sehe",
+    "ich",
+    "anders"
+   ],
+   "I see that differently.",
+   "أرى ذلك بشكل مختلف."
+  ],
+  [
+   [
+    "Das",
+    "stimmt",
+    "nur",
+    "teilweise"
+   ],
+   "That is only partly true.",
+   "هذا صحيح جزئيًا فقط."
+  ]
+ ],
+ "say": [
+  [
+   "Da stimme ich dir zu.",
+   "Da stimme ich dir zu"
+  ],
+  [
+   "Das sehe ich anders.",
+   "Das sehe ich anders"
+  ],
+  [
+   "Da hast du recht.",
+   "Da hast du recht"
+  ]
+ ]
+}

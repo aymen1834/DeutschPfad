@@ -5,9 +5,10 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>The passive with modal verbs – DeutschPfad</title>
   <link rel="stylesheet" href="../style.css">
-  <script>window.LESSON = {"meta":{"level":"b2","section":"grammar","n":1,"total":10,"titleEn":"The passive with modal verbs","titleAr":"المبني للمجهول مع الأفعال المساعدة"}};</script>
+  <script>window.LESSON = {"meta":{"level":"b2","section":"grammar","n":1,"total":10,"titleEn":"The passive with modal verbs","titleAr":"المبني للمجهول مع الأفعال المساعدة"},"explanation":[["With a modal verb the passive uses the passive infinitive: past participle + werden at the end of the clause. Das Auto muss repariert werden (the car has to be repaired).","مع الفعل المساعد يُستعمل المصدر المبني للمجهول: اسم المفعول + werden في آخر الجملة. Das Auto muss repariert werden (يجب إصلاح السيارة)."],["More examples: Der Test kann heute geschrieben werden. Die Aufgaben müssen bis Freitag erledigt werden. Hier darf nicht geraucht werden. The modal verb is conjugated and stands in position 2.","أمثلة أخرى: Der Test kann heute geschrieben werden. Die Aufgaben müssen bis Freitag erledigt werden. Hier darf nicht geraucht werden. الفعل المساعد مصرَّف ويقف في الموضع الثاني."],["In the past the modal verb is in the Präteritum: Das Auto musste repariert werden. In a subordinate clause the modal verb is last: …, weil das Auto repariert werden muss.","في الماضي يكون الفعل المساعد في Präteritum: Das Auto musste repariert werden. وفي الجملة الفرعية يأتي الفعل المساعد أخيرًا: …, weil das Auto repariert werden muss.","note"]],"examples":[["muss … werden","must be …","يجب أن يتم …","Das Auto muss repariert werden."],["kann … werden","can be …","يمكن أن يتم …","Der Test kann heute geschrieben werden."],["darf nicht … werden","must not be …","يُمنع …","Hier darf nicht geraucht werden."],["soll … werden","is supposed to be …","يُفترض أن يتم …","Der Brief soll heute geschickt werden."],["musste … werden","had to be … (past)","كان يجب أن يتم …","Das Auto musste repariert werden."],["Nebensatz","subordinate clause","جملة فرعية","Ich weiß, dass das Auto repariert werden muss."],["Passiv ohne Subjekt","impersonal passive","مبني للمجهول بلا فاعل","Es muss noch viel getan werden."]],"multipleChoice":[[["Choose the correct word: Das Auto muss ___ werden.","اختر الكلمة الصحيحة: Das Auto muss ___ werden."],["repariert worden","reparieren","repariere","repariert"],3],[["Choose the correct word: Hier darf nicht ___ werden.","اختر الكلمة الصحيحة: Hier darf nicht ___ werden."],["rauchen","raucht","geraucht","geraucht worden"],2],[["Choose the correct word: Der Brief ___ heute geschickt werden.","اختر الكلمة الصحيحة: Der Brief ___ heute geschickt werden."],["wird","soll","wurde","sollen"],1],[["Choose the correct word: Das Auto ___ repariert werden. (past)","اختر الكلمة الصحيحة: Das Auto ___ repariert werden. (past)"],["musste","muss","müsste","mussten"],0],[["Choose the correct word: Ich weiß, dass das Auto repariert werden ___.","اختر الكلمة الصحيحة: Ich weiß, dass das Auto repariert werden ___."],["müssen","musst","müsst","muss"],3]],"reorder":[[["Das","Auto","muss","repariert","werden"],"The car has to be repaired.","يجب إصلاح السيارة."],[["Hier","darf","nicht","geraucht","werden"],"Smoking is not allowed here.","يُمنع التدخين هنا."],[["Der","Brief","soll","heute","geschickt","werden"],"The letter is to be sent today.","يُفترض إرسال الرسالة اليوم."]]};</script>
   <script src="common.js"></script>
-  <script>window.PAGE_TEXT = {"en":{"soon":"This lesson is coming soon."},"ar":{"soon":"هذا الدرس قادم قريبًا."}}; applyMeta(window.PAGE_TEXT);</script>
+  <script src="grammar.js" defer></script>
+  <script type="module" src="progress.js"></script>
   <script src="../main.js" defer></script>
 </head>
 <body>
@@ -36,8 +37,32 @@
 
   <main class="wrap lesson">
     <section>
-      <p class="note" data-i18n="soon">This lesson is coming soon.</p>
-      <div class="lessonnav"><a href="../levels/b2.html#grammar" data-i18n="to_level">Back</a></div>
+      <h2 data-i18n="h_explain">Explanation</h2>
+      <div id="explain"></div>
+    </section>
+
+    <section>
+      <h2 data-i18n="h_examples">Examples</h2>
+      <div class="tablewrap">
+        <table class="pron">
+          <thead><tr><th data-i18n="th_de">German</th><th data-i18n="th_mean">Meaning</th><th data-i18n="th_ex">Example</th></tr></thead>
+          <tbody id="rows"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section>
+      <h2 data-i18n="h_exercises">Exercises</h2>
+      <h3 data-i18n="h_mc">Choose the correct answer</h3>
+      <div id="mc"></div>
+      <h3 data-i18n="h_ro">Put the words in order</h3>
+      <div id="ro"></div>
+      <div class="score" id="score"></div>
+      <p class="fb" id="saveStatus"></p>
+      <div class="lessonnav">
+        <a href="../levels/b2.html#grammar" data-i18n="to_level">Back</a>
+        <a class="btn dark" href="b2-grammar-2.html" data-i18n="next">Next lesson</a>
+      </div>
     </section>
   </main>
 

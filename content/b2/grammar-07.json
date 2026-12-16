@@ -1,0 +1,166 @@
+{
+ "explanation": [
+  [
+   "To talk about unreal situations in the past use hätte / wäre + past participle: Wenn ich mehr Zeit gehabt hätte, wäre ich gereist (If I had had more time, I would have travelled).",
+   "للحديث عن أحوال غير واقعية في الماضي نستعمل hätte / wäre + اسم المفعول: Wenn ich mehr Zeit gehabt hätte, wäre ich gereist (لو كان لدي وقت أكثر لسافرت)."
+  ],
+  [
+   "Choose hätte or wäre as in the Perfekt: verbs with haben → hätte (Ich hätte gelernt), verbs with sein → wäre (Ich wäre gegangen). With modal verbs: Ich hätte kommen können (double infinitive at the end).",
+   "اختر hätte أو wäre كما في Perfekt: الأفعال مع haben ← hätte (Ich hätte gelernt)، والأفعال مع sein ← wäre (Ich wäre gegangen). ومع الأفعال المساعدة: Ich hätte kommen können (مصدران في النهاية)."
+  ],
+  [
+   "Typical uses: regret (Hätte ich nur gelernt!), reproach (Du hättest anrufen sollen), wishes about the past (Ich wäre gern dabei gewesen). In conditional sentences both clauses use the past form: Wenn ich das gewusst hätte, hätte ich anders entschieden.",
+   "استعمالات نموذجية: الندم (Hätte ich nur gelernt!)، واللوم (Du hättest anrufen sollen)، وأمنيات عن الماضي (Ich wäre gern dabei gewesen). وفي جمل الشرط تأخذ الجملتان صيغة الماضي: Wenn ich das gewusst hätte, hätte ich anders entschieden.",
+   "note"
+  ]
+ ],
+ "examples": [
+  [
+   "hätte + Partizip II",
+   "would have + participle",
+   "كنتُ سأفعل (في الماضي)",
+   "Ich hätte mehr gelernt."
+  ],
+  [
+   "wäre + Partizip II",
+   "would have (movement)",
+   "كنتُ سأذهب (في الماضي)",
+   "Ich wäre gegangen."
+  ],
+  [
+   "Wenn … gehabt hätte, …",
+   "If I had had …",
+   "لو كان عندي …",
+   "Wenn ich Zeit gehabt hätte, wäre ich gekommen."
+  ],
+  [
+   "hätte … sollen",
+   "should have",
+   "كان ينبغي أن",
+   "Du hättest anrufen sollen."
+  ],
+  [
+   "Hätte ich nur …!",
+   "If only I had …!",
+   "ليتني …!",
+   "Hätte ich nur gelernt!"
+  ],
+  [
+   "wäre … gewesen",
+   "would have been",
+   "كان سيكون",
+   "Es wäre schön gewesen."
+  ],
+  [
+   "Bedauern",
+   "regret",
+   "ندم",
+   "Ich wäre gern dabei gewesen."
+  ]
+ ],
+ "multipleChoice": [
+  [
+   [
+    "Choose the correct word: Wenn ich mehr Zeit gehabt ___, wäre ich gekommen.",
+    "اختر الكلمة الصحيحة: Wenn ich mehr Zeit gehabt ___, wäre ich gekommen."
+   ],
+   [
+    "habe",
+    "hätte",
+    "hatte",
+    "wäre"
+   ],
+   1
+  ],
+  [
+   [
+    "Choose the correct word: Ich ___ gern dabei gewesen.",
+    "اختر الكلمة الصحيحة: Ich ___ gern dabei gewesen."
+   ],
+   [
+    "wäre",
+    "hätte",
+    "bin",
+    "war"
+   ],
+   0
+  ],
+  [
+   [
+    "Choose the correct word: Du ___ anrufen sollen.",
+    "اختر الكلمة الصحيحة: Du ___ anrufen sollen."
+   ],
+   [
+    "hattest",
+    "hast",
+    "wärst",
+    "hättest"
+   ],
+   3
+  ],
+  [
+   [
+    "Choose the correct word: Wenn ich das gewusst hätte, ___ ich anders entschieden.",
+    "اختر الكلمة الصحيحة: Wenn ich das gewusst hätte, ___ ich anders entschieden."
+   ],
+   [
+    "habe",
+    "würde",
+    "hätte",
+    "wäre"
+   ],
+   2
+  ],
+  [
+   [
+    "Choose the correct word: Wenn ich früher aufgestanden ___, hätte ich den Zug erreicht.",
+    "اختر الكلمة الصحيحة: Wenn ich früher aufgestanden ___, hätte ich den Zug erreicht."
+   ],
+   [
+    "hätte",
+    "wäre",
+    "bin",
+    "war"
+   ],
+   1
+  ]
+ ],
+ "reorder": [
+  [
+   [
+    "Wenn",
+    "ich",
+    "mehr",
+    "Zeit",
+    "gehabt",
+    "hätte",
+    "wäre",
+    "ich",
+    "gekommen"
+   ],
+   "If I had had more time I would have come.",
+   "لو كان لدي وقت أكثر لكنت جئت."
+  ],
+  [
+   [
+    "Du",
+    "hättest",
+    "anrufen",
+    "sollen"
+   ],
+   "You should have called.",
+   "كان ينبغي أن تتصل."
+  ],
+  [
+   [
+    "Ich",
+    "wäre",
+    "gern",
+    "dabei",
+    "gewesen"
+   ],
+   "I would have liked to be there.",
+   "كنت أود أن أكون هناك."
+  ]
+ ]
+}

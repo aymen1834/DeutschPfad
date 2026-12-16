@@ -1,0 +1,169 @@
+{
+ "explanation": [
+  [
+   "An extended attribute puts a participle with further information between the article and the noun: der seit Jahren bekannte Politiker (the politician known for years). It replaces a relative clause and is typical of formal texts.",
+   "الصفة الموسّعة تضع مشتقًا مع معلومات إضافية بين الأداة والاسم: der seit Jahren bekannte Politiker (السياسي المعروف منذ سنوات). وهي تحل محل جملة موصولة ونموذجية للنصوص الرسمية."
+  ],
+  [
+   "Structure: article + additional information + participle with ending + noun: das von vielen Menschen gelesene Buch = das Buch, das von vielen Menschen gelesen wird. Die in Berlin lebende Frau = die Frau, die in Berlin lebt.",
+   "البنية: أداة + معلومات إضافية + مشتق بنهايته + اسم: das von vielen Menschen gelesene Buch = das Buch, das von vielen Menschen gelesen wird. Die in Berlin lebende Frau = die Frau, die in Berlin lebt."
+  ],
+  [
+   "To understand such a phrase, find the article at the beginning and the noun at the end: everything in between belongs to the noun. Then turn the participle into a relative clause.",
+   "لفهم هذه العبارة ابحث عن الأداة في البداية والاسم في النهاية: كل ما بينهما يتبع الاسم. ثم حوّل المشتق إلى جملة موصولة.",
+   "note"
+  ]
+ ],
+ "examples": [
+  [
+   "das von vielen gelesene Buch",
+   "the book read by many",
+   "الكتاب الذي يقرؤه كثيرون",
+   "Das von vielen Menschen gelesene Buch ist ein Bestseller."
+  ],
+  [
+   "die in Berlin lebende Frau",
+   "the woman living in Berlin",
+   "المرأة التي تعيش في برلين",
+   "Die in Berlin lebende Frau ist Ärztin."
+  ],
+  [
+   "der seit Jahren bekannte Politiker",
+   "the politician known for years",
+   "السياسي المعروف منذ سنوات",
+   "Der seit Jahren bekannte Politiker tritt zurück."
+  ],
+  [
+   "der gestern angekommene Zug",
+   "the train that arrived yesterday",
+   "القطار الذي وصل أمس",
+   "Der gestern angekommene Zug hatte Verspätung."
+  ],
+  [
+   "das vor einem Jahr gegründete Unternehmen",
+   "the company founded a year ago",
+   "الشركة التي أُسست قبل عام",
+   "Das vor einem Jahr gegründete Unternehmen wächst schnell."
+  ],
+  [
+   "die gut bezahlte Stelle",
+   "the well-paid job",
+   "الوظيفة جيدة الأجر",
+   "Er sucht eine gut bezahlte Stelle."
+  ],
+  [
+   "Umwandlung",
+   "conversion into a relative clause",
+   "التحويل إلى جملة موصولة",
+   "Das Buch, das von vielen gelesen wird, ist neu."
+  ]
+ ],
+ "multipleChoice": [
+  [
+   [
+    "Choose the correct word: Der ___ bekannte Politiker tritt zurück.",
+    "اختر الكلمة الصحيحة: Der ___ bekannte Politiker tritt zurück."
+   ],
+   [
+    "für Jahren",
+    "in Jahren",
+    "seit Jahren",
+    "bei Jahren"
+   ],
+   2
+  ],
+  [
+   [
+    "Choose the correct word: die in Berlin ___ Frau",
+    "اختر الكلمة الصحيحة: die in Berlin ___ Frau"
+   ],
+   [
+    "gelebte",
+    "lebende",
+    "lebt",
+    "gelebende"
+   ],
+   1
+  ],
+  [
+   [
+    "Which relative clause matches “das von vielen gelesene Buch”?",
+    "أي جملة موصولة تطابق “das von vielen gelesene Buch”؟"
+   ],
+   [
+    "das Buch, das von vielen gelesen wird",
+    "das Buch, das viele lesen haben",
+    "das Buch, das von vielen lesen wird",
+    "das Buch, das von vielen gelesen hat"
+   ],
+   0
+  ],
+  [
+   [
+    "Where do you find the noun of an extended attribute?",
+    "أين تجد الاسم في الصفة الموسّعة؟"
+   ],
+   [
+    "at the beginning",
+    "right after the article",
+    "in the middle",
+    "at the end of the phrase"
+   ],
+   3
+  ],
+  [
+   [
+    "Choose the correct word: der gestern ___ Zug",
+    "اختر الكلمة الصحيحة: der gestern ___ Zug"
+   ],
+   [
+    "ankommende",
+    "angekommende",
+    "angekommene",
+    "ankommene"
+   ],
+   2
+  ]
+ ],
+ "reorder": [
+  [
+   [
+    "Das",
+    "von",
+    "vielen",
+    "gelesene",
+    "Buch",
+    "ist",
+    "ein",
+    "Bestseller"
+   ],
+   "The book read by many is a bestseller.",
+   "الكتاب الذي يقرؤه كثيرون من أكثر الكتب مبيعًا."
+  ],
+  [
+   [
+    "Die",
+    "in",
+    "Berlin",
+    "lebende",
+    "Frau",
+    "ist",
+    "Ärztin"
+   ],
+   "The woman living in Berlin is a doctor.",
+   "المرأة التي تعيش في برلين طبيبة."
+  ],
+  [
+   [
+    "Er",
+    "sucht",
+    "eine",
+    "gut",
+    "bezahlte",
+    "Stelle"
+   ],
+   "He is looking for a well-paid job.",
+   "هو يبحث عن وظيفة جيدة الأجر."
+  ]
+ ]
+}

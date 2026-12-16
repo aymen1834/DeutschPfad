@@ -1,0 +1,166 @@
+{
+ "voices": {
+  "Jonas": "m",
+  "Elif": "f"
+ },
+ "vocab": [
+  [
+   "die Umwelt",
+   "the environment",
+   "البيئة"
+  ],
+  [
+   "der Müll",
+   "the rubbish",
+   "النفايات"
+  ],
+  [
+   "die Mülltrennung",
+   "waste separation",
+   "فرز النفايات"
+  ],
+  [
+   "das Plastik",
+   "the plastic",
+   "البلاستيك"
+  ],
+  [
+   "die Verpackung",
+   "the packaging",
+   "التغليف"
+  ],
+  [
+   "der Klimawandel",
+   "climate change",
+   "تغيّر المناخ"
+  ],
+  [
+   "die Umweltverschmutzung",
+   "pollution",
+   "التلوث البيئي"
+  ],
+  [
+   "nachhaltig",
+   "sustainable",
+   "مستدام"
+  ],
+  [
+   "wiederverwenden",
+   "to reuse",
+   "يعيد الاستعمال"
+  ],
+  [
+   "Energie sparen",
+   "to save energy",
+   "يوفّر الطاقة"
+  ],
+  [
+   "die erneuerbaren Energien",
+   "renewable energies",
+   "الطاقات المتجددة"
+  ]
+ ],
+ "dialogue": [
+  [
+   "Jonas",
+   "Trennst du deinen Müll, Elif?",
+   "Do you separate your rubbish, Elif?",
+   "هل تفرزين نفاياتك يا Elif؟"
+  ],
+  [
+   "Elif",
+   "Ja, natürlich. Papier, Plastik und Glas kommen in verschiedene Tonnen.",
+   "Yes, of course. Paper, plastic and glass go into different bins.",
+   "نعم بالطبع. الورق والبلاستيك والزجاج تذهب إلى حاويات مختلفة."
+  ],
+  [
+   "Jonas",
+   "Ich versuche auch, weniger Plastik zu benutzen.",
+   "I also try to use less plastic.",
+   "أحاول أنا أيضًا استعمال بلاستيك أقل."
+  ],
+  [
+   "Elif",
+   "Gute Idee. Ich nehme immer eine Stofftasche mit, wenn ich einkaufen gehe.",
+   "Good idea. I always take a cloth bag with me when I go shopping.",
+   "فكرة جيدة. آخذ دائمًا حقيبة قماشية عندما أذهب للتسوق."
+  ],
+  [
+   "Jonas",
+   "Und was hältst du von Elektroautos?",
+   "And what do you think of electric cars?",
+   "وما رأيك في السيارات الكهربائية؟"
+  ],
+  [
+   "Elif",
+   "Sie sind besser für die Umwelt, aber sie sind noch sehr teuer.",
+   "They are better for the environment, but they are still very expensive.",
+   "هي أفضل للبيئة لكنها ما زالت غالية جدًا."
+  ],
+  [
+   "Jonas",
+   "Stimmt. Trotzdem glaube ich, dass sie die Zukunft sind.",
+   "True. Still I believe that they are the future.",
+   "صحيح. ومع ذلك أعتقد أنها المستقبل."
+  ]
+ ],
+ "dictation": [
+  [
+   "Ich trenne meinen Müll.",
+   "Ich trenne meinen Müll"
+  ],
+  [
+   "Ich benutze weniger Plastik.",
+   "Ich benutze weniger Plastik"
+  ],
+  [
+   "Elektroautos sind besser für die Umwelt.",
+   "Elektroautos sind besser für die Umwelt"
+  ],
+  [
+   "Ich nehme eine Stofftasche mit.",
+   "Ich nehme eine Stofftasche mit"
+  ]
+ ],
+ "multipleChoice": [
+  [
+   [
+    "What does Elif separate?",
+    "ماذا تفرز Elif؟"
+   ],
+   [
+    "das Wasser",
+    "die Kleidung",
+    "das Essen",
+    "den Müll"
+   ],
+   3
+  ],
+  [
+   [
+    "What does she take when she goes shopping?",
+    "ماذا تأخذ عند التسوق؟"
+   ],
+   [
+    "eine Plastiktasche",
+    "einen Rucksack",
+    "eine Stofftasche",
+    "einen Korb"
+   ],
+   2
+  ],
+  [
+   [
+    "What is the disadvantage of electric cars?",
+    "ما عيب السيارات الكهربائية؟"
+   ],
+   [
+    "Sie sind zu laut.",
+    "Sie sind noch sehr teuer.",
+    "Sie sind schlecht für die Umwelt.",
+    "Sie sind zu langsam."
+   ],
+   1
+  ]
+ ]
+}

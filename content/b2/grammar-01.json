@@ -1,0 +1,164 @@
+{
+ "explanation": [
+  [
+   "With a modal verb the passive uses the passive infinitive: past participle + werden at the end of the clause. Das Auto muss repariert werden (the car has to be repaired).",
+   "مع الفعل المساعد يُستعمل المصدر المبني للمجهول: اسم المفعول + werden في آخر الجملة. Das Auto muss repariert werden (يجب إصلاح السيارة)."
+  ],
+  [
+   "More examples: Der Test kann heute geschrieben werden. Die Aufgaben müssen bis Freitag erledigt werden. Hier darf nicht geraucht werden. The modal verb is conjugated and stands in position 2.",
+   "أمثلة أخرى: Der Test kann heute geschrieben werden. Die Aufgaben müssen bis Freitag erledigt werden. Hier darf nicht geraucht werden. الفعل المساعد مصرَّف ويقف في الموضع الثاني."
+  ],
+  [
+   "In the past the modal verb is in the Präteritum: Das Auto musste repariert werden. In a subordinate clause the modal verb is last: …, weil das Auto repariert werden muss.",
+   "في الماضي يكون الفعل المساعد في Präteritum: Das Auto musste repariert werden. وفي الجملة الفرعية يأتي الفعل المساعد أخيرًا: …, weil das Auto repariert werden muss.",
+   "note"
+  ]
+ ],
+ "examples": [
+  [
+   "muss … werden",
+   "must be …",
+   "يجب أن يتم …",
+   "Das Auto muss repariert werden."
+  ],
+  [
+   "kann … werden",
+   "can be …",
+   "يمكن أن يتم …",
+   "Der Test kann heute geschrieben werden."
+  ],
+  [
+   "darf nicht … werden",
+   "must not be …",
+   "يُمنع …",
+   "Hier darf nicht geraucht werden."
+  ],
+  [
+   "soll … werden",
+   "is supposed to be …",
+   "يُفترض أن يتم …",
+   "Der Brief soll heute geschickt werden."
+  ],
+  [
+   "musste … werden",
+   "had to be … (past)",
+   "كان يجب أن يتم …",
+   "Das Auto musste repariert werden."
+  ],
+  [
+   "Nebensatz",
+   "subordinate clause",
+   "جملة فرعية",
+   "Ich weiß, dass das Auto repariert werden muss."
+  ],
+  [
+   "Passiv ohne Subjekt",
+   "impersonal passive",
+   "مبني للمجهول بلا فاعل",
+   "Es muss noch viel getan werden."
+  ]
+ ],
+ "multipleChoice": [
+  [
+   [
+    "Choose the correct word: Das Auto muss ___ werden.",
+    "اختر الكلمة الصحيحة: Das Auto muss ___ werden."
+   ],
+   [
+    "repariert worden",
+    "reparieren",
+    "repariere",
+    "repariert"
+   ],
+   3
+  ],
+  [
+   [
+    "Choose the correct word: Hier darf nicht ___ werden.",
+    "اختر الكلمة الصحيحة: Hier darf nicht ___ werden."
+   ],
+   [
+    "rauchen",
+    "raucht",
+    "geraucht",
+    "geraucht worden"
+   ],
+   2
+  ],
+  [
+   [
+    "Choose the correct word: Der Brief ___ heute geschickt werden.",
+    "اختر الكلمة الصحيحة: Der Brief ___ heute geschickt werden."
+   ],
+   [
+    "wird",
+    "soll",
+    "wurde",
+    "sollen"
+   ],
+   1
+  ],
+  [
+   [
+    "Choose the correct word: Das Auto ___ repariert werden. (past)",
+    "اختر الكلمة الصحيحة: Das Auto ___ repariert werden. (past)"
+   ],
+   [
+    "musste",
+    "muss",
+    "müsste",
+    "mussten"
+   ],
+   0
+  ],
+  [
+   [
+    "Choose the correct word: Ich weiß, dass das Auto repariert werden ___.",
+    "اختر الكلمة الصحيحة: Ich weiß, dass das Auto repariert werden ___."
+   ],
+   [
+    "müssen",
+    "musst",
+    "müsst",
+    "muss"
+   ],
+   3
+  ]
+ ],
+ "reorder": [
+  [
+   [
+    "Das",
+    "Auto",
+    "muss",
+    "repariert",
+    "werden"
+   ],
+   "The car has to be repaired.",
+   "يجب إصلاح السيارة."
+  ],
+  [
+   [
+    "Hier",
+    "darf",
+    "nicht",
+    "geraucht",
+    "werden"
+   ],
+   "Smoking is not allowed here.",
+   "يُمنع التدخين هنا."
+  ],
+  [
+   [
+    "Der",
+    "Brief",
+    "soll",
+    "heute",
+    "geschickt",
+    "werden"
+   ],
+   "The letter is to be sent today.",
+   "يُفترض إرسال الرسالة اليوم."
+  ]
+ ]
+}

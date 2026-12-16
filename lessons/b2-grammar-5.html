@@ -5,9 +5,10 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Nominalisation – DeutschPfad</title>
   <link rel="stylesheet" href="../style.css">
-  <script>window.LESSON = {"meta":{"level":"b2","section":"grammar","n":5,"total":10,"titleEn":"Nominalisation","titleAr":"تحويل الأفعال إلى أسماء (Nominalisierung)"}};</script>
+  <script>window.LESSON = {"meta":{"level":"b2","section":"grammar","n":5,"total":10,"titleEn":"Nominalisation","titleAr":"تحويل الأفعال إلى أسماء (Nominalisierung)"},"explanation":[["Nominalisation turns verbs and adjectives into nouns. It is typical of formal and academic German: entscheiden → die Entscheidung, lösen → die Lösung, schwierig → die Schwierigkeit.","التسمية (Nominalisierung) تحوّل الأفعال والصفات إلى أسماء. وهي نموذجية للألمانية الرسمية والأكاديمية: entscheiden ← die Entscheidung، lösen ← die Lösung، schwierig ← die Schwierigkeit."],["Common patterns: verb stem + -ung (feminine): die Planung, die Lösung; infinitive as a neuter noun: das Lesen, das Lernen; adjective + -keit / -heit: die Schwierigkeit, die Freiheit; verb stem alone: der Besuch, der Anfang.","أنماط شائعة: جذر الفعل + ‑ung (مؤنث): die Planung وdie Lösung؛ المصدر كاسم محايد: das Lesen وdas Lernen؛ الصفة + ‑keit / ‑heit: die Schwierigkeit وdie Freiheit؛ الجذر وحده: der Besuch وder Anfang."],["Compare verbal and nominal style: Weil die Preise gestiegen sind, … → Wegen der gestiegenen Preise …; Nachdem er angekommen war, … → Nach seiner Ankunft …. The nominal style is more compact, the verbal style is easier to read.","قارن الأسلوب الفعلي بالاسمي: Weil die Preise gestiegen sind, … ← Wegen der gestiegenen Preise …؛ Nachdem er angekommen war, … ← Nach seiner Ankunft …. الأسلوب الاسمي أكثر إيجازًا، والفعلي أسهل قراءة.","note"]],"examples":[["entscheiden → die Entscheidung","to decide → decision","يقرر ← قرار","Die Entscheidung fiel schwer."],["lösen → die Lösung","to solve → solution","يحل ← حل","Wir suchen eine Lösung."],["lernen → das Lernen","to learn → learning","يتعلم ← التعلم","Das Lernen macht Spaß."],["schwierig → die Schwierigkeit","difficult → difficulty","صعب ← صعوبة","Die Schwierigkeit liegt in der Grammatik."],["frei → die Freiheit","free → freedom","حر ← حرية","Freiheit ist wichtig."],["besuchen → der Besuch","to visit → visit","يزور ← زيارة","Der Besuch war schön."],["Verbalstil → Nominalstil","verbal → nominal style","أسلوب فعلي ← اسمي","Nachdem er angekommen war … → Nach seiner Ankunft …"]],"multipleChoice":[[["Choose the correct word: entscheiden → die ___","اختر الكلمة الصحيحة: entscheiden → die ___"],["Entscheidheit","Entscheidkeit","Entscheidlich","Entscheidung"],3],[["Choose the correct word: schwierig → die ___","اختر الكلمة الصحيحة: schwierig → die ___"],["Schwierigung","Schwierigheit","Schwierigkeit","Schwierigen"],2],[["Choose the correct word: frei → die ___","اختر الكلمة الصحيحة: frei → die ___"],["Freikeit","Freiheit","Freiung","Freien"],1],[["Choose the correct word: lösen → die ___","اختر الكلمة الصحيحة: lösen → die ___"],["Lösung","Löseheit","Lösekeit","Löslich"],0],[["Choose the correct word: Weil die Preise gestiegen sind → ___ der gestiegenen Preise","اختر الكلمة الصحيحة: Weil die Preise gestiegen sind → ___ der gestiegenen Preise"],["Obwohl","Damit","Nachdem","Wegen"],3]],"reorder":[[["Wegen","der","gestiegenen","Preise","bleiben","wir","zu","Hause"],"Because of the higher prices we stay at home.","بسبب ارتفاع الأسعار نبقى في البيت."],[["Die","Entscheidung","fiel","uns","schwer"],"The decision was hard for us.","كان القرار صعبًا علينا."],[["Nach","seiner","Ankunft","rief","er","an"],"After his arrival he called.","بعد وصوله اتصل."]]};</script>
   <script src="common.js"></script>
-  <script>window.PAGE_TEXT = {"en":{"soon":"This lesson is coming soon."},"ar":{"soon":"هذا الدرس قادم قريبًا."}}; applyMeta(window.PAGE_TEXT);</script>
+  <script src="grammar.js" defer></script>
+  <script type="module" src="progress.js"></script>
   <script src="../main.js" defer></script>
 </head>
 <body>
@@ -36,8 +37,32 @@
 
   <main class="wrap lesson">
     <section>
-      <p class="note" data-i18n="soon">This lesson is coming soon.</p>
-      <div class="lessonnav"><a href="../levels/b2.html#grammar" data-i18n="to_level">Back</a></div>
+      <h2 data-i18n="h_explain">Explanation</h2>
+      <div id="explain"></div>
+    </section>
+
+    <section>
+      <h2 data-i18n="h_examples">Examples</h2>
+      <div class="tablewrap">
+        <table class="pron">
+          <thead><tr><th data-i18n="th_de">German</th><th data-i18n="th_mean">Meaning</th><th data-i18n="th_ex">Example</th></tr></thead>
+          <tbody id="rows"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section>
+      <h2 data-i18n="h_exercises">Exercises</h2>
+      <h3 data-i18n="h_mc">Choose the correct answer</h3>
+      <div id="mc"></div>
+      <h3 data-i18n="h_ro">Put the words in order</h3>
+      <div id="ro"></div>
+      <div class="score" id="score"></div>
+      <p class="fb" id="saveStatus"></p>
+      <div class="lessonnav">
+        <a href="../levels/b2.html#grammar" data-i18n="to_level">Back</a>
+        <a class="btn dark" href="b2-grammar-6.html" data-i18n="next">Next lesson</a>
+      </div>
     </section>
   </main>
 

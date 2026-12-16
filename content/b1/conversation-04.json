@@ -1,0 +1,183 @@
+{
+ "voices": {
+  "Julia": "f",
+  "Nils": "m"
+ },
+ "phrases": [
+  [
+   "Ich würde dir raten, …",
+   "I would advise you to …",
+   "أنصحك بأن …"
+  ],
+  [
+   "An deiner Stelle würde ich …",
+   "If I were you I would …",
+   "لو كنت مكانك لـ …"
+  ],
+  [
+   "Du solltest …",
+   "You should …",
+   "ينبغي أن …"
+  ],
+  [
+   "Wie wäre es, wenn du …?",
+   "How about if you …?",
+   "ما رأيك لو …؟"
+  ],
+  [
+   "Hast du schon daran gedacht, …?",
+   "Have you thought about …?",
+   "هل فكرت في …؟"
+  ],
+  [
+   "Probier es doch mal aus!",
+   "Why not give it a try!",
+   "جرّبه فقط!"
+  ],
+  [
+   "Das ist ein guter Tipp.",
+   "That is a good tip.",
+   "هذه نصيحة جيدة."
+  ]
+ ],
+ "dialogue": [
+  [
+   "Nils",
+   "Ich schlafe seit Wochen schlecht und bin ständig müde.",
+   "I have been sleeping badly for weeks and am constantly tired.",
+   "أنام بشكل سيئ منذ أسابيع وأنا متعب دائمًا."
+  ],
+  [
+   "Julia",
+   "Du solltest abends weniger Kaffee trinken.",
+   "You should drink less coffee in the evening.",
+   "ينبغي أن تشرب قهوة أقل في المساء."
+  ],
+  [
+   "Nils",
+   "Das habe ich schon versucht. Es hilft nicht viel.",
+   "I have already tried that. It does not help much.",
+   "جرّبت ذلك. لا يفيد كثيرًا."
+  ],
+  [
+   "Julia",
+   "An deiner Stelle würde ich auch früher ins Bett gehen und das Handy ausschalten.",
+   "If I were you I would also go to bed earlier and switch off the phone.",
+   "لو كنت مكانك لنمت أبكر وأطفأت الهاتف أيضًا."
+  ],
+  [
+   "Nils",
+   "Hast du noch einen Tipp?",
+   "Do you have another tip?",
+   "هل لديك نصيحة أخرى؟"
+  ],
+  [
+   "Julia",
+   "Wie wäre es, wenn du abends spazieren gehst? Bewegung hilft beim Einschlafen.",
+   "How about going for a walk in the evening? Exercise helps you fall asleep.",
+   "ما رأيك لو مشيت في المساء؟ الحركة تساعد على النوم."
+  ],
+  [
+   "Nils",
+   "Das ist ein guter Tipp. Ich probiere es aus.",
+   "That is a good tip. I will try it.",
+   "هذه نصيحة جيدة. سأجرّبها."
+  ]
+ ],
+ "multipleChoice": [
+  [
+   [
+    "How do you give advice with “would”?",
+    "كيف تقدّم نصيحة بصيغة «لو كنت مكانك»؟"
+   ],
+   [
+    "Ich habe dich gesehen …",
+    "An deiner Stelle würde ich …",
+    "Du bist müde …",
+    "Ich weiß es nicht …"
+   ],
+   1
+  ],
+  [
+   [
+    "What is Nils’s problem?",
+    "ما مشكلة Nils؟"
+   ],
+   [
+    "Er schläft schlecht.",
+    "Er hat Hunger.",
+    "Er ist krank.",
+    "Er hat keine Zeit."
+   ],
+   0
+  ],
+  [
+   [
+    "What does Julia suggest in the evening?",
+    "ماذا تقترح Julia في المساء؟"
+   ],
+   [
+    "mehr Kaffee trinken",
+    "länger arbeiten",
+    "fernsehen",
+    "spazieren gehen"
+   ],
+   3
+  ]
+ ],
+ "reorder": [
+  [
+   [
+    "Du",
+    "solltest",
+    "abends",
+    "weniger",
+    "Kaffee",
+    "trinken"
+   ],
+   "You should drink less coffee in the evening.",
+   "ينبغي أن تشرب قهوة أقل في المساء."
+  ],
+  [
+   [
+    "An",
+    "deiner",
+    "Stelle",
+    "würde",
+    "ich",
+    "früher",
+    "schlafen",
+    "gehen"
+   ],
+   "If I were you I would go to sleep earlier.",
+   "لو كنت مكانك لنمت أبكر."
+  ],
+  [
+   [
+    "Wie",
+    "wäre",
+    "es",
+    "wenn",
+    "du",
+    "spazieren",
+    "gehst"
+   ],
+   "How about going for a walk?",
+   "ما رأيك لو ذهبت في نزهة؟"
+  ]
+ ],
+ "say": [
+  [
+   "Du solltest mehr schlafen.",
+   "Du solltest mehr schlafen"
+  ],
+  [
+   "An deiner Stelle würde ich zum Arzt gehen.",
+   "An deiner Stelle würde ich zum Arzt gehen"
+  ],
+  [
+   "Das ist ein guter Tipp.",
+   "Das ist ein guter Tipp"
+  ]
+ ]
+}

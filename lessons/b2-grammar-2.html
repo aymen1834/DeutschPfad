@@ -5,9 +5,10 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Konjunktiv I: reported speech – DeutschPfad</title>
   <link rel="stylesheet" href="../style.css">
-  <script>window.LESSON = {"meta":{"level":"b2","section":"grammar","n":2,"total":10,"titleEn":"Konjunktiv I: reported speech","titleAr":"Konjunktiv I: الكلام المنقول"}};</script>
+  <script>window.LESSON = {"meta":{"level":"b2","section":"grammar","n":2,"total":10,"titleEn":"Konjunktiv I: reported speech","titleAr":"Konjunktiv I: الكلام المنقول"},"explanation":[["The Konjunktiv I is used for indirect (reported) speech, mostly in writing and in the news: Der Minister sagte, er habe keine Zeit. It shows that you only report what someone said.","يُستعمل Konjunktiv I للكلام غير المباشر (المنقول)، غالبًا في الكتابة والأخبار: Der Minister sagte, er habe keine Zeit. وهو يبيّن أنك تنقل ما قاله شخص آخر فقط."],["Forms: stem + -e, -est, -e, -en, -et, -en: er habe, sie komme, er könne, sie müsse. Sein is irregular: ich sei, du seiest, er sei, wir seien, ihr seiet, sie seien.","الصيغ: الجذر + ‑e وـ‑est وـ‑e وـ‑en وـ‑et وـ‑en: er habe، sie komme، er könne، sie müsse. وsein شاذ: ich sei، du seiest، er sei، wir seien، ihr seiet، sie seien."],["If the Konjunktiv I looks like the indicative (wir haben, sie haben), use the Konjunktiv II instead: Sie sagten, sie hätten keine Zeit. Direct: „Ich bin müde.“ → Indirect: Er sagt, er sei müde.","إذا تطابق Konjunktiv I مع الصيغة العادية (wir haben، sie haben) نستعمل Konjunktiv II بدلًا منه: Sie sagten, sie hätten keine Zeit. مباشر: „Ich bin müde.“ ← غير مباشر: Er sagt, er sei müde.","note"]],"examples":[["er habe","he has (reported)","لديه (منقول)","Er sagte, er habe keine Zeit."],["sie sei","she is (reported)","هي (منقول)","Sie sagte, sie sei müde."],["er komme","he comes (reported)","يأتي (منقول)","Er sagte, er komme später."],["er könne","he can (reported)","يستطيع (منقول)","Der Chef sagte, er könne nicht kommen."],["sie müsse","she must (reported)","يجب عليها (منقول)","Sie sagte, sie müsse arbeiten."],["sie hätten","they have (Konjunktiv II)","لديهم (بديل)","Sie sagten, sie hätten keine Zeit."],["direkt → indirekt","direct → indirect speech","مباشر ← غير مباشر","„Ich bin müde“ → Er sagt, er sei müde."]],"multipleChoice":[[["Choose the correct word: Er sagte, er ___ keine Zeit. (haben, Konjunktiv I)","اختر الكلمة الصحيحة: Er sagte, er ___ keine Zeit. (haben, Konjunktiv I)"],["habe","hat","hatte","haben"],0],[["Choose the correct word: Sie sagte, sie ___ müde. (sein, Konjunktiv I)","اختر الكلمة الصحيحة: Sie sagte, sie ___ müde. (sein, Konjunktiv I)"],["ist","war","bin","sei"],3],[["Choose the correct word: Er sagte, er ___ später. (kommen, Konjunktiv I)","اختر الكلمة الصحيحة: Er sagte, er ___ später. (kommen, Konjunktiv I)"],["kommt","kam","komme","kommen"],2],[["Choose the correct word: Der Chef sagte, er ___ nicht kommen. (können)","اختر الكلمة الصحيحة: Der Chef sagte, er ___ nicht kommen. (können)"],["kann","könne","konnte","könnten"],1],[["Choose the correct word: Sie sagten, sie ___ keine Zeit. (haben, plural)","اختر الكلمة الصحيحة: Sie sagten, sie ___ keine Zeit. (haben, plural)"],["hätten","hatten","habe","hat"],0]],"reorder":[[["Er","sagte","er","habe","keine","Zeit"],"He said he had no time.","قال إنه ليس لديه وقت."],[["Sie","sagte","sie","sei","müde"],"She said she was tired.","قالت إنها متعبة."],[["Der","Chef","sagte","er","könne","nicht","kommen"],"The boss said he could not come.","قال المدير إنه لا يستطيع الحضور."]]};</script>
   <script src="common.js"></script>
-  <script>window.PAGE_TEXT = {"en":{"soon":"This lesson is coming soon."},"ar":{"soon":"هذا الدرس قادم قريبًا."}}; applyMeta(window.PAGE_TEXT);</script>
+  <script src="grammar.js" defer></script>
+  <script type="module" src="progress.js"></script>
   <script src="../main.js" defer></script>
 </head>
 <body>
@@ -36,8 +37,32 @@
 
   <main class="wrap lesson">
     <section>
-      <p class="note" data-i18n="soon">This lesson is coming soon.</p>
-      <div class="lessonnav"><a href="../levels/b2.html#grammar" data-i18n="to_level">Back</a></div>
+      <h2 data-i18n="h_explain">Explanation</h2>
+      <div id="explain"></div>
+    </section>
+
+    <section>
+      <h2 data-i18n="h_examples">Examples</h2>
+      <div class="tablewrap">
+        <table class="pron">
+          <thead><tr><th data-i18n="th_de">German</th><th data-i18n="th_mean">Meaning</th><th data-i18n="th_ex">Example</th></tr></thead>
+          <tbody id="rows"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section>
+      <h2 data-i18n="h_exercises">Exercises</h2>
+      <h3 data-i18n="h_mc">Choose the correct answer</h3>
+      <div id="mc"></div>
+      <h3 data-i18n="h_ro">Put the words in order</h3>
+      <div id="ro"></div>
+      <div class="score" id="score"></div>
+      <p class="fb" id="saveStatus"></p>
+      <div class="lessonnav">
+        <a href="../levels/b2.html#grammar" data-i18n="to_level">Back</a>
+        <a class="btn dark" href="b2-grammar-3.html" data-i18n="next">Next lesson</a>
+      </div>
     </section>
   </main>
 

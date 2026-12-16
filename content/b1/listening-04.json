@@ -1,0 +1,166 @@
+{
+ "voices": {
+  "Tim": "m",
+  "Sarah": "f"
+ },
+ "vocab": [
+  [
+   "das Internet",
+   "the internet",
+   "الإنترنت"
+  ],
+  [
+   "die sozialen Medien",
+   "social media",
+   "وسائل التواصل الاجتماعي"
+  ],
+  [
+   "die Nachricht",
+   "the message / the news item",
+   "الرسالة / الخبر"
+  ],
+  [
+   "die Zeitung",
+   "the newspaper",
+   "الجريدة"
+  ],
+  [
+   "das Fernsehen",
+   "television",
+   "التلفاز"
+  ],
+  [
+   "die App",
+   "the app",
+   "التطبيق"
+  ],
+  [
+   "herunterladen",
+   "to download",
+   "يحمّل"
+  ],
+  [
+   "das Passwort",
+   "the password",
+   "كلمة المرور"
+  ],
+  [
+   "der Datenschutz",
+   "data protection",
+   "حماية البيانات"
+  ],
+  [
+   "online",
+   "online",
+   "عبر الإنترنت"
+  ],
+  [
+   "die Werbung",
+   "the advertising",
+   "الإعلانات"
+  ]
+ ],
+ "dialogue": [
+  [
+   "Tim",
+   "Wie viel Zeit verbringst du am Tag im Internet, Sarah?",
+   "How much time do you spend on the internet a day, Sarah?",
+   "كم من الوقت تقضين على الإنترنت يوميًا يا Sarah؟"
+  ],
+  [
+   "Sarah",
+   "Wahrscheinlich vier oder fünf Stunden, vor allem in den sozialen Medien.",
+   "Probably four or five hours, mainly on social media.",
+   "غالبًا أربع أو خمس ساعات، خصوصًا في وسائل التواصل الاجتماعي."
+  ],
+  [
+   "Tim",
+   "Das ist ganz schön viel. Liest du auch noch Zeitung?",
+   "That is quite a lot. Do you still read newspapers?",
+   "هذا كثير. هل ما زلت تقرئين الجريدة؟"
+  ],
+  [
+   "Sarah",
+   "Eigentlich nicht mehr. Ich lese die Nachrichten lieber online, weil es schneller geht.",
+   "Not really any more. I prefer to read the news online because it is faster.",
+   "في الواقع لا. أفضّل قراءة الأخبار عبر الإنترنت لأن ذلك أسرع."
+  ],
+  [
+   "Tim",
+   "Aber man weiß nie, ob alles stimmt.",
+   "But you never know whether everything is true.",
+   "لكنك لا تعرف أبدًا إن كان كل شيء صحيحًا."
+  ],
+  [
+   "Sarah",
+   "Da hast du recht. Ich überprüfe wichtige Meldungen immer auf mehreren Seiten.",
+   "You are right. I always check important reports on several sites.",
+   "معك حق. أتحقق من الأخبار المهمة دائمًا في عدة مواقع."
+  ],
+  [
+   "Tim",
+   "Und der Datenschutz? Mir macht das manchmal Sorgen.",
+   "And data protection? That sometimes worries me.",
+   "وماذا عن حماية البيانات؟ هذا يقلقني أحيانًا."
+  ]
+ ],
+ "dictation": [
+  [
+   "Ich verbringe vier Stunden im Internet.",
+   "Ich verbringe vier Stunden im Internet"
+  ],
+  [
+   "Ich lese die Nachrichten lieber online.",
+   "Ich lese die Nachrichten lieber online"
+  ],
+  [
+   "Man weiß nie, ob alles stimmt.",
+   "Man weiß nie ob alles stimmt"
+  ],
+  [
+   "Der Datenschutz macht mir Sorgen.",
+   "Der Datenschutz macht mir Sorgen"
+  ]
+ ],
+ "multipleChoice": [
+  [
+   [
+    "How much time does Sarah spend online?",
+    "كم تقضي Sarah من الوقت على الإنترنت؟"
+   ],
+   [
+    "vier oder fünf Stunden",
+    "eine Stunde",
+    "zwei Stunden",
+    "acht Stunden"
+   ],
+   0
+  ],
+  [
+   [
+    "Why does she read the news online?",
+    "لماذا تقرأ الأخبار عبر الإنترنت؟"
+   ],
+   [
+    "Es ist billiger.",
+    "Es ist genauer.",
+    "Es ist unterhaltsamer.",
+    "Es geht schneller."
+   ],
+   3
+  ],
+  [
+   [
+    "What does Sarah do with important news?",
+    "ماذا تفعل Sarah بالأخبار المهمة؟"
+   ],
+   [
+    "Sie glaubt sie sofort.",
+    "Sie ignoriert sie.",
+    "Sie überprüft sie auf mehreren Seiten.",
+    "Sie schickt sie weiter."
+   ],
+   2
+  ]
+ ]
+}

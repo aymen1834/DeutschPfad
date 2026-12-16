@@ -1,0 +1,167 @@
+{
+ "explanation": [
+  [
+   "The genitive shows possession or belonging: das Auto des Mannes (the man’s car), die Tasche der Frau, das Spielzeug des Kindes, die Eltern der Kinder.",
+   "حالة Genitiv تدل على الملكية أو الانتماء: das Auto des Mannes (سيارة الرجل)، die Tasche der Frau، das Spielzeug des Kindes، die Eltern der Kinder."
+  ],
+  [
+   "Articles: des (masculine and neuter) with -(e)s on the noun: des Mannes, des Kindes; der (feminine and plural): der Frau, der Kinder. In speech, von + dative often replaces it: das Auto von meinem Bruder.",
+   "الأدوات: des (مذكر ومحايد) مع ‑(e)s على الاسم: des Mannes وdes Kindes؛ وder (مؤنث وجمع): der Frau وder Kinder. وفي الكلام يحلّ von + Dativ محلها غالبًا: das Auto von meinem Bruder."
+  ],
+  [
+   "Prepositions with the genitive: wegen (because of), trotz (despite), während (during), statt / anstatt (instead of), innerhalb, außerhalb. Wegen des Regens, trotz der Kälte, während des Unterrichts.",
+   "حروف جر مع Genitiv: wegen (بسبب)، trotz (رغم)، während (أثناء)، statt / anstatt (بدلًا من)، innerhalb وaußerhalb. Wegen des Regens، trotz der Kälte، während des Unterrichts.",
+   "note"
+  ]
+ ],
+ "examples": [
+  [
+   "des Mannes",
+   "of the man (masculine)",
+   "للرجل (ملكية)",
+   "Das ist das Auto des Mannes."
+  ],
+  [
+   "der Frau",
+   "of the woman (feminine)",
+   "للمرأة",
+   "Die Tasche der Frau ist rot."
+  ],
+  [
+   "des Kindes",
+   "of the child (neuter)",
+   "للطفل",
+   "Das Spielzeug des Kindes liegt hier."
+  ],
+  [
+   "der Kinder",
+   "of the children (plural)",
+   "للأطفال",
+   "Die Eltern der Kinder kommen."
+  ],
+  [
+   "wegen + Genitiv",
+   "because of",
+   "بسبب",
+   "Wegen des Regens bleiben wir zu Hause."
+  ],
+  [
+   "trotz + Genitiv",
+   "despite",
+   "رغم",
+   "Trotz der Kälte gehen wir spazieren."
+  ],
+  [
+   "während + Genitiv",
+   "during",
+   "أثناء",
+   "Während des Unterrichts darf man nicht telefonieren."
+  ]
+ ],
+ "multipleChoice": [
+  [
+   [
+    "Choose the correct word: Das ist das Auto ___ Mannes. (der Mann)",
+    "اختر الكلمة الصحيحة: Das ist das Auto ___ Mannes. (der Mann)"
+   ],
+   [
+    "dem",
+    "des",
+    "der",
+    "den"
+   ],
+   1
+  ],
+  [
+   [
+    "Choose the correct word: Die Tasche ___ Frau ist rot. (die Frau)",
+    "اختر الكلمة الصحيحة: Die Tasche ___ Frau ist rot. (die Frau)"
+   ],
+   [
+    "der",
+    "des",
+    "die",
+    "dem"
+   ],
+   0
+  ],
+  [
+   [
+    "Choose the correct word: Wegen ___ Regens bleiben wir zu Hause. (der Regen)",
+    "اختر الكلمة الصحيحة: Wegen ___ Regens bleiben wir zu Hause. (der Regen)"
+   ],
+   [
+    "dem",
+    "der",
+    "den",
+    "des"
+   ],
+   3
+  ],
+  [
+   [
+    "Choose the correct word: Trotz ___ Kälte gehen wir spazieren. (die Kälte)",
+    "اختر الكلمة الصحيحة: Trotz ___ Kälte gehen wir spazieren. (die Kälte)"
+   ],
+   [
+    "des",
+    "die",
+    "der",
+    "dem"
+   ],
+   2
+  ],
+  [
+   [
+    "Choose the correct word: Das Spielzeug ___ Kindes liegt hier. (das Kind)",
+    "اختر الكلمة الصحيحة: Das Spielzeug ___ Kindes liegt hier. (das Kind)"
+   ],
+   [
+    "dem",
+    "des",
+    "der",
+    "das"
+   ],
+   1
+  ]
+ ],
+ "reorder": [
+  [
+   [
+    "Das",
+    "ist",
+    "das",
+    "Auto",
+    "des",
+    "Mannes"
+   ],
+   "This is the man’s car.",
+   "هذه سيارة الرجل."
+  ],
+  [
+   [
+    "Wegen",
+    "des",
+    "Regens",
+    "bleiben",
+    "wir",
+    "zu",
+    "Hause"
+   ],
+   "Because of the rain we stay at home.",
+   "بسبب المطر نبقى في البيت."
+  ],
+  [
+   [
+    "Trotz",
+    "der",
+    "Kälte",
+    "gehen",
+    "wir",
+    "spazieren"
+   ],
+   "Despite the cold we go for a walk.",
+   "رغم البرد نذهب في نزهة."
+  ]
+ ]
+}

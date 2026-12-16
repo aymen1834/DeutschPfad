@@ -1,0 +1,166 @@
+{
+ "voices": {
+  "Hanna": "f",
+  "Dirk": "m"
+ },
+ "vocab": [
+  [
+   "der Nahverkehr",
+   "local public transport",
+   "النقل العام المحلي"
+  ],
+  [
+   "die Monatskarte",
+   "the monthly ticket",
+   "التذكرة الشهرية"
+  ],
+  [
+   "der Stau",
+   "the traffic jam",
+   "الازدحام المروري"
+  ],
+  [
+   "die Hauptverkehrszeit",
+   "rush hour",
+   "ساعة الذروة"
+  ],
+  [
+   "die Baustelle",
+   "the building site",
+   "ورشة البناء"
+  ],
+  [
+   "die Umleitung",
+   "the diversion",
+   "التحويلة"
+  ],
+  [
+   "überfüllt",
+   "overcrowded",
+   "مكتظ"
+  ],
+  [
+   "die Verspätung",
+   "the delay",
+   "التأخير"
+  ],
+  [
+   "pendeln",
+   "to commute",
+   "يتنقل يوميًا للعمل"
+  ],
+  [
+   "die Fahrgemeinschaft",
+   "car sharing",
+   "مشاركة السيارة"
+  ],
+  [
+   "der Parkplatz",
+   "the parking space",
+   "موقف السيارات"
+  ]
+ ],
+ "dialogue": [
+  [
+   "Hanna",
+   "Wie kommst du zur Arbeit, Dirk?",
+   "How do you get to work, Dirk?",
+   "كيف تصل إلى عملك يا Dirk؟"
+  ],
+  [
+   "Dirk",
+   "Früher bin ich mit dem Auto gefahren, aber der Stau war jeden Morgen furchtbar.",
+   "I used to drive, but the traffic jam was terrible every morning.",
+   "في السابق كنت أذهب بالسيارة لكن الازدحام كان فظيعًا كل صباح."
+  ],
+  [
+   "Hanna",
+   "Und jetzt?",
+   "And now?",
+   "وماذا الآن؟"
+  ],
+  [
+   "Dirk",
+   "Jetzt nehme ich die S-Bahn. Ich habe eine Monatskarte.",
+   "Now I take the suburban train. I have a monthly ticket.",
+   "الآن أستقل القطار السريع. لدي تذكرة شهرية."
+  ],
+  [
+   "Hanna",
+   "Ist die Bahn nicht überfüllt?",
+   "Isn’t the train overcrowded?",
+   "أليس القطار مكتظًا؟"
+  ],
+  [
+   "Dirk",
+   "In der Hauptverkehrszeit schon. Deshalb fahre ich eine Stunde früher.",
+   "In rush hour it is. That is why I leave an hour earlier.",
+   "في ساعة الذروة نعم. لذلك أخرج قبل ساعة."
+  ],
+  [
+   "Hanna",
+   "Das ist vernünftig. Außerdem sparst du Geld für den Parkplatz.",
+   "That is sensible. Besides, you save money on parking.",
+   "هذا معقول. وفوق ذلك توفّر مال موقف السيارة."
+  ]
+ ],
+ "dictation": [
+  [
+   "Ich nehme die S-Bahn zur Arbeit.",
+   "Ich nehme die S-Bahn zur Arbeit"
+  ],
+  [
+   "Der Stau war jeden Morgen furchtbar.",
+   "Der Stau war jeden Morgen furchtbar"
+  ],
+  [
+   "Ich habe eine Monatskarte.",
+   "Ich habe eine Monatskarte"
+  ],
+  [
+   "Ich fahre eine Stunde früher.",
+   "Ich fahre eine Stunde früher"
+  ]
+ ],
+ "multipleChoice": [
+  [
+   [
+    "How did Dirk travel earlier?",
+    "كيف كان Dirk يسافر سابقًا؟"
+   ],
+   [
+    "mit dem Fahrrad",
+    "mit dem Auto",
+    "zu Fuß",
+    "mit dem Bus"
+   ],
+   1
+  ],
+  [
+   [
+    "Why does he leave an hour earlier?",
+    "لماذا يخرج قبل ساعة؟"
+   ],
+   [
+    "Die Bahn ist in der Hauptverkehrszeit überfüllt.",
+    "Er beginnt früher zu arbeiten.",
+    "Die Bahn ist teurer.",
+    "Er hat einen Termin."
+   ],
+   0
+  ],
+  [
+   [
+    "What does he save money on?",
+    "على ماذا يوفّر المال؟"
+   ],
+   [
+    "das Essen",
+    "die Miete",
+    "die Kleidung",
+    "den Parkplatz"
+   ],
+   3
+  ]
+ ]
+}

@@ -1,0 +1,182 @@
+{
+ "voices": {
+  "Mieter": "m",
+  "Vermieterin": "f"
+ },
+ "phrases": [
+  [
+   "Ich interessiere mich für die Wohnung.",
+   "I am interested in the flat.",
+   "أنا مهتم بالشقة."
+  ],
+  [
+   "Wie hoch ist die Miete?",
+   "How high is the rent?",
+   "كم قيمة الإيجار؟"
+  ],
+  [
+   "Sind die Nebenkosten inbegriffen?",
+   "Are the additional costs included?",
+   "هل التكاليف الإضافية مشمولة؟"
+  ],
+  [
+   "Wie hoch ist die Kaution?",
+   "How high is the deposit?",
+   "كم قيمة التأمين؟"
+  ],
+  [
+   "Wann kann ich einziehen?",
+   "When can I move in?",
+   "متى يمكنني الانتقال؟"
+  ],
+  [
+   "Sind Haustiere erlaubt?",
+   "Are pets allowed?",
+   "هل الحيوانات الأليفة مسموحة؟"
+  ],
+  [
+   "Kann ich die Wohnung besichtigen?",
+   "Can I view the flat?",
+   "هل يمكنني معاينة الشقة؟"
+  ]
+ ],
+ "dialogue": [
+  [
+   "Mieter",
+   "Guten Tag, ich interessiere mich für die Zweizimmerwohnung. Kann ich sie besichtigen?",
+   "Good day, I am interested in the two-room flat. Can I view it?",
+   "مرحبًا، أنا مهتم بالشقة ذات الغرفتين. هل يمكنني معاينتها؟"
+  ],
+  [
+   "Vermieterin",
+   "Natürlich. Heute um sechzehn Uhr passt es mir gut.",
+   "Of course. Today at four o’clock suits me well.",
+   "بالطبع. اليوم في الرابعة عصرًا يناسبني."
+  ],
+  [
+   "Mieter",
+   "Wie hoch ist die Miete?",
+   "How high is the rent?",
+   "كم قيمة الإيجار؟"
+  ],
+  [
+   "Vermieterin",
+   "Sie beträgt sechshundert Euro kalt. Die Nebenkosten sind nicht inbegriffen.",
+   "It is six hundred euros excluding utilities. The additional costs are not included.",
+   "قيمته ستمئة يورو بدون الخدمات. التكاليف الإضافية غير مشمولة."
+  ],
+  [
+   "Mieter",
+   "Und wie hoch ist die Kaution?",
+   "And how high is the deposit?",
+   "وكم قيمة التأمين؟"
+  ],
+  [
+   "Vermieterin",
+   "Drei Monatsmieten. Sie können ab dem ersten Juni einziehen.",
+   "Three months’ rent. You can move in from the first of June.",
+   "ثلاثة أشهر من الإيجار. يمكنك الانتقال اعتبارًا من الأول من يونيو."
+  ],
+  [
+   "Mieter",
+   "Sind Haustiere erlaubt?",
+   "Are pets allowed?",
+   "هل الحيوانات الأليفة مسموحة؟"
+  ],
+  [
+   "Vermieterin",
+   "Kleine Tiere ja, aber bitte fragen Sie vorher.",
+   "Small animals yes, but please ask beforehand.",
+   "الحيوانات الصغيرة نعم، لكن اسأل قبل ذلك من فضلك."
+  ]
+ ],
+ "multipleChoice": [
+  [
+   [
+    "How do you ask for the rent?",
+    "كيف تسأل عن الإيجار؟"
+   ],
+   [
+    "Wie hoch ist die Miete?",
+    "Wo ist die Küche?",
+    "Wie alt ist die Wohnung?",
+    "Wer wohnt hier?"
+   ],
+   0
+  ],
+  [
+   [
+    "How high is the rent?",
+    "كم قيمة الإيجار؟"
+   ],
+   [
+    "sechzig Euro",
+    "tausend Euro",
+    "dreihundert Euro",
+    "sechshundert Euro kalt"
+   ],
+   3
+  ],
+  [
+   [
+    "From when can he move in?",
+    "ابتداءً من متى يمكنه الانتقال؟"
+   ],
+   [
+    "ab dem ersten Mai",
+    "ab sofort",
+    "ab dem ersten Juni",
+    "ab nächster Woche"
+   ],
+   2
+  ]
+ ],
+ "reorder": [
+  [
+   [
+    "Ich",
+    "interessiere",
+    "mich",
+    "für",
+    "die",
+    "Wohnung"
+   ],
+   "I am interested in the flat.",
+   "أنا مهتم بالشقة."
+  ],
+  [
+   [
+    "Wie",
+    "hoch",
+    "ist",
+    "die",
+    "Miete"
+   ],
+   "How high is the rent?",
+   "كم قيمة الإيجار؟"
+  ],
+  [
+   [
+    "Sind",
+    "Haustiere",
+    "erlaubt"
+   ],
+   "Are pets allowed?",
+   "هل الحيوانات الأليفة مسموحة؟"
+  ]
+ ],
+ "say": [
+  [
+   "Wie hoch ist die Miete?",
+   "Wie hoch ist die Miete"
+  ],
+  [
+   "Wann kann ich einziehen?",
+   "Wann kann ich einziehen"
+  ],
+  [
+   "Sind Haustiere erlaubt?",
+   "Sind Haustiere erlaubt"
+  ]
+ ]
+}

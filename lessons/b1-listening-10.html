@@ -5,9 +5,10 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Customer service – DeutschPfad</title>
   <link rel="stylesheet" href="../style.css">
-  <script>window.LESSON = {"meta":{"level":"b1","section":"listening","n":10,"total":10,"titleEn":"Customer service","titleAr":"خدمة العملاء"}};</script>
+  <script>window.LESSON = {"meta":{"level":"b1","section":"listening","n":10,"total":10,"titleEn":"Customer service","titleAr":"خدمة العملاء"},"voices":{"Mitarbeiterin":"f","Kunde":"m"},"vocab":[["der Kundenservice","customer service","خدمة العملاء"],["die Reklamation","the complaint","الشكوى / الاعتراض"],["die Bestellung","the order","الطلب"],["die Lieferung","the delivery","التوصيل"],["der Umtausch","the exchange","الاستبدال"],["die Rückerstattung","the refund","استرداد المبلغ"],["defekt","defective","معطل"],["die Garantie","the warranty","الضمان"],["der Beleg","the receipt","الإيصال"],["sich beschweren","to complain","يشتكي"],["die Bestellnummer","the order number","رقم الطلب"]],"dialogue":[["Mitarbeiterin","Kundenservice, guten Tag. Wie kann ich Ihnen helfen?","Customer service, good day. How can I help you?","خدمة العملاء، مرحبًا. كيف أستطيع مساعدتك؟"],["Kunde","Guten Tag. Ich habe vor einer Woche einen Staubsauger bestellt, aber er funktioniert nicht.","Good day. I ordered a vacuum cleaner a week ago, but it does not work.","مرحبًا. طلبت مكنسة كهربائية قبل أسبوع لكنها لا تعمل."],["Mitarbeiterin","Das tut mir sehr leid. Haben Sie die Bestellnummer?","I am very sorry. Do you have the order number?","أنا آسفة جدًا. هل لديك رقم الطلب؟"],["Kunde","Ja, sie lautet vier, sieben, eins, eins.","Yes, it is four, seven, one, one.","نعم، هو أربعة، سبعة، واحد، واحد."],["Mitarbeiterin","Danke. Das Gerät ist noch in der Garantie. Sie können es umtauschen oder Ihr Geld zurückbekommen.","Thanks. The device is still under warranty. You can exchange it or get your money back.","شكرًا. الجهاز ما زال تحت الضمان. يمكنك استبداله أو استرداد مالك."],["Kunde","Ich möchte lieber mein Geld zurück.","I would rather have my money back.","أفضّل استرداد مالي."],["Mitarbeiterin","Kein Problem. Das Geld ist in fünf Werktagen auf Ihrem Konto.","No problem. The money will be in your account within five working days.","لا مشكلة. سيصل المال إلى حسابك خلال خمسة أيام عمل."]],"dictation":[["Mein Staubsauger funktioniert nicht.","Mein Staubsauger funktioniert nicht"],["Haben Sie die Bestellnummer?","Haben Sie die Bestellnummer"],["Das Gerät ist noch in der Garantie.","Das Gerät ist noch in der Garantie"],["Ich möchte mein Geld zurück.","Ich möchte mein Geld zurück"]],"multipleChoice":[[["What is wrong with the product?","ما المشكلة في المنتج؟"],["Er ist zu teuer.","Er ist zu groß.","Er funktioniert nicht.","Er wurde zu spät geliefert."],2],[["What does the customer prefer?","ماذا يفضّل الزبون؟"],["einen Umtausch","sein Geld zurück","einen Gutschein","eine Reparatur"],1],[["When will the money be in his account?","متى سيصل المال إلى حسابه؟"],["in fünf Werktagen","morgen","in einem Monat","in zwei Stunden"],0]]};</script>
   <script src="common.js"></script>
-  <script>window.PAGE_TEXT = {"en":{"soon":"This lesson is coming soon."},"ar":{"soon":"هذا الدرس قادم قريبًا."}}; applyMeta(window.PAGE_TEXT);</script>
+  <script src="listening.js" defer></script>
+  <script type="module" src="progress.js"></script>
   <script src="../main.js" defer></script>
 </head>
 <body>
@@ -36,8 +37,35 @@
 
   <main class="wrap lesson">
     <section>
-      <p class="note" data-i18n="soon">This lesson is coming soon.</p>
-      <div class="lessonnav"><a href="../levels/b1.html#listening" data-i18n="to_level">Back</a></div>
+      <h2 data-i18n="h_vocab">Vocabulary</h2>
+      <div class="tablewrap">
+        <table class="pron">
+          <thead><tr><th data-i18n="th_de">German</th><th data-i18n="th_mean">Meaning</th></tr></thead>
+          <tbody id="rows"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section>
+      <h2 data-i18n="h_listen">Listen to the dialogue</h2>
+      <p data-i18n="listen_hint">Listen first without reading. Then show the text to check what you understood.</p>
+      <div id="dialogue"></div>
+    </section>
+
+    <section>
+      <h2 data-i18n="h_dict">Dictation</h2>
+      <p data-i18n="dict_hint">Listen and type what you hear.</p>
+      <div id="dict"></div>
+    </section>
+
+    <section>
+      <h2 data-i18n="h_mc">Comprehension</h2>
+      <div id="mc"></div>
+      <div class="score" id="score"></div>
+      <p class="fb" id="saveStatus"></p>
+      <div class="lessonnav">
+        <a href="../levels/b1.html#listening" data-i18n="to_level">Back</a>
+      </div>
     </section>
   </main>
 

@@ -1,0 +1,177 @@
+{
+ "voices": {
+  "Lara": "f",
+  "Daniel": "m"
+ },
+ "phrases": [
+  [
+   "Hast du den Film schon gesehen?",
+   "Have you seen the film yet?",
+   "هل شاهدت الفيلم؟"
+  ],
+  [
+   "Worum geht es in dem Buch?",
+   "What is the book about?",
+   "عمّ يتحدث الكتاب؟"
+  ],
+  [
+   "Die Handlung ist spannend.",
+   "The plot is exciting.",
+   "الحبكة مشوّقة."
+  ],
+  [
+   "Die Hauptfigur ist …",
+   "The main character is …",
+   "الشخصية الرئيسية هي …"
+  ],
+  [
+   "Mir hat besonders gefallen, dass …",
+   "What I particularly liked was that …",
+   "أعجبني بشكل خاص أنّ …"
+  ],
+  [
+   "Das Ende war überraschend.",
+   "The ending was surprising.",
+   "كانت النهاية مفاجئة."
+  ],
+  [
+   "Ich kann es nur empfehlen.",
+   "I can only recommend it.",
+   "لا أستطيع إلا أن أنصح به."
+  ]
+ ],
+ "dialogue": [
+  [
+   "Lara",
+   "Hast du den neuen Film schon gesehen, Daniel?",
+   "Have you seen the new film yet, Daniel?",
+   "هل شاهدت الفيلم الجديد يا Daniel؟"
+  ],
+  [
+   "Daniel",
+   "Ja, gestern Abend. Er handelt von einer Familie, die ihre Heimat verlassen muss.",
+   "Yes, yesterday evening. It is about a family that has to leave its homeland.",
+   "نعم، أمس مساءً. يدور حول عائلة يجب أن تترك وطنها."
+  ],
+  [
+   "Lara",
+   "Wie fandest du ihn?",
+   "How did you find it?",
+   "كيف وجدته؟"
+  ],
+  [
+   "Daniel",
+   "Die Handlung ist sehr spannend, und mir hat besonders gefallen, dass die Hauptfigur so mutig ist.",
+   "The plot is very exciting and what I particularly liked was that the main character is so brave.",
+   "الحبكة مشوّقة جدًا، وأعجبني بشكل خاص أن الشخصية الرئيسية شجاعة جدًا."
+  ],
+  [
+   "Lara",
+   "Und das Ende?",
+   "And the ending?",
+   "وماذا عن النهاية؟"
+  ],
+  [
+   "Daniel",
+   "Das Ende war überraschend. Ich kann den Film nur empfehlen.",
+   "The ending was surprising. I can only recommend the film.",
+   "كانت النهاية مفاجئة. أنصح بالفيلم بشدة."
+  ],
+  [
+   "Lara",
+   "Dann schaue ich ihn mir am Wochenende an.",
+   "Then I will watch it at the weekend.",
+   "إذن سأشاهده في عطلة نهاية الأسبوع."
+  ]
+ ],
+ "multipleChoice": [
+  [
+   [
+    "What is the film about?",
+    "عمّ يدور الفيلم؟"
+   ],
+   [
+    "ein Fußballspiel",
+    "eine Reise zum Mond",
+    "einen Koch",
+    "eine Familie, die ihre Heimat verlassen muss"
+   ],
+   3
+  ],
+  [
+   [
+    "What did Daniel particularly like?",
+    "ما الذي أعجب Daniel بشكل خاص؟"
+   ],
+   [
+    "Die Musik ist laut.",
+    "Der Film ist kurz.",
+    "Die Hauptfigur ist mutig.",
+    "Der Film ist lustig."
+   ],
+   2
+  ],
+  [
+   [
+    "How do you recommend something?",
+    "كيف توصي بشيء؟"
+   ],
+   [
+    "Ich kann es nicht lesen.",
+    "Ich kann es nur empfehlen.",
+    "Ich habe es verloren.",
+    "Ich weiß nicht, wo es ist."
+   ],
+   1
+  ]
+ ],
+ "reorder": [
+  [
+   [
+    "Hast",
+    "du",
+    "den",
+    "Film",
+    "schon",
+    "gesehen"
+   ],
+   "Have you seen the film yet?",
+   "هل شاهدت الفيلم؟"
+  ],
+  [
+   [
+    "Die",
+    "Handlung",
+    "ist",
+    "sehr",
+    "spannend"
+   ],
+   "The plot is very exciting.",
+   "الحبكة مشوّقة جدًا."
+  ],
+  [
+   [
+    "Das",
+    "Ende",
+    "war",
+    "überraschend"
+   ],
+   "The ending was surprising.",
+   "كانت النهاية مفاجئة."
+  ]
+ ],
+ "say": [
+  [
+   "Hast du den Film schon gesehen?",
+   "Hast du den Film schon gesehen"
+  ],
+  [
+   "Die Handlung ist sehr spannend.",
+   "Die Handlung ist sehr spannend"
+  ],
+  [
+   "Ich kann es nur empfehlen.",
+   "Ich kann es nur empfehlen"
+  ]
+ ]
+}

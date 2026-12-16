@@ -5,9 +5,10 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Leaving a voice message – DeutschPfad</title>
   <link rel="stylesheet" href="../style.css">
-  <script>window.LESSON = {"meta":{"level":"b1","section":"conversation","n":10,"total":10,"titleEn":"Leaving a voice message","titleAr":"ترك رسالة صوتية"}};</script>
+  <script>window.LESSON = {"meta":{"level":"b1","section":"conversation","n":10,"total":10,"titleEn":"Leaving a voice message","titleAr":"ترك رسالة صوتية"},"voices":{"Anrufbeantworter":"f","Anrufer":"m"},"phrases":[["Hier ist …","This is …","معك …"],["Ich rufe an, weil …","I am calling because …","أتصل لأنّ …"],["Bitte rufen Sie mich zurück.","Please call me back.","يرجى معاودة الاتصال بي."],["Sie erreichen mich unter …","You can reach me at …","يمكنك الوصول إليّ على …"],["Ich habe eine Frage zu …","I have a question about …","لدي سؤال بخصوص …"],["Vielen Dank und einen schönen Tag!","Thank you and have a nice day!","شكرًا ويوم سعيد!"],["Nach dem Signalton …","After the tone …","بعد سماع الإشارة …"]],"dialogue":[["Anrufbeantworter","Sie sind verbunden mit der Praxis Dr. Berger. Wir sind gerade nicht erreichbar. Bitte sprechen Sie nach dem Signalton.","You are connected to Dr Berger’s practice. We are not available at the moment. Please speak after the tone.","أنت على اتصال بعيادة الدكتور Berger. لسنا متاحين حاليًا. تحدّث من فضلك بعد سماع الإشارة."],["Anrufer","Guten Tag, hier ist Karim Benali. Ich rufe an, weil ich einen Termin vereinbaren möchte.","Good day, this is Karim Benali. I am calling because I would like to arrange an appointment.","مرحبًا، معك Karim Benali. أتصل لأنني أريد تحديد موعد."],["Anrufer","Ich habe seit einigen Tagen Rückenschmerzen.","I have had back pain for a few days.","أعاني من ألم في الظهر منذ بضعة أيام."],["Anrufer","Bitte rufen Sie mich zurück. Sie erreichen mich unter null eins fünf eins, zwei drei vier fünf sechs.","Please call me back. You can reach me at zero one five one, two three four five six.","يرجى معاودة الاتصال بي. يمكنك الوصول إليّ على 0151 23456."],["Anrufer","Vielen Dank und einen schönen Tag!","Thank you very much and have a nice day!","شكرًا جزيلًا ويوم سعيد!"]],"multipleChoice":[[["Why does Karim call?","لماذا يتصل Karim؟"],["Er möchte ein Rezept abholen.","Er möchte sich beschweren.","Er möchte einen Brief schicken.","Er möchte einen Termin vereinbaren."],3],[["What is his problem?","ما مشكلته؟"],["Kopfschmerzen","Fieber","Rückenschmerzen","Husten"],2],[["How do you ask to be called back?","كيف تطلب معاودة الاتصال بك؟"],["Ich habe mich verwählt.","Bitte rufen Sie mich zurück.","Bleiben Sie am Apparat.","Auf Wiederhören."],1]],"reorder":[[["Ich","rufe","an","weil","ich","einen","Termin","möchte"],"I am calling because I would like an appointment.","أتصل لأنني أريد موعدًا."],[["Bitte","rufen","Sie","mich","zurück"],"Please call me back.","يرجى معاودة الاتصال بي."],[["Sie","erreichen","mich","unter","dieser","Nummer"],"You can reach me at this number.","يمكنك الوصول إليّ على هذا الرقم."]],"say":[["Hier ist Karim Benali.","Hier ist Karim Benali"],["Ich rufe an, weil ich einen Termin möchte.","Ich rufe an weil ich einen Termin möchte"],["Bitte rufen Sie mich zurück.","Bitte rufen Sie mich zurück"]]};</script>
   <script src="common.js"></script>
-  <script>window.PAGE_TEXT = {"en":{"soon":"This lesson is coming soon."},"ar":{"soon":"هذا الدرس قادم قريبًا."}}; applyMeta(window.PAGE_TEXT);</script>
+  <script src="conversation.js" defer></script>
+  <script type="module" src="progress.js"></script>
   <script src="../main.js" defer></script>
 </head>
 <body>
@@ -36,8 +37,43 @@
 
   <main class="wrap lesson">
     <section>
-      <p class="note" data-i18n="soon">This lesson is coming soon.</p>
-      <div class="lessonnav"><a href="../levels/b1.html#conversation" data-i18n="to_level">Back</a></div>
+      <h2 data-i18n="h_phr">Key phrases</h2>
+      <div class="tablewrap">
+        <table class="pron">
+          <thead><tr><th data-i18n="th_de">German</th><th data-i18n="th_mean">Meaning</th></tr></thead>
+          <tbody id="rows"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section>
+      <h2 data-i18n="h_model">Model dialogue</h2>
+      <p data-i18n="model_hint">Listen to the dialogue, then show the text and its translation.</p>
+      <div id="dialogue"></div>
+    </section>
+
+    <section>
+      <h2 data-i18n="h_mc">Choose the reply</h2>
+      <div id="mc"></div>
+    </section>
+
+    <section>
+      <h2 data-i18n="h_ro">Put the words in order</h2>
+      <div id="ro"></div>
+    </section>
+
+    <section id="saysec">
+      <h2 data-i18n="h_say">Say it</h2>
+      <p data-i18n="say_hint">Listen, then press the microphone and say the phrase aloud.</p>
+      <div id="say"></div>
+    </section>
+
+    <section>
+      <div class="score" id="score"></div>
+      <p class="fb" id="saveStatus"></p>
+      <div class="lessonnav">
+        <a href="../levels/b1.html#conversation" data-i18n="to_level">Back</a>
+      </div>
     </section>
   </main>
 
